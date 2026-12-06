@@ -1,0 +1,2261 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Liste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            oled: {
+              bg: '#000000',
+              card: '#0d0d0f',
+              hover: '#141417',
+              border: '#222226',
+              borderHover: '#323238',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style id="app-custom-styles">
+    /* Pure Black Base & Scrollbar */
+    html, body {
+      background-color: #000000;
+      color: #ffffff;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #000000;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3f3f46;
+    }
+
+    /* Edler, auffälliger Diamant-/Platin-Effekt ab Rating >= 9 (ohne Regenbogen) */
+    @keyframes specialShine {
+      0% { transform: translateX(-160%) skewX(-24deg); }
+      45%, 100% { transform: translateX(260%) skewX(-24deg); }
+    }
+
+    @keyframes specialBarGlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes specialPulse {
+      0%, 100% { box-shadow: 0 0 16px rgba(186, 230, 253, 0.42), 0 0 5px rgba(255, 255, 255, 0.55); }
+      50% { box-shadow: 0 0 24px rgba(125, 211, 252, 0.65), 0 0 10px rgba(255, 255, 255, 0.8); }
+    }
+
+    .special-badge {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #ffffff 0%, #bae6fd 48%, #f8fafc 100%);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      color: #050507;
+      font-weight: 900;
+      animation: specialPulse 3.2s ease-in-out infinite;
+    }
+
+    .special-badge::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+      animation: specialShine 2.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .special-top-bar {
+      background: linear-gradient(90deg, #0284c7, #bae6fd, #ffffff, #bae6fd, #0284c7);
+      background-size: 220% 100%;
+      animation: specialBarGlow 3.2s ease infinite;
+      box-shadow: 0 2px 14px rgba(125, 211, 252, 0.45);
+    }
+
+    .special-card {
+      position: relative;
+      border-color: rgba(186, 230, 253, 0.42);
+      box-shadow: 0 0 24px rgba(125, 211, 252, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .special-card:hover {
+      border-color: rgba(224, 242, 254, 0.78);
+      box-shadow: 0 0 34px rgba(125, 211, 252, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    /* Subtiler Hover-Hinweis für direkt bearbeitbare Felder in der geöffneten Kachel */
+    .inline-editable {
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+    .inline-editable:hover {
+      outline: 1px dashed rgba(255, 255, 255, 0.28);
+      outline-offset: 2px;
+    }
+
+    /* Rating < 5 (Red) */
+    .rating-red {
+      background-color: rgba(239, 68, 68, 0.14);
+      color: #f87171;
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      box-shadow: 0 0 10px rgba(239, 68, 68, 0.15);
+    }
+
+    /* Rating 5 to <7 (Yellow) */
+    .rating-yellow {
+      background-color: rgba(234, 179, 8, 0.14);
+      color: #facc15;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      box-shadow: 0 0 10px rgba(234, 179, 8, 0.12);
+    }
+
+    /* Rating 7 to <9 (Green) */
+    .rating-green {
+      background-color: rgba(34, 197, 94, 0.14);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.15);
+    }
+
+    /* No Rating */
+    .rating-none {
+      background-color: #18181b;
+      color: #71717a;
+      border: 1px solid #27272a;
+    }
+
+    /* Line clamping */
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .line-clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans antialiased min-h-screen overflow-x-hidden selection:bg-white selection:text-black">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="sticky top-0 z-30 bg-black/90 backdrop-blur-md border-b border-[#222226]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <!-- Minimal Title -->
+      <div class="flex items-center gap-2.5">
+        <h1 class="text-lg sm:text-xl font-black tracking-tight leading-none text-white">
+          Anime Liste
+        </h1>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2">
+        <button id="btn-watchlist" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-[#0d0d0f] hover:bg-[#141417] text-sky-300 hover:text-sky-200 border border-sky-500/30 hover:border-sky-400/60 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg>
+          <span>Watchlist</span>
+          <span id="watchlist-count-badge" class="px-1.5 py-0.5 rounded-md text-[10px] font-black bg-sky-500/20 text-sky-300">0</span>
+        </button>
+
+        <button id="btn-backup" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-[#0d0d0f] hover:bg-[#141417] text-zinc-300 hover:text-white border border-[#222226] transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4"/></svg>
+          <span>Import / Backup</span>
+        </button>
+
+        <button id="btn-add" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+          <span>Hinzufügen</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-5">
+
+    <!-- ==================== STATS BAR ==================== -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+      <div class="p-3.5 rounded-2xl bg-[#0d0d0f] border border-[#222226]">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Gesamt</div>
+        <div id="stat-total" class="mt-1 text-2xl font-black text-white">0</div>
+      </div>
+
+      <div class="p-3.5 rounded-2xl bg-[#0d0d0f] border border-[#222226]">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-emerald-500/90">Geschaut</div>
+        <div id="stat-watched" class="mt-1 text-2xl font-black text-emerald-400">0</div>
+      </div>
+
+      <div class="p-3.5 rounded-2xl bg-[#0d0d0f] border border-[#222226]">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-purple-400/90">Fortsetzung</div>
+        <div id="stat-sequel" class="mt-1 text-2xl font-black text-purple-400">0</div>
+      </div>
+
+      <div class="p-3.5 rounded-2xl bg-[#0d0d0f] border border-[#222226]">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-orange-400/90">Offen</div>
+        <div id="stat-open" class="mt-1 text-2xl font-black text-orange-400">0</div>
+      </div>
+
+      <div class="p-3.5 rounded-2xl bg-[#0d0d0f] border border-[#222226] col-span-2 sm:col-span-1">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Ø Rating</div>
+        <div class="mt-1 flex items-baseline gap-1">
+          <span id="stat-avg" class="text-2xl font-black text-white">—</span>
+          <span class="text-xs font-semibold text-zinc-500">/ 10</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTROLS BAR ==================== -->
+    <section class="p-4 rounded-2xl bg-[#0d0d0f] border border-[#222226] space-y-3.5">
+      <div class="flex flex-col md:flex-row gap-3">
+        <!-- Search -->
+        <div class="relative flex-1">
+          <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-zinc-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input id="search-input" type="text" placeholder="Suche nach Titel, Lieblingsfigur oder Notiz..." class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white placeholder-zinc-600 outline-none transition" />
+          <button id="search-clear" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-zinc-500 hover:text-white cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <!-- Sort -->
+        <div class="md:w-60 shrink-0">
+          <select id="sort-by" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none cursor-pointer">
+            <option value="rank-asc">Sortierung: Ranking (1 → 60)</option>
+            <option value="rating-desc">Rating: Hoch → Niedrig</option>
+            <option value="rating-asc">Rating: Niedrig → Hoch</option>
+            <option value="title-asc">Name: A → Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Status Filter Pills & Count -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+        <div id="status-pills" class="flex flex-wrap items-center gap-2">
+          <button type="button" data-status="all" class="status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-white text-black border border-white">
+            Alle
+          </button>
+          <button type="button" data-status="geschaut" class="status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-black text-emerald-400 border border-emerald-500/30 hover:border-emerald-500/70">
+            ● Geschaut
+          </button>
+          <button type="button" data-status="fortsetzung" class="status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-black text-purple-400 border border-purple-500/30 hover:border-purple-500/70">
+            ● Fortsetzung
+          </button>
+          <button type="button" data-status="offen" class="status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-black text-orange-400 border border-orange-500/30 hover:border-orange-500/70">
+            ● Offen
+          </button>
+        </div>
+
+        <span id="results-count" class="text-xs font-medium text-zinc-500">0 Animes angezeigt</span>
+      </div>
+    </section>
+
+    <!-- ==================== ANIME CARD GRID ==================== -->
+    <section id="anime-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+      <!-- Cards rendered by JS -->
+    </section>
+
+    <!-- ==================== EMPTY STATE ==================== -->
+    <section id="empty-state" class="hidden py-16 text-center rounded-2xl bg-[#0d0d0f] border border-[#222226]">
+      <h3 class="text-base font-bold text-white">Keine Animes gefunden</h3>
+      <p class="text-xs text-zinc-500 mt-1">Passe deine Suche oder den Status-Filter an.</p>
+      <button id="btn-reset-filters" type="button" class="mt-4 px-4 py-2 rounded-xl bg-white hover:bg-zinc-200 text-black text-xs font-bold transition cursor-pointer">
+        Filter zurücksetzen
+      </button>
+    </section>
+  </main>
+
+  <!-- ==================== DETAIL MODAL ==================== -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl">
+      <div id="detail-top-accent" class="h-1.5 w-full"></div>
+      <button id="detail-close" type="button" class="absolute top-4 right-4 z-10 p-2 rounded-xl bg-black/70 hover:bg-zinc-800 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <div id="detail-content" class="p-6"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ADD / EDIT MODAL ==================== -->
+  <div id="form-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl p-6">
+      <div class="flex items-center justify-between mb-5">
+        <h2 id="form-modal-title" class="text-xl font-black text-white">Anime hinzufügen</h2>
+        <button id="form-close" type="button" class="p-2 rounded-xl bg-black hover:bg-zinc-800 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="anime-form" class="space-y-4">
+        <input type="hidden" id="field-id" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+          <div class="sm:col-span-3">
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Anime-Name *</label>
+            <input id="field-name" type="text" required placeholder="z. B. Code Geass" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Rang (#)</label>
+            <input id="field-rank" type="number" min="1" placeholder="leer = ungerankt" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Status</label>
+            <select id="field-status" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none cursor-pointer">
+              <option value="geschaut">Geschaut (Grün)</option>
+              <option value="fortsetzung">Fortsetzung (Violett)</option>
+              <option value="offen">Offen (Orange)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Rating (0 – 10)</label>
+            <input id="field-rating" type="number" step="0.1" min="0" max="10" placeholder="z. B. 9.5" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">OP / ED</label>
+            <input id="field-oped" type="text" placeholder="z. B. 9/10" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-amber-400 mb-1">1. Beste Figur</label>
+            <input id="field-char1" type="text" placeholder="Platz 1" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">2. Beste Figur</label>
+            <input id="field-char2" type="text" placeholder="Platz 2" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-orange-400 mb-1">3. Beste Figur</label>
+            <input id="field-char3" type="text" placeholder="Platz 3" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Angefangen</label>
+            <input id="field-start" type="text" placeholder="TT.MM.JJJJ" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Beendet</label>
+            <input id="field-end" type="text" placeholder="TT.MM.JJJJ" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Sprache</label>
+            <input id="field-lang" type="text" placeholder="Deutsch, Japanisch" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-1">Notiz (wird nur angezeigt, wenn Text vorhanden ist)</label>
+          <textarea id="field-note" rows="2" placeholder="Optionale Notiz, z. B. was noch fehlt oder Manga-Hinweis..." class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none resize-y"></textarea>
+        </div>
+
+        <!-- Cover-Upload im Bearbeiten-Modal -->
+        <div class="p-3.5 rounded-2xl bg-black border border-[#222226] space-y-3">
+          <div class="flex items-center justify-between">
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400">Cover (optional)</label>
+            <button id="form-cover-remove" type="button" class="hidden text-[11px] font-bold text-red-400 hover:text-red-300 cursor-pointer">Cover entfernen</button>
+          </div>
+          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3">
+            <div id="form-cover-preview-wrap" class="hidden w-16 aspect-[2/3] rounded-xl overflow-hidden border border-[#222226] shrink-0 bg-[#0d0d0f]">
+              <img id="form-cover-preview" src="" alt="Cover Vorschau" class="w-full h-full object-contain" />
+            </div>
+            <div class="flex-1 w-full space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#141417] hover:bg-zinc-800 text-white border border-[#222226] transition cursor-pointer">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                  <span>Bild vom Gerät wählen</span>
+                  <input id="form-cover-file" type="file" accept="image/*" class="hidden" />
+                </label>
+                <span class="text-[11px] text-zinc-500">oder Bild-URL einfügen:</span>
+              </div>
+              <input id="field-cover" type="text" placeholder="https://... (oder oben Datei hochladen)" class="w-full px-3 py-2 rounded-xl bg-[#0d0d0f] border border-[#222226] focus:border-zinc-500 text-xs text-white outline-none" />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-end gap-2.5 pt-3 border-t border-[#222226]">
+          <button id="form-cancel" type="button" class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-black hover:bg-zinc-900 text-zinc-300 border border-[#222226] transition cursor-pointer">
+            Abbrechen
+          </button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">
+            Speichern
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== QUICK COVER MODAL ==================== -->
+  <div id="cover-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <div class="relative w-full max-w-md rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-black text-white">Cover festlegen</h3>
+          <p id="cover-modal-subtitle" class="text-xs text-zinc-400 truncate max-w-[260px] mt-0.5"></p>
+        </div>
+        <button id="cover-close" type="button" class="p-2 rounded-xl bg-black hover:bg-zinc-800 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Preview -->
+      <div id="cover-modal-preview-wrap" class="hidden relative w-full max-w-[180px] mx-auto aspect-[2/3] rounded-2xl overflow-hidden bg-black border border-[#222226]">
+        <img id="cover-modal-preview" src="" alt="Cover Vorschau" class="w-full h-full object-contain" />
+      </div>
+
+      <!-- Direct File Upload -->
+      <label class="flex flex-col items-center justify-center gap-2 p-4 rounded-2xl bg-black hover:bg-[#0d0d0f] border border-dashed border-zinc-700 hover:border-zinc-400 transition cursor-pointer text-center">
+        <svg class="w-6 h-6 text-zinc-300" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <span class="text-sm font-bold text-white">Bild vom PC / Handy auswählen</span>
+        <span class="text-[11px] text-zinc-500">Wird automatisch optimiert & dauerhaft in IndexedDB gespeichert</span>
+        <input id="cover-file-input" type="file" accept="image/*" class="hidden" />
+      </label>
+
+      <!-- Optional URL Input -->
+      <div class="space-y-1.5">
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-zinc-400">Oder Bild-URL einfügen</label>
+        <div class="flex gap-2">
+          <input id="cover-url-input" type="url" placeholder="https://beispiel.de/cover.jpg" class="flex-1 px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-xs text-white outline-none" />
+          <button id="cover-url-save" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">
+            Speichern
+          </button>
+        </div>
+      </div>
+
+      <!-- Remove Cover -->
+      <div class="flex items-center justify-between pt-2 border-t border-[#222226]">
+        <button id="cover-remove-btn" type="button" class="hidden px-3 py-1.5 rounded-xl text-xs font-bold bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/30 transition cursor-pointer">
+          Cover entfernen
+        </button>
+        <button id="cover-cancel-btn" type="button" class="ml-auto px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-black hover:bg-zinc-900 text-zinc-300 border border-[#222226] transition cursor-pointer">
+          Schließen
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== WATCHLIST MODAL ==================== -->
+  <div id="watchlist-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[90vh] flex flex-col rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl overflow-hidden">
+      <div class="h-1.5 w-full bg-gradient-to-r from-sky-600 via-sky-300 to-sky-600"></div>
+
+      <!-- Header -->
+      <div class="p-5 pb-4 border-b border-[#222226] flex items-center justify-between gap-3">
+        <div>
+          <h3 class="text-xl font-black text-white flex items-center gap-2">
+            <span>Watchlist</span>
+            <span id="watchlist-modal-count" class="px-2 py-0.5 rounded-lg text-xs font-black bg-sky-500/20 text-sky-300 border border-sky-500/35">0</span>
+          </h3>
+          <p class="text-xs text-zinc-400 mt-0.5">Lege fest, was du als Nächstes schaust – inklusive Reihenfolge.</p>
+        </div>
+        <button id="watchlist-close" type="button" class="p-2 rounded-xl bg-black hover:bg-zinc-800 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Hinzufügen-Bereich -->
+      <div class="p-5 pb-4 bg-black/40 border-b border-[#222226] space-y-3">
+        <!-- Aus bestehender Liste wählen -->
+        <div class="flex flex-col sm:flex-row gap-2">
+          <select id="watchlist-existing-select" class="flex-1 px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-sky-400 text-xs sm:text-sm text-white outline-none cursor-pointer">
+            <option value="">Aus deiner Liste zur Watchlist hinzufügen...</option>
+          </select>
+          <button id="watchlist-add-existing-btn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-sky-500 hover:bg-sky-400 text-black transition cursor-pointer shrink-0">
+            + Einplanen
+          </button>
+        </div>
+
+        <!-- Oder neuen Anime direkt anlegen & auf Watchlist setzen -->
+        <form id="watchlist-quick-form" class="flex flex-col sm:flex-row gap-2">
+          <input id="watchlist-quick-input" type="text" placeholder="Oder neuen Anime-Titel direkt zur Watchlist hinzufügen..." class="flex-1 px-3.5 py-2 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-xs sm:text-sm text-white placeholder-zinc-600 outline-none" />
+          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer shrink-0">
+            Neu & Einplanen
+          </button>
+        </form>
+      </div>
+
+      <!-- Liste -->
+      <div id="watchlist-items" class="p-5 overflow-y-auto space-y-2.5 flex-1">
+        <!-- Items rendered by JS -->
+      </div>
+
+      <!-- Footer -->
+      <div class="p-4 border-t border-[#222226] flex justify-end">
+        <button id="watchlist-done" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-black hover:bg-zinc-900 text-zinc-300 border border-[#222226] transition cursor-pointer">
+          Schließen
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== IMPORT / BACKUP MODAL ==================== -->
+  <div id="backup-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl p-6 space-y-5">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-black text-white">Import & Backup</h3>
+        <button id="backup-close" type="button" class="p-2 rounded-xl bg-black hover:bg-zinc-800 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- JSON Backup -->
+      <div class="p-4 rounded-2xl bg-black border border-[#222226] space-y-3">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-zinc-300">JSON-Backup (inkl. aller Cover, Notizen & Watchlist)</div>
+          <p class="text-[11px] text-zinc-500 mt-0.5">Sichere deine komplette Liste als Datei oder lade ein Backup wieder ein.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button id="btn-export-json" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">
+            Backup herunterladen (.json)
+          </button>
+          <label class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#141417] hover:bg-zinc-800 text-white border border-[#222226] transition cursor-pointer">
+            Backup laden (.json)
+            <input id="input-import-json" type="file" accept=".json,application/json" class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Fertige Webseite zum Hochladen exportieren -->
+      <div class="p-4 rounded-2xl bg-black border border-sky-500/35 space-y-3">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-300">Fertige Webseite zum Hochladen (.html)</div>
+          <p class="text-[11px] text-zinc-400 mt-0.5">Erstellt eine einzelne <span class="text-zinc-200 font-semibold">index.html</span>, in der deine komplette aktuelle Liste, alle Cover und deine Watchlist fest eingebaut sind – direkt bereit zum Hochladen.</p>
+        </div>
+        <button id="btn-export-html" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-sky-500 hover:bg-sky-400 text-black transition cursor-pointer">
+          Fertige index.html herunterladen
+        </button>
+      </div>
+
+      <!-- CSV Import -->
+      <div class="p-4 rounded-2xl bg-black border border-[#222226] space-y-3">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-zinc-300">CSV-Import (z. B. aus Google Sheets)</div>
+          <p class="text-[11px] text-zinc-500 mt-0.5">Importiert eine CSV-Tabelle mit Spalten wie Name, Geschaut/Status, Rating, Figuren, Sprache.</p>
+        </div>
+        <label class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-[#141417] hover:bg-zinc-800 text-white border border-[#222226] transition cursor-pointer">
+          CSV-Datei auswählen (.csv)
+          <input id="input-import-csv" type="file" accept=".csv,text/csv" class="hidden" />
+        </label>
+      </div>
+
+      <!-- Reset -->
+      <div class="flex items-center justify-between pt-2 border-t border-[#222226]">
+        <button id="btn-reset-data" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/30 transition cursor-pointer">
+          Auf Standard-63 zurücksetzen
+        </button>
+        <button id="backup-cancel" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-black hover:bg-zinc-900 text-zinc-300 border border-[#222226] transition cursor-pointer">
+          Schließen
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CONFIRM MODAL ==================== -->
+  <div id="confirm-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <div class="w-full max-w-sm rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl p-6 space-y-4">
+      <h3 id="confirm-title" class="text-lg font-bold text-white">Bestätigen</h3>
+      <p id="confirm-message" class="text-sm text-zinc-400"></p>
+      <div class="flex justify-end gap-2.5 pt-2">
+        <button id="confirm-cancel" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold bg-black hover:bg-zinc-900 text-zinc-300 border border-[#222226] transition cursor-pointer">Abbrechen</button>
+        <button id="confirm-ok" type="button" class="px-4 py-2 rounded-xl text-sm font-bold bg-red-600 hover:bg-red-500 text-white transition cursor-pointer">Bestätigen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST CONTAINER ==================== -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[70] flex flex-col gap-2 pointer-events-none"></div>
+
+  <script id="app-script">
+    // =========================================================================
+    // 1. INITIALE ANIME-DATEN (RANKING 1–60 + 3 UNGERANKTE OFFENE ANIMES)
+    // =========================================================================
+    /* __INITIAL_DATA_START__ */
+    const DATA_EXPORT_VERSION = 0;
+    const INITIAL_WATCHLIST = null;
+    const INITIAL_ANIME_DATA = [
+      { id: 1, rank: 1, name: "Code Geass", status: "geschaut", rating: 8, opEnd: "10/10", char1: "", char2: "", char3: "", start: "05.11.2026", end: "15.11.2026", lang: "Deutsch", note: "", cover: "" },
+      { id: 2, rank: 2, name: "Oshi no ko", status: "geschaut", rating: 10, opEnd: "10/10", char1: "Aquamarine Hoshino", char2: "Hikaru Kamiki", char3: "Miyako Saitou", start: "20.03.2024", end: "10.05.2026", lang: "Japanisch", note: "", cover: "" },
+      { id: 3, rank: 3, name: "Bleach", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 4, rank: 4, name: "Steins;Gate", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 5, rank: 5, name: "To Be Hero X", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 6, rank: 6, name: "JoJo's Bizarre Adventure", status: "fortsetzung", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 7, rank: 7, name: "Bungo Stray Dogs", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "04.06.2026", end: "05.07.2026", lang: "", note: "", cover: "" },
+      { id: 8, rank: 8, name: "Re:ZERO -Starting Life in Another World-", status: "geschaut", rating: 8.5, opEnd: "10/10", char1: "Reinhard Van Astrea", char2: "Julius Juukulius", char3: "Priscilla Barielle", start: "29.11.2023", end: "06.12.2026", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 12, rank: 12, name: "Kaguya-sama: Love Is War", status: "geschaut", rating: 9.3, opEnd: "9/10", char1: "Chika Fujiwara", char2: "Miyuki Shirogane", char3: "Papa Shirogane", start: "31.12.2024", end: "10.01.2026", lang: "Japanisch", note: "", cover: "" },
+      { id: 13, rank: 13, name: "Classroom of the elite", status: "fortsetzung", rating: 9.8, opEnd: "5/10", char1: "Kiyotaka", char2: "Manabu Horikita", char3: "Kei Karuizawa", start: "5.10.2023", end: "27.12.2024", lang: "Deutsch", note: "Manga: letzten beiden staffeln", cover: "" },
+      { id: 14, rank: 14, name: "Meine Wiedergeburt als Schleim in einer anderen Welt", status: "fortsetzung", rating: 9.8, opEnd: "7/10", char1: "Veldora", char2: "Benimaru", char3: "Souei", start: "29.08.2023", end: "16.07.2025", lang: "Deutsch, Japanisch", note: "Manga: letzten beiden staffeln", cover: "" },
+      { id: 15, rank: 15, name: "Odd Taxi", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 16, rank: 16, name: "Atelier of Witch Hat", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 17, rank: 17, name: "One Piece", status: "fortsetzung", rating: 8.6, opEnd: "10/10", char1: "Loki", char2: "Sir Crocodile", char3: "Nico Robin", start: "14.04.2024", end: "20.06.2026", lang: "Japanisch", note: "Fehlt: Filme, Specials", cover: "" },
+      { id: 18, rank: 18, name: "My Dress up Darling", status: "geschaut", rating: 9.2, opEnd: "6/10", char1: "Marin Kitagawa", char2: "Wakana Gojo", char3: "Miyako Honda", start: "07.11.2023", end: "25.10.2025", lang: "Deutsch", note: "", cover: "" },
+      { id: 19, rank: 19, name: "Haikyu!!", status: "fortsetzung", rating: 8.7, opEnd: "7/10", char1: "Tooru Oikawa", char2: "Tobio Kageyama", char3: "Atsumu Miya", start: "17.11.2023", end: "26.12.2024", lang: "Deutsch", note: "", cover: "" },
+      { id: 20, rank: 20, name: "Blue Lock", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 21, rank: 21, name: "Attack on Titan", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 22, rank: 22, name: "ZOM100", status: "fortsetzung", rating: 8.1, opEnd: "7/10", char1: "Akira Tendo", char2: "Kencho", char3: "Shizuka Mikazuki", start: "03.11.2023", end: "31.12.2023", lang: "Deutsch, Japanisch, Englisch", note: "", cover: "" },
+      { id: 23, rank: 23, name: "Chainsaw Man", status: "fortsetzung", rating: 9.1, opEnd: "8/10", char1: "Reze", char2: "Kishibe", char3: "Beam", start: "11.10.2023", end: "13.10.2023", lang: "Deutsch", note: "", cover: "" },
+      { id: 24, rank: 24, name: "Devil May Cry", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 25, rank: 25, name: "Jujutsu Kaisen", status: "fortsetzung", rating: 8, opEnd: "9/10", char1: "Naoya Zenin", char2: "Yuta Okkotsu", char3: "Yuji Itadori", start: "17.08.2023", end: "7.4.2026", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 26, rank: 26, name: "The Eminence in Shadow", status: "fortsetzung", rating: 8.7, opEnd: "9/10", char1: "Cid Kageno/ Shadow", char2: "Delta", char3: "Aurora", start: "10.03.2024", end: "20.03.2024", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 27, rank: 27, name: "Tokyo Ghoul", status: "geschaut", rating: 8, opEnd: "7/10", char1: "Ken Kaneki", char2: "Fueguchi Hinami", char3: "Kishou Arima", start: "15.12.2023", end: "20.12.2023", lang: "Deutsch", note: "", cover: "" },
+      { id: 28, rank: 28, name: "Mushoku Tensei: Jobless Reincarnation", status: "fortsetzung", rating: 7.2, opEnd: "6/10", char1: "Paul Greyrat", char2: "Ruijerd Superdia", char3: "Roxy Migurdia", start: "25.12.2023", end: "22.6.2025", lang: "Deutsch", note: "", cover: "" },
+      { id: 29, rank: 29, name: "Demonslayer", status: "fortsetzung", rating: 7, opEnd: "10/10", char1: "Tengen Uzui", char2: "Giyū Tomioka", char3: "Muichiro Tokito", start: "16.02.2024", end: "17.08.2026", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 30, rank: 30, name: "Frieren", status: "fortsetzung", rating: 8.5, opEnd: "10/10", char1: "Stark", char2: "Methode", char3: "Genau", start: "17.07.2025", end: "02.06.2026", lang: "Deutsch", note: "", cover: "" },
+      { id: 31, rank: 31, name: "Hell's Paradise", status: "fortsetzung", rating: 7.5, opEnd: "10/10", char1: "Shion Yamada Asaemon", char2: "Gantetsusai Tamiya", char3: "Yuzuriha", start: "10.12.2023", end: "20.5.2026", lang: "Deutsch", note: "", cover: "" },
+      { id: 32, rank: 32, name: "Misfit of Demon Academy", status: "geschaut", rating: 9, opEnd: "10/10", char1: "Anos", char2: "Shin", char3: "Lay", start: "05.09.2023", end: "06.07.2025", lang: "Japanisch", note: "", cover: "" },
+      { id: 33, rank: 33, name: "Spy x Family", status: "fortsetzung", rating: 8, opEnd: "10/10", char1: "Loid Forger", char2: "Franky Franklin", char3: "Yuri Briar", start: "02.01.2024", end: "04.04.2026", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 34, rank: 34, name: "Sword Art Online", status: "geschaut", rating: 8, opEnd: "6/10", char1: "Kirito", char2: "Eugeo", char3: "Asuna", start: "08.09.2023", end: "26.12.2024", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 35, rank: 35, name: "Solo Leveling", status: "geschaut", rating: 7.2, opEnd: "8/10", char1: "Sung Jinwoo", char2: "Jinho Yoo", char3: "Kang Taeshik", start: "10.04.2024", end: "29.03.2025", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 36, rank: 36, name: "Dealing with Mikadono Sisters Is a Breeze", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 37, rank: 37, name: "Dandadan", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 38, rank: 38, name: "One-Punch Man", status: "fortsetzung", rating: 7.2, opEnd: "3/10", char1: "Zombieman", char2: "King", char3: "Garou", start: "21.12.2023", end: "14.3.2026", lang: "Deutsch", note: "Fehlt: Specials", cover: "" },
+      { id: 39, rank: 39, name: "The angel next door spoils me rotten", status: "fortsetzung", rating: 8, opEnd: "6/10", char1: "Mahiru Shiina", char2: "Amane Fujimiya", char3: "Itsuki Akazawa", start: "10.10.2023", end: "11.10.2023", lang: "Japanisch", note: "Manga: letzte staffel", cover: "" },
+      { id: 40, rank: 40, name: "Horimiya", status: "geschaut", rating: 8.1, opEnd: "9/10", char1: "Izumi Miyamura", char2: "Yuki Yoshikawa", char3: "Kouichi Shindou", start: "29.10.2023", end: "01.11.2023", lang: "Deutsch, Japanisch", note: "", cover: "" },
+      { id: 41, rank: 41, name: "Alya Sometimes Hides Her Feelings in Russian", status: "geschaut", rating: 7.8, opEnd: "7/10", char1: "Masachika Kuze", char2: "Yuki Suou", char3: "Nonoa Miyamae", start: "01.08.2025", end: "02.08.2025", lang: "Deutsch", note: "", cover: "" },
+      { id: 42, rank: 42, name: "The Disastrous Life of Saiki K.", status: "geschaut", rating: 7, opEnd: "4/10", char1: "Kusuo Saiki", char2: "Aiura Mikoto", char3: "Riki Nendō", start: "27.03.2024", end: "03.04.2024", lang: "Japanisch", note: "", cover: "" },
+      { id: 43, rank: 43, name: "The Disastrous Life of Saiki K.: Reawakened", status: "geschaut", rating: 7, opEnd: "2/10", char1: "Kusuo Saiki", char2: "Reita Toritsuka", char3: "Riki Nendō", start: "03.04.2024", end: "04.04.2024", lang: "Japanisch, Deutsch", note: "", cover: "" },
+      { id: 44, rank: 44, name: "Kaiju No. 8", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 45, rank: 45, name: "Naruto Shippuden", status: "geschaut", rating: 6.5, opEnd: "7/10", char1: "Obito", char2: "Itachi", char3: "Killerbee", start: "30.03.2023", end: "15.08.2023", lang: "Deutsch", note: "Fehlt: Filme, Specials", cover: "" },
+      { id: 46, rank: 46, name: "Vinland Saga", status: "geschaut", rating: 5.4, opEnd: "9/10", char1: "Thorfinn", char2: "Schlange", char3: "Thorkell", start: "04.04.2024", end: "10.04.2024", lang: "Deutsch", note: "", cover: "" },
+      { id: 47, rank: 47, name: "Naruto Classic", status: "geschaut", rating: 5, opEnd: "5/10", char1: "Kakashi", char2: "Itachi", char3: "Kimimaru", start: "11.01.2023", end: "30.03.2023", lang: "Deutsch", note: "Fehlt: Filme, Specials", cover: "" },
+      { id: 48, rank: 48, name: "Mashle", status: "geschaut", rating: 7.2, opEnd: "6/10", char1: "Mash Burnedead", char2: "Finn Ames", char3: "Orter Mádl", start: "02.08.2025", end: "10.08.2025", lang: "Deutsch", note: "", cover: "" },
+      { id: 49, rank: 49, name: "Vivy: Fluorite Eye's Song", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 50, rank: 50, name: "Our Dating Story: Meine erfahrene Freundin und ich", status: "geschaut", rating: 7, opEnd: "5/10", char1: "Ryuuto Kashima", char2: "Runa Shirakawa", char3: "Nikoru Yamana", start: "02.01.2024", end: "02.01.2024", lang: "Japanisch", note: "", cover: "" },
+      { id: 51, rank: 51, name: "Takt Op.Destiny", status: "geschaut", rating: 6.5, opEnd: "8/10", char1: "Takt Asashina", char2: "Destiny", char3: "Kenny", start: "13.11.2023", end: "15.11.2023", lang: "Japanisch", note: "", cover: "" },
+      { id: 52, rank: 52, name: "Reign of the Seven Spellblades", status: "geschaut", rating: 6.5, opEnd: "10/10", char1: "Oliver Horn", char2: "Ophelia Salvadori", char3: "Katie Aalto", start: "14.12.2023", end: "15.12.2023", lang: "Deutsch", note: "", cover: "" },
+      { id: 53, rank: 53, name: "Our Last Crusade or the Rise of a new world", status: "geschaut", rating: 6, opEnd: "8/10", char1: "Iska", char2: "Aliceliese Lou Nebulis IX", char3: "Jhin Syulargun", start: "24.02.2024", end: "17.07.2025", lang: "Japanisch", note: "", cover: "" },
+      { id: 54, rank: 54, name: "Noragami", status: "geschaut", rating: 5.4, opEnd: "6/10", char1: "Yato", char2: "Kofuku", char3: "Yukine", start: "03.03.2024", end: "08.03.2024", lang: "Deutsch", note: "", cover: "" },
+      { id: 55, rank: 55, name: "My First Girlfriend is a Gal", status: "geschaut", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 56, rank: 56, name: "Akashic Records of Bastard Magic Instructor", status: "geschaut", rating: 5.3, opEnd: "3/10", char1: "Glenn Radars", char2: "Albert Frazer", char3: "Rumia Tingel", start: "25.07.2025", end: "26.07.2025", lang: "Deutsch", note: "", cover: "" },
+      { id: 57, rank: 57, name: "Blood Lad", status: "geschaut", rating: 5.3, opEnd: "7/10", char1: "Staz Charlie Blood", char2: "Bell Hydra", char3: "Fuyumi Yanagi", start: "28.02.2024", end: "28.02.2024", lang: "Deutsch", note: "", cover: "" },
+      { id: 58, rank: 58, name: "The Aristocrat's Otherworldy Adventure", status: "geschaut", rating: 3.4, opEnd: "8/10", char1: "Cain von Silford", char2: "Claude", char3: "Silk von Santana", start: "12.12.2023", end: "14.12.2023", lang: "Deutsch", note: "", cover: "" },
+      { id: 59, rank: 59, name: "Rent-a-Girlfriend", status: "geschaut", rating: 1, opEnd: "6/10", char1: "Sumi", char2: "Ruka", char3: "Kazuya", start: "18.10.2023", end: "1.11.2025", lang: "Deutsch", note: "Manga: letzten beiden staffeln", cover: "" },
+      { id: 60, rank: 60, name: "Keijo!!!!!", status: "geschaut", rating: 0, opEnd: "1/10", char1: "Kazane", char2: "Non", char3: "Sayaka", start: "15.10.2023", end: "16.10.2023", lang: "Deutsch", note: "", cover: "" },
+      { id: 61, rank: null, name: "Undead Unluck", status: "offen", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 62, rank: null, name: "Death March to the Parallel World Rhapsody", status: "offen", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" },
+      { id: 63, rank: null, name: "RPG Real Estate", status: "offen", rating: null, opEnd: "", char1: "", char2: "", char3: "", start: "", end: "", lang: "", note: "", cover: "" }
+    ];
+    /* __INITIAL_DATA_END__ */
+
+    // =========================================================================
+    // 2. STATE & STORAGE (INDEXEDDB FÜR GROSSEN SPEICHER + AUTO-MIGRATION)
+    // =========================================================================
+    const STORAGE_KEY = "anivault_black_ranking_v2";
+    const WATCHLIST_STORAGE_KEY = "anivault_watchlist_v1";
+    const IDB_NAME = "AnimeListeDB";
+    const IDB_STORE = "appState";
+    let animeList = [];
+    let watchlist = [];
+    let activeStatusFilter = "all";
+    let confirmCallback = null;
+    let activeCoverAnimeId = null;
+    let dbPromise = null;
+    let saveQueue = Promise.resolve();
+
+    function openDB() {
+      if (dbPromise) return dbPromise;
+      dbPromise = new Promise((resolve, reject) => {
+        if (!("indexedDB" in window)) {
+          reject(new Error("IndexedDB nicht verfügbar"));
+          return;
+        }
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(IDB_STORE)) {
+            db.createObjectStore(IDB_STORE);
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+      return dbPromise;
+    }
+
+    async function idbGet(key) {
+      const db = await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(IDB_STORE, "readonly");
+        const req = tx.objectStore(IDB_STORE).get(key);
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function idbSet(key, value) {
+      const db = await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(IDB_STORE, "readwrite");
+        tx.objectStore(IDB_STORE).put(value, key);
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+
+    async function loadState() {
+      let loadedList = false;
+      let loadedWatchlist = false;
+
+      // 1. Primär aus IndexedDB laden (es sei denn, diese HTML-Datei enthält einen neueren eingebetteten Stand)
+      try {
+        const savedVersion = (await idbGet("dataExportVersion")) || 0;
+        const hasNewerEmbeddedData = DATA_EXPORT_VERSION > savedVersion;
+
+        if (!hasNewerEmbeddedData) {
+          const dbList = await idbGet("animeList");
+          if (Array.isArray(dbList) && dbList.length > 0) {
+            animeList = dbList;
+            loadedList = true;
+          }
+          const dbWatchlist = await idbGet("watchlist");
+          if (Array.isArray(dbWatchlist)) {
+            watchlist = dbWatchlist;
+            loadedWatchlist = true;
+          }
+        }
+      } catch (e) {
+        console.warn("IndexedDB Laden fehlgeschlagen, nutze Fallback:", e);
+      }
+
+      // 2. Falls noch nichts in IndexedDB liegt, einmalig aus localStorage migrieren
+      if (!loadedList && DATA_EXPORT_VERSION === 0) {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              animeList = parsed;
+              loadedList = true;
+            }
+          }
+        } catch (e) {
+          console.warn("Migration aus localStorage fehlgeschlagen:", e);
+        }
+      }
+
+      if (!loadedList) {
+        animeList = INITIAL_ANIME_DATA.map(item => ({ ...item }));
+      }
+
+      if (!loadedWatchlist && Array.isArray(INITIAL_WATCHLIST)) {
+        watchlist = [...INITIAL_WATCHLIST];
+        loadedWatchlist = true;
+      }
+
+      if (!loadedWatchlist) {
+        try {
+          const rawWatchlist = localStorage.getItem(WATCHLIST_STORAGE_KEY);
+          if (rawWatchlist) {
+            const parsedWl = JSON.parse(rawWatchlist);
+            if (Array.isArray(parsedWl)) {
+              watchlist = parsedWl;
+              loadedWatchlist = true;
+            }
+          }
+        } catch (e) {
+          console.warn("Watchlist-Migration fehlgeschlagen:", e);
+        }
+      }
+
+      const validIds = new Set(animeList.map(a => a.id));
+      if (loadedWatchlist) {
+        watchlist = watchlist.filter(id => validIds.has(id));
+      } else {
+        // Beim allerersten Start offene Animes als Vorschlag in die Watchlist legen
+        watchlist = animeList.filter(a => a.status === "offen").map(a => a.id);
+      }
+
+      saveState();
+    }
+
+    function saveState() {
+      // Schnappschuss erstellen, damit schnelle Änderungen sauber nacheinander gespeichert werden
+      const listSnapshot = animeList.map(item => ({ ...item }));
+      const watchlistSnapshot = [...watchlist];
+
+      saveQueue = saveQueue.then(async () => {
+        try {
+          await idbSet("animeList", listSnapshot);
+          await idbSet("watchlist", watchlistSnapshot);
+          await idbSet("dataExportVersion", DATA_EXPORT_VERSION);
+          // Alten, vollen localStorage-Eintrag aufräumen, sobald IndexedDB erfolgreich gespeichert hat
+          try {
+            localStorage.removeItem(STORAGE_KEY);
+            localStorage.removeItem(WATCHLIST_STORAGE_KEY);
+          } catch (_) {}
+        } catch (idbErr) {
+          console.warn("IndexedDB Speichern fehlgeschlagen, versuche localStorage:", idbErr);
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(listSnapshot));
+            localStorage.setItem(WATCHLIST_STORAGE_KEY, JSON.stringify(watchlistSnapshot));
+          } catch (lsErr) {
+            console.warn("Speichern fehlgeschlagen:", lsErr);
+            showToast("Speicher konnte nicht beschrieben werden. Bitte JSON-Backup herunterladen.");
+          }
+        }
+      });
+    }
+
+    // Bild per HTML5-Canvas auf max. 480px Breite & JPEG 0.82 optimieren (scharf & kompakt)
+    function compressImageFile(file, maxWidth = 480, quality = 0.82) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error("Datei konnte nicht gelesen werden."));
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onerror = () => reject(new Error("Ungültiges Bildformat."));
+          img.onload = () => {
+            let width = img.width;
+            let height = img.height;
+            if (width > maxWidth) {
+              height = Math.round((height * maxWidth) / width);
+              width = maxWidth;
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, width, height);
+            resolve(canvas.toDataURL("image/jpeg", quality));
+          };
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // =========================================================================
+    // 3. HILFSFUNKTIONEN (FARBEN, STATUS, RANG, FORMATIERUNG)
+    // =========================================================================
+    function escapeHTML(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function parseRating(val) {
+      if (val === null || val === undefined) return null;
+      const cleaned = String(val).replace("/10", "").replace(",", ".").trim();
+      if (cleaned === "") return null;
+      const num = parseFloat(cleaned);
+      return Number.isFinite(num) ? Math.max(0, Math.min(10, num)) : null;
+    }
+
+    function getRatingStyle(rating) {
+      if (rating === null || rating === undefined || Number.isNaN(rating)) {
+        return { cls: "rating-none", text: "—", isSpecial: false };
+      }
+      const formatted = Number.isInteger(rating) ? `${rating}/10` : `${rating.toFixed(1)}/10`;
+      if (rating >= 9) {
+        return { cls: "special-badge", text: `✦ ${formatted}`, isSpecial: true };
+      }
+      if (rating >= 7) {
+        return { cls: "rating-green", text: formatted, isSpecial: false };
+      }
+      if (rating >= 5) {
+        return { cls: "rating-yellow", text: formatted, isSpecial: false };
+      }
+      return { cls: "rating-red", text: formatted, isSpecial: false };
+    }
+
+    function getStatusMeta(status) {
+      switch (status) {
+        case "geschaut":
+          return {
+            label: "Geschaut",
+            badgeCls: "bg-emerald-500/15 text-emerald-400 border border-emerald-500/35",
+            dotCls: "bg-emerald-400",
+            accentBg: "bg-emerald-500"
+          };
+        case "fortsetzung":
+          return {
+            label: "Fortsetzung",
+            badgeCls: "bg-purple-500/15 text-purple-400 border border-purple-500/35",
+            dotCls: "bg-purple-400",
+            accentBg: "bg-purple-500"
+          };
+        default:
+          return {
+            label: "Offen",
+            badgeCls: "bg-orange-500/15 text-orange-400 border border-orange-500/35",
+            dotCls: "bg-orange-400",
+            accentBg: "bg-orange-500"
+          };
+      }
+    }
+
+    function getRankBadge(rank) {
+      if (rank === null || rank === undefined || rank === "") {
+        return `<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-bold bg-black/80 text-zinc-500 border border-[#222226] backdrop-blur-sm">—</span>`;
+      }
+      if (rank === 1) {
+        return `<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-black bg-black/80 text-amber-300 border border-amber-400/60 backdrop-blur-sm">#1</span>`;
+      }
+      if (rank === 2) {
+        return `<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-black bg-black/80 text-zinc-200 border border-zinc-300/55 backdrop-blur-sm">#2</span>`;
+      }
+      if (rank === 3) {
+        return `<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-black bg-black/80 text-orange-300 border border-orange-400/55 backdrop-blur-sm">#3</span>`;
+      }
+      return `<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-bold bg-black/80 text-zinc-300 border border-[#222226] backdrop-blur-sm">#${rank}</span>`;
+    }
+
+    function getLanguages(langStr) {
+      if (!langStr || typeof langStr !== "string") return [];
+      return langStr
+        .split(",")
+        .map(s => s.trim())
+        .filter(Boolean);
+    }
+
+    // =========================================================================
+    // 4. STATISTIKEN & GRID RENDERN
+    // =========================================================================
+    function renderStats() {
+      const total = animeList.length;
+      const watched = animeList.filter(a => a.status === "geschaut").length;
+      const sequel = animeList.filter(a => a.status === "fortsetzung").length;
+      const open = animeList.filter(a => a.status === "offen").length;
+      const rated = animeList.filter(a => a.rating !== null && a.rating !== undefined && !Number.isNaN(a.rating));
+      const avg = rated.length > 0
+        ? (rated.reduce((sum, a) => sum + Number(a.rating), 0) / rated.length).toFixed(2)
+        : "—";
+
+      document.getElementById("stat-total").textContent = total;
+      document.getElementById("stat-watched").textContent = watched;
+      document.getElementById("stat-sequel").textContent = sequel;
+      document.getElementById("stat-open").textContent = open;
+      document.getElementById("stat-avg").textContent = avg;
+    }
+
+    function getFilteredAndSortedList() {
+      const query = document.getElementById("search-input").value.trim().toLowerCase();
+      const sortBy = document.getElementById("sort-by").value;
+
+      const filtered = animeList.filter(anime => {
+        if (activeStatusFilter !== "all" && anime.status !== activeStatusFilter) {
+          return false;
+        }
+        if (query) {
+          const haystack = [
+            anime.name,
+            anime.char1,
+            anime.char2,
+            anime.char3,
+            anime.note,
+            anime.lang
+          ].join(" ").toLowerCase();
+          if (!haystack.includes(query)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortBy === "rank-asc") {
+          const ra = a.rank ?? 999999;
+          const rb = b.rank ?? 999999;
+          if (ra !== rb) return ra - rb;
+          return a.name.localeCompare(b.name, "de");
+        }
+        if (sortBy === "rating-desc") {
+          const ra = a.rating ?? -1;
+          const rb = b.rating ?? -1;
+          if (rb !== ra) return rb - ra;
+          return (a.rank ?? 999999) - (b.rank ?? 999999);
+        }
+        if (sortBy === "rating-asc") {
+          const ra = a.rating ?? 999;
+          const rb = b.rating ?? 999;
+          if (ra !== rb) return ra - rb;
+          return (a.rank ?? 999999) - (b.rank ?? 999999);
+        }
+        if (sortBy === "title-asc") {
+          return a.name.localeCompare(b.name, "de");
+        }
+        return 0;
+      });
+
+      return filtered;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("anime-grid");
+      const empty = document.getElementById("empty-state");
+      const countEl = document.getElementById("results-count");
+      const list = getFilteredAndSortedList();
+
+      countEl.textContent = `${list.length} ${list.length === 1 ? "Anime" : "Animes"} angezeigt`;
+
+      if (list.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      grid.innerHTML = list.map(anime => {
+        const ratingInfo = getRatingStyle(anime.rating);
+        const statusInfo = getStatusMeta(anime.status);
+        const langs = getLanguages(anime.lang);
+        const hasNote = Boolean(anime.note && anime.note.trim() !== "");
+        const hasCover = Boolean(anime.cover && anime.cover.trim() !== "");
+        const wlPos = watchlist.indexOf(anime.id);
+
+        return `
+          <article onclick="openDetailModal(${anime.id})" class="group min-w-0 flex flex-col rounded-2xl overflow-hidden bg-[#0d0d0f] hover:bg-[#141417] border border-[#222226] hover:border-[#323238] transition-all duration-200 cursor-pointer ${ratingInfo.isSpecial ? "special-card" : ""}">
+            <!-- Einheitlicher Standard-Cover-Bereich (exakt gleiche Größe im 2:3-Format) -->
+            <div class="relative w-full aspect-[2/3] bg-[#060608] overflow-hidden border-b border-[#1c1c20] shrink-0">
+              ${hasCover ? `
+                <!-- Einheitliche Füllung (object-cover object-top): alle Cover haben exakt dieselbe Größe -->
+                <img src="${escapeHTML(anime.cover)}" alt="${escapeHTML(anime.name)}" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300" onerror="this.style.display='none'" />
+              ` : `
+                <!-- Einheitlicher Platzhalter ohne Cover -->
+                <div class="w-full h-full flex flex-col items-center justify-center gap-2.5 p-4 text-center bg-gradient-to-b from-[#0a0a0d] to-black">
+                  <div class="w-11 h-11 rounded-2xl bg-[#111115] border border-[#222226] flex items-center justify-center text-zinc-600 group-hover:text-zinc-400 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                  </div>
+                  <button type="button" onclick="openCoverModal(event, ${anime.id})" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#141417] hover:bg-zinc-800 text-zinc-300 hover:text-white border border-[#27272a] hover:border-zinc-500 transition cursor-pointer">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+                    <span>Cover hinzufügen</span>
+                  </button>
+                </div>
+              `}
+
+              <!-- Rang & Watchlist oben links auf dem Cover -->
+              <div class="absolute top-2.5 left-2.5 z-[2] flex items-center gap-1.5 flex-wrap">
+                ${getRankBadge(anime.rank)}
+                ${wlPos !== -1 ? `
+                  <span title="Auf deiner Watchlist (Platz ${wlPos + 1})" class="inline-flex items-center px-2 py-0.5 rounded-lg text-[10px] font-extrabold bg-black/80 text-sky-300 border border-sky-500/50 backdrop-blur-sm">
+                    Next #${wlPos + 1}
+                  </span>
+                ` : ""}
+              </div>
+
+              <!-- Cover-Ändern-Button oben rechts (wenn Cover vorhanden) -->
+              ${hasCover ? `
+                <button type="button" onclick="openCoverModal(event, ${anime.id})" title="Cover ändern" class="absolute top-2.5 right-2.5 z-[2] inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-[11px] font-bold bg-black/80 hover:bg-black text-zinc-200 hover:text-white border border-white/15 backdrop-blur-sm transition cursor-pointer">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                  <span>Cover</span>
+                </button>
+              ` : ""}
+            </div>
+
+            <div class="p-3.5 flex flex-col flex-1 justify-between gap-3">
+              <!-- Status im schwarzen Feld, Titel & Lieblingsfigur -->
+              <div class="space-y-2">
+                <div class="flex items-center">
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg text-[11px] font-bold ${statusInfo.badgeCls}">
+                    <span class="w-1.5 h-1.5 rounded-full ${statusInfo.dotCls}"></span>
+                    ${statusInfo.label}
+                  </span>
+                </div>
+                <div class="space-y-1">
+                  <h3 class="text-sm sm:text-[15px] font-extrabold leading-snug text-white line-clamp-2 min-h-[2.5rem] group-hover:text-zinc-100" title="${escapeHTML(anime.name)}">
+                    ${escapeHTML(anime.name)}
+                  </h3>
+                  ${anime.char1 ? `
+                    <div class="text-xs text-zinc-400 truncate">
+                      <span class="text-zinc-600 font-semibold">★</span> ${escapeHTML(anime.char1)}
+                    </div>
+                  ` : ""}
+                </div>
+              </div>
+
+              <!-- Conditional Note (NUR wenn Text vorhanden ist) -->
+              ${hasNote ? `
+                <div class="px-2.5 py-1.5 rounded-xl bg-black border border-[#222226] text-[11px] text-zinc-300 leading-relaxed line-clamp-2">
+                  <span class="text-zinc-500 font-bold uppercase tracking-wider mr-1">Notiz:</span>${escapeHTML(anime.note.trim())}
+                </div>
+              ` : ""}
+
+              <!-- Bottom Row: Rating, OP/ED & Languages -->
+              <div class="flex items-center justify-between gap-2 pt-2.5 border-t border-[#1c1c20]">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-xl text-xs font-extrabold tracking-tight ${ratingInfo.cls}">
+                  ${ratingInfo.text}
+                </span>
+
+                <div class="flex items-center gap-1.5 text-[11px] text-zinc-500">
+                  ${anime.opEnd ? `<span class="font-semibold text-zinc-400">♪ ${escapeHTML(anime.opEnd)}</span>` : ""}
+                  ${langs.length > 0 ? `
+                    <div class="flex items-center gap-1">
+                      ${langs.map(l => {
+                        const short = l.toLowerCase().startsWith("de") ? "DE" : l.toLowerCase().startsWith("ja") ? "JP" : l.toLowerCase().startsWith("en") ? "EN" : l.slice(0, 2).toUpperCase();
+                        return `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-black text-zinc-400 border border-[#222226]">${escapeHTML(short)}</span>`;
+                      }).join("")}
+                    </div>
+                  ` : ""}
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 5. DIREKTES INLINE-EDITING IN DER GEÖFFNETEN KACHEL & DETAIL MODAL
+    // =========================================================================
+    window.cycleDetailStatus = function(event, id) {
+      if (event) event.stopPropagation();
+      const idx = animeList.findIndex(a => a.id === id);
+      if (idx === -1) return;
+      const order = ["geschaut", "fortsetzung", "offen"];
+      const current = animeList[idx].status || "offen";
+      const next = order[(order.indexOf(current) + 1) % order.length];
+      animeList[idx].status = next;
+      saveState();
+      renderStats();
+      renderGrid();
+      openDetailModal(id);
+      showToast(`Status geändert: ${getStatusMeta(next).label}`);
+    };
+
+    window.startDetailInlineEdit = function(event, id, field, el) {
+      if (event) event.stopPropagation();
+      if (!el || el.dataset.editing === "1") return;
+      const idx = animeList.findIndex(a => a.id === id);
+      if (idx === -1) return;
+
+      const anime = animeList[idx];
+      el.dataset.editing = "1";
+
+      const isTextarea = field === "note";
+      const input = document.createElement(isTextarea ? "textarea" : "input");
+
+      if (field === "rank") {
+        input.type = "number";
+        input.min = "1";
+        input.placeholder = "Rang";
+        input.value = anime.rank ?? "";
+        input.className = "w-20 px-2.5 py-1 rounded-lg bg-black text-white text-xs font-bold border border-zinc-400 outline-none";
+      } else if (field === "rating") {
+        input.type = "number";
+        input.step = "0.1";
+        input.min = "0";
+        input.max = "10";
+        input.placeholder = "0 – 10";
+        input.value = anime.rating !== null && anime.rating !== undefined ? anime.rating : "";
+        input.className = "w-24 px-2.5 py-1 rounded-xl bg-[#0d0d0f] text-white text-sm font-black border border-zinc-400 outline-none";
+      } else if (field === "name") {
+        input.type = "text";
+        input.placeholder = "Anime-Titel";
+        input.value = anime.name || "";
+        input.className = "w-full px-3 py-1.5 rounded-xl bg-black text-white text-lg sm:text-xl font-black border border-zinc-400 outline-none";
+      } else if (field === "note") {
+        input.rows = 3;
+        input.placeholder = "Notiz eingeben (leer lassen zum Entfernen)...";
+        input.value = anime.note || "";
+        input.className = "w-full px-3 py-2 rounded-xl bg-[#0d0d0f] text-white text-sm border border-zinc-400 outline-none resize-y";
+      } else if (field === "opEnd") {
+        input.type = "text";
+        input.placeholder = "z. B. 9/10";
+        input.value = anime.opEnd || "";
+        input.className = "w-28 px-2.5 py-1 rounded-lg bg-[#0d0d0f] text-white text-base font-extrabold border border-zinc-400 outline-none";
+      } else if (field === "start" || field === "end") {
+        input.type = "text";
+        input.placeholder = "TT.MM.JJJJ";
+        input.value = anime[field] || "";
+        input.className = "w-28 px-2 py-0.5 rounded-lg bg-[#0d0d0f] text-white text-xs font-bold border border-zinc-400 outline-none";
+      } else if (field === "lang") {
+        input.type = "text";
+        input.placeholder = "Deutsch, Japanisch";
+        input.value = anime.lang || "";
+        input.className = "w-56 px-2.5 py-1 rounded-lg bg-black text-white text-xs font-semibold border border-zinc-400 outline-none";
+      } else {
+        // char1, char2, char3
+        input.type = "text";
+        input.placeholder = "Figur eingeben...";
+        input.value = anime[field] || "";
+        input.className = "w-full px-2 py-1 rounded-lg bg-black text-white text-sm font-bold border border-zinc-400 outline-none";
+      }
+
+      el.replaceWith(input);
+      input.focus();
+      if (!isTextarea && input.select) input.select();
+
+      let finished = false;
+      const commit = () => {
+        if (finished) return;
+        finished = true;
+        const val = input.value.trim();
+
+        if (field === "name") {
+          if (val) animeList[idx].name = val;
+        } else if (field === "rank") {
+          animeList[idx].rank = val !== "" ? parseInt(val, 10) : null;
+        } else if (field === "rating") {
+          animeList[idx].rating = parseRating(val);
+        } else {
+          animeList[idx][field] = val;
+        }
+
+        saveState();
+        renderStats();
+        renderGrid();
+        openDetailModal(id);
+      };
+
+      const cancel = () => {
+        if (finished) return;
+        finished = true;
+        openDetailModal(id);
+      };
+
+      input.addEventListener("blur", commit);
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          cancel();
+        } else if (e.key === "Enter" && (!isTextarea || e.ctrlKey || e.metaKey)) {
+          e.preventDefault();
+          commit();
+        }
+      });
+    };
+
+    window.openDetailModal = function(id) {
+      const anime = animeList.find(a => a.id === id);
+      if (!anime) return;
+
+      const ratingInfo = getRatingStyle(anime.rating);
+      const statusInfo = getStatusMeta(anime.status);
+      const langs = getLanguages(anime.lang);
+      const hasNote = Boolean(anime.note && anime.note.trim() !== "");
+      const hasCover = Boolean(anime.cover && anime.cover.trim() !== "");
+      const wlPos = watchlist.indexOf(anime.id);
+      const isInWatchlist = wlPos !== -1;
+
+      const topAccent = document.getElementById("detail-top-accent");
+      topAccent.className = ratingInfo.isSpecial
+        ? "h-1.5 w-full special-top-bar"
+        : `h-1.5 w-full ${statusInfo.accentBg}`;
+
+      document.getElementById("detail-content").innerHTML = `
+        <div class="space-y-5">
+          ${hasCover ? `
+            <div class="relative w-full h-72 rounded-2xl overflow-hidden bg-black border border-[#222226] flex items-center justify-center">
+              <img src="${escapeHTML(anime.cover)}" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-2xl opacity-35 scale-110 pointer-events-none" />
+              <img src="${escapeHTML(anime.cover)}" alt="${escapeHTML(anime.name)}" class="relative z-[1] max-h-full max-w-full object-contain" />
+            </div>
+          ` : ""}
+
+          <!-- Badges (Rang & Status direkt klickbar) -->
+          <div class="flex flex-wrap items-center gap-2 pr-10">
+            <div onclick="startDetailInlineEdit(event, ${anime.id}, 'rank', this)" title="Klicken zum Bearbeiten des Rangs" class="inline-editable rounded-lg cursor-text">
+              ${getRankBadge(anime.rank)}
+            </div>
+            <button type="button" onclick="cycleDetailStatus(event, ${anime.id})" title="Klicken zum Status-Wechsel" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg text-xs font-bold hover:brightness-125 transition cursor-pointer ${statusInfo.badgeCls}">
+              <span class="w-1.5 h-1.5 rounded-full ${statusInfo.dotCls}"></span>
+              ${statusInfo.label}
+            </button>
+            <span class="text-[11px] text-zinc-500 ml-auto hidden sm:inline">Klicke ein Feld zum Bearbeiten</span>
+          </div>
+
+          <!-- Title (Inline Editable) -->
+          <h2 onclick="startDetailInlineEdit(event, ${anime.id}, 'name', this)" title="Klicken zum Bearbeiten des Titels" class="inline-editable rounded-lg text-xl sm:text-2xl font-black text-white leading-snug cursor-text">${escapeHTML(anime.name)}</h2>
+
+          <!-- Key Metrics (Alle direkt bearbeitbar) -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div class="p-3.5 rounded-2xl bg-black border border-[#222226]">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500">Rating</div>
+              <div class="mt-2">
+                <span onclick="startDetailInlineEdit(event, ${anime.id}, 'rating', this)" title="Rating bearbeiten (0–10)" class="inline-editable inline-flex items-center px-3 py-1 rounded-xl text-sm font-black cursor-text ${ratingInfo.cls}">
+                  ${ratingInfo.text}
+                </span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-black border border-[#222226]">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500">OP / ED</div>
+              <div onclick="startDetailInlineEdit(event, ${anime.id}, 'opEnd', this)" title="OP/ED bearbeiten" class="inline-editable rounded-lg mt-2 text-lg font-extrabold cursor-text ${anime.opEnd ? "text-white" : "text-zinc-600"}">
+                ${escapeHTML(anime.opEnd || "—")}
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-black border border-[#222226] col-span-2 sm:col-span-1">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500">Zeitraum</div>
+              <div class="mt-2 flex flex-wrap items-center gap-1 text-xs sm:text-sm font-bold text-zinc-200">
+                <span onclick="startDetailInlineEdit(event, ${anime.id}, 'start', this)" title="Startdatum bearbeiten" class="inline-editable rounded px-1 cursor-text ${anime.start ? "text-zinc-200" : "text-zinc-600"}">${escapeHTML(anime.start || "Start")}</span>
+                <span class="text-zinc-600">–</span>
+                <span onclick="startDetailInlineEdit(event, ${anime.id}, 'end', this)" title="Enddatum bearbeiten" class="inline-editable rounded px-1 cursor-text ${anime.end ? "text-zinc-200" : "text-zinc-600"}">${escapeHTML(anime.end || "Ende")}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Languages (Inline Editable) -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-zinc-500">Sprache:</span>
+            <div onclick="startDetailInlineEdit(event, ${anime.id}, 'lang', this)" title="Sprache bearbeiten" class="inline-editable rounded-lg flex flex-wrap items-center gap-1.5 cursor-text">
+              ${langs.length > 0
+                ? langs.map(l => `<span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-black text-zinc-300 border border-[#222226]">${escapeHTML(l)}</span>`).join("")
+                : `<span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-black text-zinc-500 border border-dashed border-[#27272a]">+ Sprache hinzufügen</span>`
+              }
+            </div>
+          </div>
+
+          <!-- Top 3 Favorite Characters (Alle 3 direkt bearbeitbar) -->
+          <div class="p-4 rounded-2xl bg-black border border-[#222226] space-y-2.5">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500">Top 3 Lieblingsfiguren</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="p-2.5 rounded-xl bg-[#0d0d0f] border border-amber-500/30">
+                <div class="text-[10px] font-extrabold uppercase text-amber-400">1. Platz</div>
+                <div onclick="startDetailInlineEdit(event, ${anime.id}, 'char1', this)" title="1. Beste Figur bearbeiten" class="inline-editable rounded text-sm font-bold mt-0.5 truncate cursor-text ${anime.char1 ? "text-white" : "text-zinc-600"}">${escapeHTML(anime.char1 || "— hinzufügen")}</div>
+              </div>
+              <div class="p-2.5 rounded-xl bg-[#0d0d0f] border border-zinc-600/40">
+                <div class="text-[10px] font-extrabold uppercase text-zinc-400">2. Platz</div>
+                <div onclick="startDetailInlineEdit(event, ${anime.id}, 'char2', this)" title="2. Beste Figur bearbeiten" class="inline-editable rounded text-sm font-bold mt-0.5 truncate cursor-text ${anime.char2 ? "text-white" : "text-zinc-600"}">${escapeHTML(anime.char2 || "— hinzufügen")}</div>
+              </div>
+              <div class="p-2.5 rounded-xl bg-[#0d0d0f] border border-orange-500/30">
+                <div class="text-[10px] font-extrabold uppercase text-orange-400">3. Platz</div>
+                <div onclick="startDetailInlineEdit(event, ${anime.id}, 'char3', this)" title="3. Beste Figur bearbeiten" class="inline-editable rounded text-sm font-bold mt-0.5 truncate cursor-text ${anime.char3 ? "text-white" : "text-zinc-600"}">${escapeHTML(anime.char3 || "— hinzufügen")}</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Notiz (in der Übersicht nur sichtbar wenn befüllt; hier direkt bearbeit-/hinzufügbar) -->
+          ${hasNote ? `
+            <div class="p-4 rounded-2xl bg-black border border-[#222226] space-y-1">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-500">Notiz</div>
+              <p onclick="startDetailInlineEdit(event, ${anime.id}, 'note', this)" title="Notiz bearbeiten" class="inline-editable rounded text-sm text-zinc-200 whitespace-pre-wrap leading-relaxed cursor-text">${escapeHTML(anime.note.trim())}</p>
+            </div>
+          ` : `
+            <button type="button" onclick="startDetailInlineEdit(event, ${anime.id}, 'note', this)" class="w-full py-2.5 px-4 rounded-2xl bg-black hover:bg-[#0d0d0f] border border-dashed border-[#27272a] hover:border-zinc-500 text-xs font-semibold text-zinc-500 hover:text-zinc-300 transition cursor-pointer text-left">
+              + Notiz hinzufügen
+            </button>
+          `}
+
+          <!-- Footer Actions -->
+          <div class="flex flex-wrap items-center justify-end gap-2.5 pt-4 border-t border-[#222226]">
+            <button type="button" onclick="toggleWatchlist(${anime.id})" class="mr-auto px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${isInWatchlist ? "bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-400/50" : "bg-black hover:bg-zinc-900 text-zinc-200 border border-[#222226]"}">
+              ${isInWatchlist ? `★ Watchlist (#${wlPos + 1})` : "+ Watchlist"}
+            </button>
+            <button type="button" onclick="openCoverModal(event, ${anime.id})" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-black hover:bg-zinc-900 text-zinc-200 border border-[#222226] transition cursor-pointer">
+              ${hasCover ? "Cover ändern" : "+ Cover"}
+            </button>
+            <button type="button" onclick="deleteAnime(${anime.id})" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/30 transition cursor-pointer">
+              Löschen
+            </button>
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById("detail-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    };
+
+    function closeDetailModal() {
+      const modal = document.getElementById("detail-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // =========================================================================
+    // 6. HINZUFÜGEN / BEARBEITEN / LÖSCHEN
+    // =========================================================================
+    window.openFormModal = function(id = null) {
+      closeDetailModal();
+      const form = document.getElementById("anime-form");
+      form.reset();
+
+      if (id !== null) {
+        const anime = animeList.find(a => a.id === id);
+        if (!anime) return;
+        document.getElementById("form-modal-title").textContent = "Anime bearbeiten";
+        document.getElementById("field-id").value = anime.id;
+        document.getElementById("field-name").value = anime.name || "";
+        document.getElementById("field-rank").value = anime.rank ?? "";
+        document.getElementById("field-status").value = anime.status || "offen";
+        document.getElementById("field-rating").value = anime.rating !== null && anime.rating !== undefined ? anime.rating : "";
+        document.getElementById("field-oped").value = anime.opEnd || "";
+        document.getElementById("field-char1").value = anime.char1 || "";
+        document.getElementById("field-char2").value = anime.char2 || "";
+        document.getElementById("field-char3").value = anime.char3 || "";
+        document.getElementById("field-start").value = anime.start || "";
+        document.getElementById("field-end").value = anime.end || "";
+        document.getElementById("field-lang").value = anime.lang || "";
+        document.getElementById("field-note").value = anime.note || "";
+        updateFormCoverPreview(anime.cover || "");
+      } else {
+        document.getElementById("form-modal-title").textContent = "Neuen Anime hinzufügen";
+        document.getElementById("field-id").value = "";
+        document.getElementById("field-status").value = "geschaut";
+        updateFormCoverPreview("");
+      }
+
+      const modal = document.getElementById("form-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    };
+
+    function updateFormCoverPreview(src) {
+      const input = document.getElementById("field-cover");
+      const wrap = document.getElementById("form-cover-preview-wrap");
+      const img = document.getElementById("form-cover-preview");
+      const removeBtn = document.getElementById("form-cover-remove");
+      input.value = src || "";
+      if (src && src.trim() !== "") {
+        img.src = src;
+        wrap.classList.remove("hidden");
+        removeBtn.classList.remove("hidden");
+      } else {
+        img.src = "";
+        wrap.classList.add("hidden");
+        removeBtn.classList.add("hidden");
+      }
+    }
+
+    function closeFormModal() {
+      const modal = document.getElementById("form-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    window.deleteAnime = function(id) {
+      const anime = animeList.find(a => a.id === id);
+      if (!anime) return;
+      openConfirm(
+        "Anime löschen?",
+        `Möchtest du "${anime.name}" wirklich aus deiner Liste entfernen?`,
+        () => {
+          animeList = animeList.filter(a => a.id !== id);
+          watchlist = watchlist.filter(wId => wId !== id);
+          saveState();
+          closeDetailModal();
+          renderStats();
+          renderWatchlistBadge();
+          renderGrid();
+          showToast(`"${anime.name}" gelöscht.`);
+        }
+      );
+    };
+
+    // =========================================================================
+    // 6A. WATCHLIST FUNKTIONEN
+    // =========================================================================
+    function renderWatchlistBadge() {
+      const badge = document.getElementById("watchlist-count-badge");
+      if (badge) badge.textContent = watchlist.length;
+      const modalBadge = document.getElementById("watchlist-modal-count");
+      if (modalBadge) modalBadge.textContent = watchlist.length;
+    }
+
+    window.toggleWatchlist = function(id) {
+      const anime = animeList.find(a => a.id === id);
+      if (!anime) return;
+      const idx = watchlist.indexOf(id);
+      if (idx !== -1) {
+        watchlist.splice(idx, 1);
+        showToast(`"${anime.name}" von der Watchlist entfernt.`);
+      } else {
+        watchlist.push(id);
+        showToast(`"${anime.name}" zur Watchlist hinzugefügt (#${watchlist.length}).`);
+      }
+      saveState();
+      renderWatchlistBadge();
+      renderGrid();
+      const detailModal = document.getElementById("detail-modal");
+      if (!detailModal.classList.contains("hidden")) {
+        openDetailModal(id);
+      }
+      const wlModal = document.getElementById("watchlist-modal");
+      if (!wlModal.classList.contains("hidden")) {
+        renderWatchlistModal();
+      }
+    };
+
+    window.moveWatchlistItem = function(id, direction) {
+      const idx = watchlist.indexOf(id);
+      if (idx === -1) return;
+      const targetIdx = idx + direction;
+      if (targetIdx < 0 || targetIdx >= watchlist.length) return;
+      const temp = watchlist[idx];
+      watchlist[idx] = watchlist[targetIdx];
+      watchlist[targetIdx] = temp;
+      saveState();
+      renderWatchlistModal();
+      renderGrid();
+    };
+
+    window.markWatchlistAsWatched = function(id) {
+      const idx = animeList.findIndex(a => a.id === id);
+      if (idx === -1) return;
+      animeList[idx].status = "geschaut";
+      watchlist = watchlist.filter(wId => wId !== id);
+      saveState();
+      renderStats();
+      renderWatchlistBadge();
+      renderWatchlistModal();
+      renderGrid();
+      showToast(`"${animeList[idx].name}" als Geschaut markiert & abgehakt.`);
+    };
+
+    function openWatchlistModal() {
+      renderWatchlistModal();
+      const modal = document.getElementById("watchlist-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeWatchlistModal() {
+      const modal = document.getElementById("watchlist-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function renderWatchlistModal() {
+      renderWatchlistBadge();
+
+      const select = document.getElementById("watchlist-existing-select");
+      const wlSet = new Set(watchlist);
+      const available = animeList
+        .filter(a => !wlSet.has(a.id))
+        .sort((a, b) => {
+          const prio = { offen: 0, fortsetzung: 1, geschaut: 2 };
+          const pa = prio[a.status] ?? 2;
+          const pb = prio[b.status] ?? 2;
+          if (pa !== pb) return pa - pb;
+          return a.name.localeCompare(b.name, "de");
+        });
+
+      select.innerHTML = `<option value="">Aus deiner Liste zur Watchlist hinzufügen (${available.length} verfügbar)...</option>` +
+        available.map(a => {
+          const st = getStatusMeta(a.status).label;
+          return `<option value="${a.id}">${escapeHTML(a.name)} (${st})</option>`;
+        }).join("");
+
+      const container = document.getElementById("watchlist-items");
+      if (watchlist.length === 0) {
+        container.innerHTML = `
+          <div class="py-10 text-center rounded-2xl bg-black border border-dashed border-[#27272a]">
+            <p class="text-sm font-bold text-zinc-300">Deine Watchlist ist leer</p>
+            <p class="text-xs text-zinc-500 mt-1">Wähle oben einen Anime aus deiner Liste oder tippe einen neuen Titel ein.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = watchlist.map((id, index) => {
+        const anime = animeList.find(a => a.id === id);
+        if (!anime) return "";
+        const statusInfo = getStatusMeta(anime.status);
+        const hasCover = Boolean(anime.cover && anime.cover.trim() !== "");
+
+        return `
+          <div class="flex items-center gap-3 p-3 rounded-2xl bg-black border border-[#222226] hover:border-[#323238] transition">
+            <!-- Priority Number & Up/Down -->
+            <div class="flex flex-col items-center gap-1 shrink-0">
+              <button type="button" onclick="moveWatchlistItem(${anime.id}, -1)" ${index === 0 ? "disabled" : ""} title="Nach oben" class="p-1 rounded-lg bg-[#141417] hover:bg-zinc-800 text-zinc-400 hover:text-white disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+              </button>
+              <span class="text-xs font-black text-sky-300">#${index + 1}</span>
+              <button type="button" onclick="moveWatchlistItem(${anime.id}, 1)" ${index === watchlist.length - 1 ? "disabled" : ""} title="Nach unten" class="p-1 rounded-lg bg-[#141417] hover:bg-zinc-800 text-zinc-400 hover:text-white disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+            </div>
+
+            ${hasCover ? `
+              <img src="${escapeHTML(anime.cover)}" alt="" class="w-11 aspect-[2/3] rounded-xl object-contain bg-[#060608] border border-[#222226] shrink-0" />
+            ` : ""}
+
+            <!-- Title & Meta -->
+            <div onclick="closeWatchlistModal(); openDetailModal(${anime.id})" class="flex-1 min-w-0 cursor-pointer">
+              <div class="text-sm font-extrabold text-white truncate hover:text-sky-300 transition">${escapeHTML(anime.name)}</div>
+              <div class="flex flex-wrap items-center gap-1.5 mt-1">
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold ${statusInfo.badgeCls}">
+                  <span class="w-1.5 h-1.5 rounded-full ${statusInfo.dotCls}"></span>
+                  ${statusInfo.label}
+                </span>
+                ${anime.note ? `<span class="text-[11px] text-zinc-500 truncate max-w-[200px]">${escapeHTML(anime.note)}</span>` : ""}
+              </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="markWatchlistAsWatched(${anime.id})" title="Als Geschaut abhaken" class="px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/35 transition cursor-pointer">
+                ✓ Geschaut
+              </button>
+              <button type="button" onclick="toggleWatchlist(${anime.id})" title="Von Watchlist entfernen" class="p-1.5 rounded-xl bg-[#141417] hover:bg-red-500/20 text-zinc-400 hover:text-red-400 border border-[#222226] transition cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 6B. QUICK COVER MODAL & IMPORT / BACKUP
+    // =========================================================================
+    window.openCoverModal = function(event, id) {
+      if (event) event.stopPropagation();
+      const anime = animeList.find(a => a.id === id);
+      if (!anime) return;
+
+      activeCoverAnimeId = id;
+      document.getElementById("cover-modal-subtitle").textContent = anime.name;
+      document.getElementById("cover-file-input").value = "";
+
+      const hasCover = Boolean(anime.cover && anime.cover.trim() !== "");
+      const previewWrap = document.getElementById("cover-modal-preview-wrap");
+      const previewImg = document.getElementById("cover-modal-preview");
+      const removeBtn = document.getElementById("cover-remove-btn");
+      const urlInput = document.getElementById("cover-url-input");
+
+      if (hasCover) {
+        previewImg.src = anime.cover;
+        previewWrap.classList.remove("hidden");
+        removeBtn.classList.remove("hidden");
+        urlInput.value = anime.cover.startsWith("data:") ? "" : anime.cover;
+      } else {
+        previewImg.src = "";
+        previewWrap.classList.add("hidden");
+        removeBtn.classList.add("hidden");
+        urlInput.value = "";
+      }
+
+      const modal = document.getElementById("cover-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    };
+
+    function closeCoverModal() {
+      const modal = document.getElementById("cover-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      activeCoverAnimeId = null;
+    }
+
+    function saveCoverForActiveAnime(coverData) {
+      if (activeCoverAnimeId === null) return;
+      const idx = animeList.findIndex(a => a.id === activeCoverAnimeId);
+      if (idx === -1) return;
+      animeList[idx].cover = coverData;
+      saveState();
+      renderGrid();
+      const detailModal = document.getElementById("detail-modal");
+      if (!detailModal.classList.contains("hidden")) {
+        openDetailModal(activeCoverAnimeId);
+      }
+      closeCoverModal();
+      showToast(coverData ? "Cover gespeichert." : "Cover entfernt.");
+    }
+
+    function openBackupModal() {
+      const modal = document.getElementById("backup-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeBackupModal() {
+      const modal = document.getElementById("backup-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function exportStandaloneHTML() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+
+        // Nur das eigene Stylesheet behalten (Tailwind-CDN erzeugt seine Styles beim Laden neu)
+        clone.querySelectorAll("style").forEach(st => {
+          if (st.id !== "app-custom-styles") st.remove();
+        });
+
+        // Dynamische Bereiche leeren & alle Modals schließen
+        ["anime-grid", "detail-content", "watchlist-items", "toast-container"].forEach(id => {
+          const el = clone.querySelector(`#${id}`);
+          if (el) el.innerHTML = "";
+        });
+
+        const searchEl = clone.querySelector("#search-input");
+        if (searchEl) searchEl.setAttribute("value", "");
+
+        ["detail-modal", "form-modal", "cover-modal", "watchlist-modal", "backup-modal", "confirm-modal"].forEach(id => {
+          const m = clone.querySelector(`#${id}`);
+          if (m) {
+            m.classList.add("hidden");
+            m.classList.remove("flex");
+          }
+        });
+
+        // Aktuelle Anime-Liste (inkl. aller Cover) und Watchlist fest ins Skript einbetten
+        const scriptEl = clone.querySelector("#app-script");
+        if (!scriptEl) throw new Error("App-Skript nicht gefunden.");
+
+        const safeJSON = (obj) => JSON.stringify(obj).replace(/<\/script/gi, "<\\/script");
+        const embeddedBlock =
+          `/* __INITIAL_DATA_START__ */\n` +
+          `    const DATA_EXPORT_VERSION = ${Date.now()};\n` +
+          `    const INITIAL_WATCHLIST = ${safeJSON(watchlist)};\n` +
+          `    const INITIAL_ANIME_DATA = ${safeJSON(animeList)};\n` +
+          `    /* __INITIAL_DATA_END__ */`;
+
+        scriptEl.textContent = scriptEl.textContent.replace(
+          /\/\* __INITIAL_DATA_START__ \*\/[\s\S]*?\/\* __INITIAL_DATA_END__ \*\//,
+          () => embeddedBlock
+        );
+
+        const fullHTML = "<!DOCTYPE html>\n" + clone.outerHTML;
+        const blob = new Blob([fullHTML], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "index.html";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast("Fertige index.html mit allen Daten & Covern heruntergeladen!");
+      } catch (err) {
+        console.error("HTML-Export fehlgeschlagen:", err);
+        showToast("Fehler beim Exportieren der HTML-Datei.");
+      }
+    }
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let cell = "";
+      let inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+        if (inQuotes) {
+          if (ch === '"' && next === '"') {
+            cell += '"';
+            i++;
+          } else if (ch === '"') {
+            inQuotes = false;
+          } else {
+            cell += ch;
+          }
+        } else {
+          if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === "," || ch === ";") {
+            row.push(cell.trim());
+            cell = "";
+          } else if (ch === "\n" || (ch === "\r" && next === "\n")) {
+            if (ch === "\r") i++;
+            row.push(cell.trim());
+            if (row.some(c => c !== "")) rows.push(row);
+            row = [];
+            cell = "";
+          } else if (ch !== "\r") {
+            cell += ch;
+          }
+        }
+      }
+      if (cell !== "" || row.length > 0) {
+        row.push(cell.trim());
+        if (row.some(c => c !== "")) rows.push(row);
+      }
+      return rows;
+    }
+
+    // =========================================================================
+    // 7. STATUS-FILTER-PILLS, CONFIRM & TOAST
+    // =========================================================================
+    function updateStatusPills() {
+      document.querySelectorAll(".status-pill").forEach(btn => {
+        const status = btn.dataset.status;
+        const isActive = status === activeStatusFilter;
+        if (status === "all") {
+          btn.className = isActive
+            ? "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-white text-black border border-white"
+            : "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-black text-zinc-400 border border-[#222226] hover:text-white";
+        } else if (status === "geschaut") {
+          btn.className = isActive
+            ? "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-emerald-500 text-black border border-emerald-400"
+            : "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-black text-emerald-400 border border-emerald-500/30 hover:border-emerald-500/70";
+        } else if (status === "fortsetzung") {
+          btn.className = isActive
+            ? "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-purple-500 text-black border border-purple-400"
+            : "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-black text-purple-400 border border-purple-500/30 hover:border-purple-500/70";
+        } else if (status === "offen") {
+          btn.className = isActive
+            ? "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-orange-500 text-black border border-orange-400"
+            : "status-pill px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-black text-orange-400 border border-orange-500/30 hover:border-orange-500/70";
+        }
+      });
+    }
+
+    function openConfirm(title, message, onConfirm) {
+      document.getElementById("confirm-title").textContent = title;
+      document.getElementById("confirm-message").textContent = message;
+      confirmCallback = onConfirm;
+      const modal = document.getElementById("confirm-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeConfirm() {
+      const modal = document.getElementById("confirm-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      confirmCallback = null;
+    }
+
+    function showToast(message) {
+      const container = document.getElementById("toast-container");
+      const toast = document.createElement("div");
+      toast.className = "pointer-events-auto px-4 py-2.5 rounded-2xl bg-[#141417] text-white text-xs font-bold border border-[#323238] shadow-2xl transition-all duration-300 opacity-0 translate-y-2";
+      toast.textContent = message;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove("opacity-0", "translate-y-2");
+      });
+
+      setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-2");
+        setTimeout(() => toast.remove(), 300);
+      }, 2800);
+    }
+
+    // =========================================================================
+    // 8. INITIALISIERUNG & EVENT LISTENER
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", async () => {
+      await loadState();
+      updateStatusPills();
+      renderStats();
+      renderWatchlistBadge();
+      renderGrid();
+
+      // Search & Sort
+      const searchInput = document.getElementById("search-input");
+      const searchClear = document.getElementById("search-clear");
+
+      searchInput.addEventListener("input", () => {
+        searchClear.classList.toggle("hidden", searchInput.value.trim() === "");
+        renderGrid();
+      });
+
+      searchClear.addEventListener("click", () => {
+        searchInput.value = "";
+        searchClear.classList.add("hidden");
+        renderGrid();
+      });
+
+      document.getElementById("sort-by").addEventListener("change", renderGrid);
+
+      // Status Pills
+      document.querySelectorAll(".status-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeStatusFilter = btn.dataset.status;
+          updateStatusPills();
+          renderGrid();
+        });
+      });
+
+      // Reset Filters
+      document.getElementById("btn-reset-filters").addEventListener("click", () => {
+        searchInput.value = "";
+        searchClear.classList.add("hidden");
+        activeStatusFilter = "all";
+        document.getElementById("sort-by").value = "rank-asc";
+        updateStatusPills();
+        renderGrid();
+      });
+
+      // Watchlist Modal Events
+      document.getElementById("btn-watchlist").addEventListener("click", openWatchlistModal);
+      document.getElementById("watchlist-close").addEventListener("click", closeWatchlistModal);
+      document.getElementById("watchlist-done").addEventListener("click", closeWatchlistModal);
+
+      document.getElementById("watchlist-add-existing-btn").addEventListener("click", () => {
+        const val = document.getElementById("watchlist-existing-select").value;
+        if (!val) {
+          showToast("Bitte zuerst einen Anime aus der Liste auswählen.");
+          return;
+        }
+        const id = parseInt(val, 10);
+        if (!watchlist.includes(id)) {
+          watchlist.push(id);
+          saveState();
+          renderWatchlistModal();
+          renderGrid();
+          showToast("Zur Watchlist hinzugefügt.");
+        }
+      });
+
+      document.getElementById("watchlist-quick-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const input = document.getElementById("watchlist-quick-input");
+        const name = input.value.trim();
+        if (!name) return;
+
+        const existing = animeList.find(a => a.name.toLowerCase() === name.toLowerCase());
+        if (existing) {
+          if (!watchlist.includes(existing.id)) {
+            watchlist.push(existing.id);
+            saveState();
+            renderWatchlistModal();
+            renderGrid();
+            showToast(`"${existing.name}" zur Watchlist hinzugefügt.`);
+          } else {
+            showToast(`"${existing.name}" ist bereits auf deiner Watchlist.`);
+          }
+          input.value = "";
+          return;
+        }
+
+        const newId = animeList.reduce((m, a) => Math.max(m, a.id), 0) + 1;
+        animeList.push({
+          id: newId,
+          rank: null,
+          name,
+          status: "offen",
+          rating: null,
+          opEnd: "",
+          char1: "",
+          char2: "",
+          char3: "",
+          start: "",
+          end: "",
+          lang: "",
+          note: "",
+          cover: ""
+        });
+        watchlist.push(newId);
+        input.value = "";
+        saveState();
+        renderStats();
+        renderWatchlistModal();
+        renderGrid();
+        showToast(`"${name}" angelegt & auf die Watchlist gesetzt.`);
+      });
+
+      // General Modal Buttons
+      document.getElementById("btn-add").addEventListener("click", () => openFormModal(null));
+      document.getElementById("btn-backup").addEventListener("click", openBackupModal);
+      document.getElementById("detail-close").addEventListener("click", closeDetailModal);
+      document.getElementById("form-close").addEventListener("click", closeFormModal);
+      document.getElementById("form-cancel").addEventListener("click", closeFormModal);
+      document.getElementById("cover-close").addEventListener("click", closeCoverModal);
+      document.getElementById("cover-cancel-btn").addEventListener("click", closeCoverModal);
+      document.getElementById("backup-close").addEventListener("click", closeBackupModal);
+      document.getElementById("backup-cancel").addEventListener("click", closeBackupModal);
+      document.getElementById("confirm-cancel").addEventListener("click", closeConfirm);
+
+      document.getElementById("confirm-ok").addEventListener("click", () => {
+        if (typeof confirmCallback === "function") {
+          const cb = confirmCallback;
+          closeConfirm();
+          cb();
+        } else {
+          closeConfirm();
+        }
+      });
+
+      // Quick Cover Modal Actions
+      document.getElementById("cover-file-input").addEventListener("change", async (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        try {
+          const compressed = await compressImageFile(file, 480, 0.82);
+          saveCoverForActiveAnime(compressed);
+        } catch (err) {
+          showToast(err.message || "Fehler beim Laden des Bildes.");
+        }
+      });
+
+      document.getElementById("cover-url-save").addEventListener("click", () => {
+        const url = document.getElementById("cover-url-input").value.trim();
+        if (!url) {
+          showToast("Bitte eine gültige Bild-URL eingeben.");
+          return;
+        }
+        saveCoverForActiveAnime(url);
+      });
+
+      document.getElementById("cover-remove-btn").addEventListener("click", () => {
+        saveCoverForActiveAnime("");
+      });
+
+      // Form Modal Cover Actions
+      document.getElementById("form-cover-file").addEventListener("change", async (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        try {
+          const compressed = await compressImageFile(file, 480, 0.82);
+          updateFormCoverPreview(compressed);
+          showToast("Bild komprimiert & bereit zum Speichern.");
+        } catch (err) {
+          showToast(err.message || "Fehler beim Laden des Bildes.");
+        }
+      });
+
+      document.getElementById("field-cover").addEventListener("input", (e) => {
+        updateFormCoverPreview(e.target.value.trim());
+      });
+
+      document.getElementById("form-cover-remove").addEventListener("click", () => {
+        updateFormCoverPreview("");
+        document.getElementById("form-cover-file").value = "";
+      });
+
+      // Add / Edit Form Submit
+      document.getElementById("anime-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const idRaw = document.getElementById("field-id").value.trim();
+        const name = document.getElementById("field-name").value.trim();
+        if (!name) return;
+
+        const rankRaw = document.getElementById("field-rank").value.trim();
+        const payload = {
+          rank: rankRaw !== "" ? parseInt(rankRaw, 10) : null,
+          name,
+          status: document.getElementById("field-status").value || "offen",
+          rating: parseRating(document.getElementById("field-rating").value),
+          opEnd: document.getElementById("field-oped").value.trim(),
+          char1: document.getElementById("field-char1").value.trim(),
+          char2: document.getElementById("field-char2").value.trim(),
+          char3: document.getElementById("field-char3").value.trim(),
+          start: document.getElementById("field-start").value.trim(),
+          end: document.getElementById("field-end").value.trim(),
+          lang: document.getElementById("field-lang").value.trim(),
+          note: document.getElementById("field-note").value.trim(),
+          cover: document.getElementById("field-cover").value.trim()
+        };
+
+        if (idRaw) {
+          const id = parseInt(idRaw, 10);
+          const idx = animeList.findIndex(a => a.id === id);
+          if (idx !== -1) {
+            animeList[idx] = { ...animeList[idx], ...payload };
+            showToast(`"${name}" aktualisiert.`);
+          }
+        } else {
+          const newId = animeList.reduce((m, a) => Math.max(m, a.id), 0) + 1;
+          animeList.push({ id: newId, ...payload });
+          showToast(`"${name}" hinzugefügt.`);
+        }
+
+        saveState();
+        closeFormModal();
+        renderStats();
+        renderGrid();
+      });
+
+      // JSON Export
+      document.getElementById("btn-export-json").addEventListener("click", () => {
+        const backupData = {
+          version: 2,
+          exportedAt: new Date().toISOString(),
+          animeList,
+          watchlist
+        };
+        const blob = new Blob([JSON.stringify(backupData, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `anime-liste-backup-${new Date().toISOString().slice(0, 10)}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast("JSON-Backup heruntergeladen.");
+      });
+
+      // Standalone HTML Export (fertig zum Hochladen inkl. aller Cover)
+      document.getElementById("btn-export-html").addEventListener("click", exportStandaloneHTML);
+
+      // JSON Import
+      document.getElementById("input-import-json").addEventListener("change", (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            if (Array.isArray(parsed)) {
+              animeList = parsed;
+              const validIds = new Set(animeList.map(a => a.id));
+              watchlist = watchlist.filter(id => validIds.has(id));
+            } else if (parsed && Array.isArray(parsed.animeList)) {
+              animeList = parsed.animeList;
+              const validIds = new Set(animeList.map(a => a.id));
+              watchlist = Array.isArray(parsed.watchlist)
+                ? parsed.watchlist.filter(id => validIds.has(id))
+                : [];
+            } else {
+              throw new Error("Ungültige Backup-Struktur.");
+            }
+            saveState();
+            renderStats();
+            renderWatchlistBadge();
+            renderGrid();
+            closeBackupModal();
+            showToast(`${animeList.length} Animes aus Backup geladen.`);
+          } catch (err) {
+            showToast("Fehler beim Lesen der JSON-Datei.");
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = "";
+      });
+
+      // CSV Import
+      document.getElementById("input-import-csv").addEventListener("change", (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const rows = parseCSV(reader.result);
+            if (rows.length < 2) {
+              showToast("CSV enthält keine Datenzeilen.");
+              return;
+            }
+            const headers = rows[0].map(h => h.toLowerCase());
+            const findCol = (keywords) => headers.findIndex(h => keywords.some(k => h.includes(k)));
+
+            const nameIdx = findCol(["name", "titel", "title", "anime"]);
+            if (nameIdx === -1) {
+              showToast("Keine Spalte 'Name' oder 'Titel' gefunden.");
+              return;
+            }
+
+            const statusIdx = findCol(["status", "geschaut"]);
+            const ratingIdx = findCol(["rating", "bewertung"]);
+            const opEndIdx = findCol(["op,end", "op/ed", "op"]);
+            const char1Idx = findCol(["1. beste", "figur 1", "char1"]);
+            const char2Idx = findCol(["2. beste", "figur 2", "char2"]);
+            const char3Idx = findCol(["3. beste", "figur 3", "char3"]);
+            const startIdx = findCol(["angefangen", "start"]);
+            const endIdx = findCol(["beendet", "ende"]);
+            const langIdx = findCol(["sparche", "sprache", "lang"]);
+            const sequelIdx = findCol(["fortsetzung"]);
+            const noteIdx = findCol(["notiz", "fehlt", "manga"]);
+
+            let nextId = animeList.reduce((m, a) => Math.max(m, a.id), 0) + 1;
+            let imported = 0;
+
+            for (let i = 1; i < rows.length; i++) {
+              const r = rows[i];
+              const name = (r[nameIdx] || "").trim();
+              if (!name) continue;
+
+              let status = "offen";
+              const stVal = statusIdx !== -1 ? (r[statusIdx] || "").toLowerCase() : "";
+              const seqVal = sequelIdx !== -1 ? (r[sequelIdx] || "").toLowerCase() : "";
+              if (stVal.includes("fortsetzung") || seqVal === "true" || seqVal === "ja") {
+                status = "fortsetzung";
+              } else if (stVal === "true" || stVal === "ja" || stVal.includes("geschaut")) {
+                status = "geschaut";
+              }
+
+              const existingIdx = animeList.findIndex(a => a.name.toLowerCase() === name.toLowerCase());
+              const entry = {
+                name,
+                status,
+                rating: ratingIdx !== -1 ? parseRating(r[ratingIdx]) : null,
+                opEnd: opEndIdx !== -1 ? (r[opEndIdx] || "").trim() : "",
+                char1: char1Idx !== -1 ? (r[char1Idx] || "").trim() : "",
+                char2: char2Idx !== -1 ? (r[char2Idx] || "").trim() : "",
+                char3: char3Idx !== -1 ? (r[char3Idx] || "").trim() : "",
+                start: startIdx !== -1 ? (r[startIdx] || "").trim() : "",
+                end: endIdx !== -1 ? (r[endIdx] || "").trim() : "",
+                lang: langIdx !== -1 ? (r[langIdx] || "").trim() : "",
+                note: noteIdx !== -1 ? (r[noteIdx] || "").trim() : ""
+              };
+
+              if (existingIdx !== -1) {
+                animeList[existingIdx] = { ...animeList[existingIdx], ...entry };
+              } else {
+                animeList.push({ id: nextId++, rank: null, cover: "", ...entry });
+              }
+              imported++;
+            }
+
+            saveState();
+            renderStats();
+            renderGrid();
+            closeBackupModal();
+            showToast(`${imported} Einträge aus CSV importiert.`);
+          } catch (err) {
+            showToast("Fehler beim CSV-Import.");
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = "";
+      });
+
+      // Reset to Default 63
+      document.getElementById("btn-reset-data").addEventListener("click", () => {
+        openConfirm(
+          "Liste zurücksetzen?",
+          "Alle eigenen Änderungen, Cover und Notizen werden durch die ursprünglichen 63 Animes ersetzt.",
+          () => {
+            animeList = INITIAL_ANIME_DATA.map(item => ({ ...item }));
+            watchlist = animeList.filter(a => a.status === "offen").map(a => a.id);
+            saveState();
+            closeBackupModal();
+            renderStats();
+            renderWatchlistBadge();
+            renderGrid();
+            showToast("Auf Standard-63 zurückgesetzt.");
+          }
+        );
+      });
+
+      // Backdrop-Klick zum Schließen der Modals
+      [
+        ["detail-modal", closeDetailModal],
+        ["form-modal", closeFormModal],
+        ["cover-modal", closeCoverModal],
+        ["watchlist-modal", closeWatchlistModal],
+        ["backup-modal", closeBackupModal],
+        ["confirm-modal", closeConfirm]
+      ].forEach(([modalId, closeFn]) => {
+        document.getElementById(modalId).addEventListener("click", (e) => {
+          if (e.target.id === modalId) closeFn();
+        });
+      });
+
+      // ESC schließt offene Modals
+      document.addEventListener("keydown", (e) => {
+        if (e.key !== "Escape") return;
+        const activeTag = document.activeElement?.tagName;
+        if (activeTag === "INPUT" || activeTag === "TEXTAREA") return;
+        closeConfirm();
+        closeCoverModal();
+        closeWatchlistModal();
+        closeBackupModal();
+        closeFormModal();
+        closeDetailModal();
+      });
+    });
+  </script>
+</body>
+</html>
