@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><script type='text/javascript' nonce='z6UcMwOAi5WxgjXlrpzARQ==' src='https://contribution.usercontent.google.com/0oA11R3HnWfrOjaMsS9ephIqtDF9IUkz8Dwtr5Go9EU5PtVKDVIrQb4zwJiNUPLl1eVPXioSrylcT8I9Vb6_N5HFus2TnlkvoWKFk83LWrdBLj_drgiOU2iFo3rNsnsxdMKmKygVh6KwjJAcGOGwlAqb05TTnco0YRxIbadlvTLs9Fnb_yA4MYgY6eYbLZKqctoDCVrvXk7RLRENp2hONjlph9kLTEfZuNYpP_dxTVsA0m9-HM1ZInioW3cjFqgqaTRNseB-DL7RzY8lmy3UYh24HORzDGY1D5_D7srRLloITinWfwJZR3i1DDev4zCUGv2FSlvlKG4rJh0_FU-pbZV6UpS8xNnTOnMEA1F9JmOlu1Bg6n3ZIgj4XZ2mKtKV6ebG1OuVfAULKNUfkoVwdaNPYD83qD2szKZCZvOfLm72LHGYPW79obs9QLjMwiOS5EqiSi8qltD-B9IxqaddLUHpeeIcnlPLChvq_WkiRqcbkmRDHlgfYauvYk1N5qv18Nc00rFJ25Vk2CJCB72lzgJAbkmX1ox1LuctP839PA7MOpyvww9ONYqlVCX-l8HTwKtfbnI-KkK9iTmjOutnz2eTTGNKu0W3vaCOI2OddDGDEtxB_DtP4DcU5mbTW-hIs5i9y7WOJCQ0nHkR6EFEAUUQ48ctsVxR68j_Dd6cPHteVJNhDjMfYvN2ycw71OunZyjdmcZhaPpqcTwJjQ3okaVRr94r7DXMfGXjTWNHGq7Eg4uUFxAHPW1VkOSnDwl61g'></script>
+<html lang="de"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anime &amp; Manga Liste</title>
@@ -785,7 +785,7 @@
     // 1. INITIALE DATEN (DEINE 60 ANIMES INKL. ALLER COVER)
     // =========================================================================
     /* __INITIAL_DATA_START__ */
-    const DATA_EXPORT_VERSION = 1798048373803;
+    const DATA_EXPORT_VERSION = 1798051000000;
     const INITIAL_WATCHLIST = [];
     const INITIAL_SEQUEL_CACHE = {};
     const INITIAL_HIDDEN_SEQUELS = [];
@@ -800,7 +800,7 @@
     const IDB_NAME = "AnimeListeDB";
     const IDB_STORE = "appState";
     const RADAR_AUTO_KEY = "anivault_radar_auto_v1";
-    const RADAR_LAST_SCAN_KEY = "anivault_radar_last_scan_v3";
+    const RADAR_LAST_SCAN_KEY = "anivault_radar_last_scan_v4";
     const RADAR_PINNED_KEY = "anivault_radar_pinned_v1";
     const RADAR_SCAN_INTERVAL_MS = 12 * 60 * 60 * 1000; // 12 Stunden
 
@@ -885,7 +885,7 @@
             loadedWatchlist = true;
           }
         }
-        const dbCache = await idbGet("sequelCacheV3");
+        const dbCache = await idbGet("sequelCacheV4");
         if (dbCache && typeof dbCache === "object") {
           sequelCache = dbCache;
           loadedCache = true;
@@ -934,7 +934,7 @@
         try {
           await idbSet("animeList", listSnapshot);
           await idbSet("watchlist", watchlistSnapshot);
-          await idbSet("sequelCacheV3", cacheSnapshot);
+          await idbSet("sequelCacheV4", cacheSnapshot);
           await idbSet("hiddenSequels", hiddenSnapshot);
           await idbSet("dataExportVersion", DATA_EXPORT_VERSION);
         } catch (idbErr) {
@@ -1853,12 +1853,18 @@
 
     const ANILIST_SEARCH_QUERY = `
       query ($search: String) {
-        Page(perPage: 6) {
+        Page(perPage: 10) {
           media(search: $search, type: ANIME, sort: [SEARCH_MATCH, POPULARITY_DESC]) {
             id
             format
             status
+            episodes
+            season
+            seasonYear
+            startDate { year month day }
+            siteUrl
             title { romaji english native }
+            coverImage { medium large }
             synonyms
             relations {
               edges {
@@ -1875,6 +1881,24 @@
                   siteUrl
                   title { romaji english }
                   coverImage { medium large }
+                  relations {
+                    edges {
+                      relationType
+                      node {
+                        id
+                        type
+                        format
+                        status
+                        episodes
+                        season
+                        seasonYear
+                        startDate { year month day }
+                        siteUrl
+                        title { romaji english }
+                        coverImage { medium large }
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -1902,6 +1926,24 @@
                 siteUrl
                 title { romaji english }
                 coverImage { medium large }
+                relations {
+                  edges {
+                    relationType
+                    node {
+                      id
+                      type
+                      format
+                      status
+                      episodes
+                      season
+                      seasonYear
+                      startDate { year month day }
+                      siteUrl
+                      title { romaji english }
+                      coverImage { medium large }
+                    }
+                  }
+                }
               }
             }
           }
@@ -2404,20 +2446,33 @@
     };
 
     async function anilistPost(query, variables) {
-      for (let attempt = 0; attempt < 2; attempt++) {
-        const res = await fetch(ANILIST_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify({ query, variables })
-        });
-        if (res.status === 429) {
-          await new Promise(r => setTimeout(r, 3500));
-          continue;
+      for (let attempt = 0; attempt < 4; attempt++) {
+        if (radarAbortFlag) return { ok: false, data: null };
+        try {
+          const res = await fetch(ANILIST_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ query, variables })
+          });
+          if (res.status === 429) {
+            const retryAfter = parseInt(res.headers.get("Retry-After") || "0", 10);
+            const waitMs = retryAfter > 0 ? (retryAfter * 1000 + 500) : (4000 * (attempt + 1));
+            await new Promise(r => setTimeout(r, waitMs));
+            continue;
+          }
+          if (!res.ok) return { ok: false, data: null };
+
+          const remaining = parseInt(res.headers.get("X-RateLimit-Remaining") || "30", 10);
+          const json = await res.json();
+          if (remaining <= 2) {
+            await new Promise(r => setTimeout(r, 3000));
+          }
+          return { ok: true, data: json };
+        } catch (err) {
+          await new Promise(r => setTimeout(r, 2000 * (attempt + 1)));
         }
-        if (!res.ok) return null;
-        return await res.json();
       }
-      return null;
+      return { ok: false, data: null };
     }
 
     function toSequelObject(n) {
@@ -2437,8 +2492,16 @@
 
     function pickBestLatestAnnouncement(candidates) {
       if (!candidates || candidates.length === 0) return null;
-      const mainFormats = candidates.filter(c => c.format !== "MUSIC" && c.format !== "SPECIAL");
-      const pool = mainFormats.length > 0 ? mainFormats : candidates;
+      // Deduplizieren nach anilistId
+      const byId = new Map();
+      for (const c of candidates) {
+        if (c && c.anilistId && !byId.has(c.anilistId)) {
+          byId.set(c.anilistId, c);
+        }
+      }
+      const unique = Array.from(byId.values());
+      const mainFormats = unique.filter(c => c.format !== "MUSIC" && c.format !== "SPECIAL");
+      const pool = mainFormats.length > 0 ? mainFormats : unique;
       const fmtWeight = { TV: 0, MOVIE: 1, ONA: 2, TV_SHORT: 3, OVA: 4, SPECIAL: 5, MUSIC: 6 };
 
       pool.sort((a, b) => {
@@ -2453,61 +2516,112 @@
       return pool[0];
     }
 
-    async function fetchLatestAnnouncementForAnime(animeName) {
-      const searchJson = await anilistPost(ANILIST_SEARCH_QUERY, { search: animeName });
-      const candidates = searchJson?.data?.Page?.media;
-      if (!Array.isArray(candidates) || candidates.length === 0) return [];
+    const BRIDGE_FORMATS = new Set(["TV", "ONA", "MOVIE", "TV_SHORT", "OVA", "SPECIAL"]);
 
-      let best = null;
-      let bestScore = -1;
-      for (const c of candidates) {
-        const sc = scoreAnimeCandidate(animeName, c);
-        if (sc > bestScore) {
-          bestScore = sc;
-          best = c;
+    function collectFromRelations(edges, visited, announcedList, nextFetchIds, animeName) {
+      if (!Array.isArray(edges)) return;
+      for (const edge of edges) {
+        const rel = edge.relationType;
+        const n = edge.node;
+        if (!n || n.type !== "ANIME") continue;
+
+        const isSequel = rel === "SEQUEL";
+        const isAltMatch = (rel === "ALTERNATIVE" || rel === "SIDE_STORY") &&
+          n.status === "NOT_YET_RELEASED" &&
+          scoreAnimeCandidate(animeName, n) >= 50;
+
+        if (!isSequel && !isAltMatch) continue;
+        if (visited.has(n.id)) continue;
+        visited.add(n.id);
+
+        const obj = toSequelObject(n);
+        if (isValidFutureAnnouncement(obj)) {
+          announcedList.push(obj);
+          continue;
         }
-      }
-      if (!best) return [];
 
-      // Multi-Hop Sequel-Kette durchlaufen (Staffel 1 -> 2 -> 3 -> 4 ...)
-      // Bereits erschienene / alte Staffeln werden übersprungen (nur als Brücke genutzt)
-      const visited = new Set([best.id]);
-      const announcedList = [];
-      let currentEdges = best.relations?.edges || [];
-      let hop = 0;
-      const MAX_HOPS = 6;
+        // Wenn dieser Knoten bereits 2. Ebene Relations mitbringt, direkt ohne Extra-Request prüfen!
+        const subEdges = n.relations?.edges;
+        if (Array.isArray(subEdges) && subEdges.length > 0) {
+          for (const subEdge of subEdges) {
+            const subRel = subEdge.relationType;
+            const sn = subEdge.node;
+            if (!sn || sn.type !== "ANIME") continue;
+            const subIsSequel = subRel === "SEQUEL";
+            const subIsAlt = (subRel === "ALTERNATIVE" || subRel === "SIDE_STORY") &&
+              sn.status === "NOT_YET_RELEASED" &&
+              scoreAnimeCandidate(animeName, sn) >= 50;
+            if (!subIsSequel && !subIsAlt) continue;
+            if (visited.has(sn.id)) continue;
+            visited.add(sn.id);
 
-      while (currentEdges.length > 0 && hop < MAX_HOPS && !radarAbortFlag) {
-        const nextSequelIds = [];
-        for (const edge of currentEdges) {
-          if (edge.relationType !== "SEQUEL") continue;
-          const n = edge.node;
-          if (!n || n.type !== "ANIME" || visited.has(n.id)) continue;
-          visited.add(n.id);
-
-          const obj = toSequelObject(n);
-          if (isValidFutureAnnouncement(obj)) {
-            announcedList.push(obj);
-          } else if (n.status === "FINISHED" || n.status === "RELEASING" || n.status === "NOT_YET_RELEASED") {
-            // Alte / laufende Staffel -> weiter in der Kette nach zukünftiger Staffel suchen
-            if (n.format === "TV" || n.format === "ONA" || n.format === "MOVIE" || n.format === "TV_SHORT") {
-              nextSequelIds.push(n.id);
+            const subObj = toSequelObject(sn);
+            if (isValidFutureAnnouncement(subObj)) {
+              announcedList.push(subObj);
+            } else if (BRIDGE_FORMATS.has(sn.format)) {
+              nextFetchIds.push(sn.id);
             }
           }
+        } else if (BRIDGE_FORMATS.has(n.format)) {
+          nextFetchIds.push(n.id);
         }
+      }
+    }
 
-        if (nextSequelIds.length === 0) break;
-        hop++;
+    async function fetchLatestAnnouncementForAnime(animeName) {
+      const searchRes = await anilistPost(ANILIST_SEARCH_QUERY, { search: animeName });
+      if (!searchRes.ok) return null; // Fehler / Rate-Limit -> NICHT als leer cachen!
 
-        const nextEdges = [];
-        for (const nextId of nextSequelIds.slice(0, 2)) {
+      const candidates = searchRes.data?.data?.Page?.media;
+      if (!Array.isArray(candidates) || candidates.length === 0) return [];
+
+      // Kandidaten bewerten
+      const scored = candidates
+        .map(c => ({ node: c, score: scoreAnimeCandidate(animeName, c) }))
+        .filter(x => x.score >= 20)
+        .sort((a, b) => b.score - a.score);
+
+      if (scored.length === 0) return [];
+
+      const visited = new Set();
+      const announcedList = [];
+      let nextFetchIds = [];
+
+      // 1. Direkt-Treffer in den Suchergebnissen prüfen (findet sofort z. B. Steel Ball Run, Mashle S3, OPM S3 P2, Roshidere S2, Haikyu Film)
+      for (const item of scored) {
+        const c = item.node;
+        if (item.score >= 50) {
+          const obj = toSequelObject(c);
+          if (isValidFutureAnnouncement(obj)) {
+            announcedList.push(obj);
+            visited.add(c.id);
+          }
+        }
+      }
+
+      // 2. Staffel-Ketten-Suche (Multi-Hop, inkl. OVA/SPECIAL-Brücken, bis zu 12 Schritte)
+      // Starte mit den Top-3 passenden Haupt-Kandidaten (deckt sowohl Staffel 1 als auch spätere Staffeln ab)
+      const seeds = scored.slice(0, 3).map(x => x.node);
+      for (const seed of seeds) {
+        visited.add(seed.id);
+        collectFromRelations(seed.relations?.edges, visited, announcedList, nextFetchIds, animeName);
+      }
+
+      let hop = 0;
+      const MAX_HOPS = 12;
+      while (nextFetchIds.length > 0 && hop < MAX_HOPS && !radarAbortFlag && announcedList.length === 0) {
+        const batch = nextFetchIds.slice(0, 2);
+        nextFetchIds = [];
+        hop += 2; // Jeder ANILIST_BY_ID_QUERY deckt 2 Ebenen ab!
+
+        for (const nextId of batch) {
           if (radarAbortFlag) break;
-          await new Promise(r => setTimeout(r, 450));
-          const hopJson = await anilistPost(ANILIST_BY_ID_QUERY, { id: nextId });
-          const edges = hopJson?.data?.Media?.relations?.edges || [];
-          nextEdges.push(...edges);
+          await new Promise(r => setTimeout(r, 900));
+          const hopRes = await anilistPost(ANILIST_BY_ID_QUERY, { id: nextId });
+          if (!hopRes.ok) continue;
+          const edges = hopRes.data?.data?.Media?.relations?.edges || [];
+          collectFromRelations(edges, visited, announcedList, nextFetchIds, animeName);
         }
-        currentEdges = nextEdges;
       }
 
       const latest = pickBestLatestAnnouncement(announcedList);
@@ -2530,6 +2644,65 @@
         [mBar, sBar].forEach(b => { if (b) b.style.width = `${pct}%`; });
         [mText, sText].forEach(t => { if (t) t.textContent = text; });
         [mPct, sPct].forEach(p => { if (p) p.textContent = `${pct}%`; });
+      }
+    }
+
+    async function loadServerRadarCache() {
+      // Nur über HTTP(S) laden (GitHub Pages / Webserver), nicht bei lokalem file://
+      if (!window.location || !/^https?:$/i.test(window.location.protocol)) {
+        return false;
+      }
+      try {
+        const res = await fetch(`./radar-cache.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return false;
+        const payload = await res.json();
+        if (!payload || typeof payload !== "object" || !payload.items || typeof payload.items !== "object") {
+          return false;
+        }
+        const updatedAt = Number(payload.updatedAt || 0);
+        if (updatedAt <= 0 || Object.keys(payload.items).length === 0) {
+          return false;
+        }
+
+        // Nach ID und nach normalisiertem Namen zuordnen
+        const byName = new Map();
+        for (const [key, val] of Object.entries(payload.items)) {
+          if (val && val.animeName) {
+            byName.set(normalizeTitleForMatch(val.animeName), val);
+          }
+        }
+
+        let mergedCount = 0;
+        for (const anime of animeList) {
+          if (normalizeMediaType(anime) !== "anime") continue;
+          const idKey = String(anime.id);
+          const serverEntry = payload.items[idKey] || byName.get(normalizeTitleForMatch(anime.name));
+          if (!serverEntry || !Array.isArray(serverEntry.sequels)) continue;
+
+          const localEntry = sequelCache[idKey];
+          const serverTs = Number(serverEntry.checkedAt || updatedAt);
+          const localTs = Number(localEntry?.checkedAt || 0);
+          if (!localEntry || serverTs >= localTs) {
+            sequelCache[idKey] = {
+              checkedAt: serverTs,
+              sequels: serverEntry.sequels
+            };
+            mergedCount++;
+          }
+        }
+
+        if (mergedCount > 0) {
+          const prevLast = parseInt(localStorage.getItem(RADAR_LAST_SCAN_KEY) || "0", 10);
+          if (updatedAt > prevLast) {
+            localStorage.setItem(RADAR_LAST_SCAN_KEY, String(updatedAt));
+          }
+          await saveState();
+          // Frisch, wenn Server-Cache maximal 30 Stunden alt ist (täglicher GitHub-Cron)
+          return (Date.now() - updatedAt) < (30 * 60 * 60 * 1000);
+        }
+        return false;
+      } catch (e) {
+        return false;
       }
     }
 
@@ -2597,7 +2770,7 @@
           }
         }
         if (!radarAbortFlag && checked < targets.length) {
-          await new Promise(r => setTimeout(r, 650));
+          await new Promise(r => setTimeout(r, 1100));
         }
       }
 
@@ -2874,7 +3047,15 @@
       updateStatusPills();
       renderGrid();
 
-      // Auto-Check Einstellung laden & ggf. stillen Scan starten
+      // Fertigen Server-Cache (radar-cache.json von GitHub Actions) sofort im Hintergrund laden
+      const serverCacheLoaded = await loadServerRadarCache();
+      if (serverCacheLoaded) {
+        renderRadarBadge();
+        renderRadarSidebar();
+        renderGrid();
+      }
+
+      // Auto-Check Einstellung laden & nur dann im Browser scannen, wenn kein frischer Server-Cache da ist
       const autoSaved = localStorage.getItem(RADAR_AUTO_KEY);
       const autoEnabled = autoSaved === null ? true : autoSaved === "1";
       const autoToggle = document.getElementById("radar-auto-toggle");
@@ -2884,7 +3065,7 @@
         showToast(autoToggle.checked ? "Auto-Check aktiviert." : "Auto-Check deaktiviert.");
       });
 
-      if (autoEnabled) {
+      if (autoEnabled && !serverCacheLoaded) {
         const lastScan = parseInt(localStorage.getItem(RADAR_LAST_SCAN_KEY) || "0", 10);
         if (Date.now() - lastScan > RADAR_SCAN_INTERVAL_MS) {
           setTimeout(() => runSequelRadarScan(false, true), 1200);
