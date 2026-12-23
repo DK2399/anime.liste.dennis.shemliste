@@ -1,12 +1,12 @@
 {
-  "updatedAt": 1798050835085,
+  "updatedAt": 1798051099705,
   "source": "github-actions",
   "totalAnimes": 60,
   "foundCount": 28,
   "items": {
     "1": {
       "animeName": "Code Geass",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 203651,
@@ -28,7 +28,7 @@
     },
     "2": {
       "animeName": "Oshi no ko",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 209827,
@@ -50,22 +50,22 @@
     },
     "3": {
       "animeName": "Bleach",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "4": {
       "animeName": "Steins;Gate",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "5": {
       "animeName": "To Be Hero X",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "6": {
       "animeName": "JoJo's Bizarre Adventure",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 220622,
@@ -87,12 +87,12 @@
     },
     "7": {
       "animeName": "Bungo Stray Dogs",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "8": {
       "animeName": "Re:ZERO -Starting Life in Another World-",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 219904,
@@ -114,12 +114,12 @@
     },
     "9": {
       "animeName": "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "10": {
       "animeName": "Monster",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 204362,
@@ -141,7 +141,7 @@
     },
     "11": {
       "animeName": "Dr. Stone",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 218099,
@@ -163,7 +163,7 @@
     },
     "12": {
       "animeName": "Kaguya-sama: Love Is War",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 205081,
@@ -185,7 +185,7 @@
     },
     "13": {
       "animeName": "Classroom of the elite",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 213477,
@@ -207,7 +207,7 @@
     },
     "14": {
       "animeName": "Meine Wiedergeburt als Schleim in einer anderen Welt",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 217331,
@@ -229,12 +229,12 @@
     },
     "15": {
       "animeName": "Odd Taxi",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "16": {
       "animeName": "Atelier of Witch Hat",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 213702,
@@ -256,7 +256,7 @@
     },
     "17": {
       "animeName": "One Piece",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 215855,
@@ -278,17 +278,17 @@
     },
     "18": {
       "animeName": "My Dress up Darling",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "19": {
       "animeName": "Haikyu!!",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "20": {
       "animeName": "Blue Lock",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 199404,
@@ -310,17 +310,17 @@
     },
     "21": {
       "animeName": "Attack on Titan",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "22": {
       "animeName": "ZOM100",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "23": {
       "animeName": "Chainsaw Man",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 204429,
@@ -342,12 +342,12 @@
     },
     "24": {
       "animeName": "Devil May Cry",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "25": {
       "animeName": "Jujutsu Kaisen",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 209895,
@@ -369,7 +369,7 @@
     },
     "26": {
       "animeName": "The Eminence in Shadow",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 171952,
@@ -391,12 +391,12 @@
     },
     "27": {
       "animeName": "Tokyo Ghoul",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "28": {
       "animeName": "Mushoku Tensei: Jobless Reincarnation",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 217434,
@@ -418,12 +418,12 @@
     },
     "29": {
       "animeName": "Demonslayer",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "30": {
       "animeName": "Frieren",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 209939,
@@ -445,17 +445,17 @@
     },
     "31": {
       "animeName": "Hell's Paradise",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "32": {
       "animeName": "Misfit of Demon Academy",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "33": {
       "animeName": "Spy x Family",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 219714,
@@ -477,7 +477,7 @@
     },
     "34": {
       "animeName": "Sword Art Online",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 156631,
@@ -499,7 +499,7 @@
     },
     "35": {
       "animeName": "Solo Leveling",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 213846,
@@ -521,12 +521,12 @@
     },
     "36": {
       "animeName": "Dealing with Mikadono Sisters Is a Breeze",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "37": {
       "animeName": "Dandadan",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 198966,
@@ -548,7 +548,7 @@
     },
     "38": {
       "animeName": "One-Punch Man",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 204747,
@@ -570,17 +570,17 @@
     },
     "39": {
       "animeName": "The angel next door spoils me rotten",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "40": {
       "animeName": "Horimiya",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "41": {
       "animeName": "Alya Sometimes Hides Her Feelings in Russian",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 181641,
@@ -602,17 +602,17 @@
     },
     "42": {
       "animeName": "The Disastrous Life of Saiki K.",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "43": {
       "animeName": "The Disastrous Life of Saiki K.: Reawakened",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "44": {
       "animeName": "Kaiju No. 8",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 204362,
@@ -634,7 +634,7 @@
     },
     "45": {
       "animeName": "Naruto Shippuden",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 165523,
@@ -656,17 +656,17 @@
     },
     "46": {
       "animeName": "Vinland Saga",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "47": {
       "animeName": "Naruto Classic",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "48": {
       "animeName": "Mashle",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 177704,
@@ -688,27 +688,27 @@
     },
     "49": {
       "animeName": "Vivy: Fluorite Eye's Song",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "50": {
       "animeName": "Our Dating Story: Meine erfahrene Freundin und ich",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "51": {
       "animeName": "Takt Op.Destiny",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "52": {
       "animeName": "Reign of the Seven Spellblades",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "53": {
       "animeName": "Our Last Crusade or the Rise of a new world",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 218835,
@@ -730,32 +730,32 @@
     },
     "54": {
       "animeName": "Noragami",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "55": {
       "animeName": "My First Girlfriend is a Gal",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "56": {
       "animeName": "Akashic Records of Bastard Magic Instructor",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "57": {
       "animeName": "Blood Lad",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "58": {
       "animeName": "The Aristocrat's Otherworldy Adventure",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     },
     "59": {
       "animeName": "Rent-a-Girlfriend",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": [
         {
           "anilistId": 213581,
@@ -777,7 +777,7 @@
     },
     "60": {
       "animeName": "Keijo!!!!!",
-      "checkedAt": 1798050835085,
+      "checkedAt": 1798051099705,
       "sequels": []
     }
   }
