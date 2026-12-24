@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><script type='text/javascript' nonce='EItByCkYeCRSth+zcDpA8g==' src='https://contribution.usercontent.google.com/G7arJRKA_xd3xJR_7sXHm8Sq7HopwbzFK2v4Ja4ypUENas_DnmvY7EahuRPSAyrauQ8hoXEfMRYKfolYoagXdOISzDEzioJ81lFkVMF6A8DYoS4hERqPVxXCqmDCWAN9ve9GTQWYM6k-j7h6G5zT8uaaaXjr0crRpisMA561VDM45eQ34339yU8cSHA0SK9VXSGvNhtLWJvGcR7UMaXJDJn_qODn3gUSojUUaBBE_0bhsucgcAocF1CLhtJGACjvnplyI0hplGKpy26aNbtuQ1HA_rdbxGwrqTVtLVDS4mZXjH2Y0r92hpKpDuhWMdvIWwVfG1m43acV1LVng7AbrLaf7xFDxmdWnlkUM79TdjVAYGjXrA9lFKuqaJ68gWyKljWTeUNFDbTdieqbjxai7MZAKT_2pu1668mhPHBxnEVKT6KKb0RbjLJ28aK37cx3YAVN6g7BnWW__rSf3gZjBCaXYF66e0WGddCEAQWumHtm2mSoiqqO5KU6EkT6EDkQDq7zSO7qA7fWsJTb-HCLBSKbH84-PZW4KAFD6VyukZpzQ63kA0D1Opbj7Ex7VSFgZtd_H1-5OKxJWJZ6KvF1HxsfTdN2U1FbbIBmh6ouX-4KmjLpl163fk8WPKITxsEDsu7-tmN7HijEiIUYkpGA7aq2r8oZQW6jzKJPijF9ZvegJc7bsM5UUpbIgj6CcXz3AfvPEkI_EYxn5LqSXVND0F6jX4T6xPNBBHgn-pqJytuB'></script>
+<html lang="de"><head><script type='text/javascript' nonce='A9bZit5aeQW2mcIt1TBZpg==' src='https://contribution.usercontent.google.com/ghZLDXghiuBN9o0E7TMyFQv-n7dYQF-SPklSVweXwDS83VmofDYDW1PyuH4w0_ooMwaXfT9QOe4ZtnORYo75AxYN8b4pPpCKpP2SvRAE0SarNl1SOJetkobetGnh5IwZtBnuvpj-usvtXp3Ad69hoFo5wqFcK00NU-bHlQlvM3_rJvHA2xi1k7JxA2qsgOrkRO5mA669Pe0R_P2eY9AbqooFBFWlhhfEYrSWpDaYUB7H-hXuB9jI4uA814pYLRfoNkR9ZywmHEoKtziuRzCJiepAUP7PD2QOtxMUAZRzJZBEDrqSjRZVYZt5tapytRGJ8JPcYBnSN7kSpFlM8ME8sKus8Hs3gswj0qu4GfUzJVlI9iHSwW_-PiFGoDj_YL9eXTj1XaHLK1TFSKDT1dyYU6HYJCbdPGM3sYkpqNRmOmH9WscrvQeHKyVZzNE35Xp3XFOCdrYVZFb6t0OdO3P5-g0dGOizuF37LXpuHk4Ve23Xq0pb61Vt-QqD-bsmvQHbNQw93FaisCdE2xmqLJBNkaqgYPr_bPSgxTIajxAMIg_jyUJmaq6yCuxMOOWsFBc5sIa0x_gtHozpcqe6nsyBTOVR41hBtiiamJXHFz5lKNjdGZJ5IlK9ywB-kmA9O2Vbyzvekq4_bQoIEL_qSKlcFXtGB9re5bZQC7-AHUH9Sm9tuUnkQ1_lzTgK1UwrY1mlZNaYwQf_ykHmOMieXlFJVc9QvdfQfIcYyjn5QiMzF5mP'></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anime &amp; Manga Liste</title>
@@ -172,8 +172,11 @@
           <button type="button" data-view="all" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer text-zinc-400 hover:text-white border border-transparent">
             Zusammen <span id="tab-count-all" class="ml-1 opacity-75">0</span>
           </button>
+          <button type="button" data-view="watchlist" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer text-zinc-400 hover:text-white border border-transparent">
+            Watchlist <span id="tab-count-watchlist" class="ml-1 opacity-75">0</span>
+          </button>
           <button type="button" data-view="started" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer text-zinc-400 hover:text-white border border-transparent">
-            Neu angefangen
+            Statistik
           </button>
         </div>
       </div>
@@ -356,13 +359,121 @@
         <div id="started-summary" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
 
         <!-- Bar Chart Container -->
-        <div class="relative p-4 sm:p-6 rounded-2xl bg-black border border-[#222226]">
-          <div id="started-chart" class="flex items-end justify-around gap-3 sm:gap-5 h-64 pt-8 pb-2 overflow-x-auto"></div>
+        <div class="relative p-4 sm:p-6 rounded-2xl bg-black border border-[#222226] space-y-3">
+          <div id="started-legend" class="flex items-center justify-end gap-4 text-[11px] font-bold">
+            <span class="inline-flex items-center gap-1.5 text-sky-300"><span class="w-2.5 h-2.5 rounded-sm bg-gradient-to-t from-emerald-500 to-sky-400"></span> Animes</span>
+            <span class="inline-flex items-center gap-1.5 text-fuchsia-300"><span class="w-2.5 h-2.5 rounded-sm bg-gradient-to-t from-fuchsia-600 to-pink-400"></span> Mangas</span>
+          </div>
+          <div id="started-chart" class="flex items-end justify-around gap-3 sm:gap-5 h-64 pt-6 pb-2 overflow-x-auto"></div>
         </div>
 
         <!-- Hover / Selection Preview Panel (kleine Cover + Titel) -->
         <div id="started-hover-panel" class="p-4 rounded-2xl bg-black border border-[#222226] min-h-[120px] transition-all">
           <div class="text-xs text-zinc-500 text-center py-8">Fahre über einen Balken oben, um die in diesem Jahr neu angefangenen Titel zu sehen.</div>
+        </div>
+      </div>
+
+      <!-- Top 5 am besten bewerteten Genres -->
+      <div class="p-5 rounded-2xl bg-[#0d0d0f] border border-[#222226] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-white">Top 5 am besten bewerteten Genres</h3>
+            <p class="text-xs text-zinc-400 mt-0.5">Durchschnittliches Rating deiner bewerteten Titel pro Genre (Klick filtert direkt nach dem Genre).</p>
+          </div>
+        </div>
+        <div id="stats-top-genres" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SEPARATE WATCHLIST & GLÜCKSRAD ANSICHT ==================== -->
+    <section id="watchlist-view" class="hidden space-y-5">
+      <!-- Watchlist Header & Anime/Manga Trennung -->
+      <div class="p-5 rounded-2xl bg-[#0d0d0f] border border-[#222226] flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-black text-white flex items-center gap-2">
+            <span>Watchlist &amp; Leseliste</span>
+            <span id="watchlist-view-count" class="px-2 py-0.5 rounded-lg text-xs font-black bg-sky-500/20 text-sky-300 border border-sky-500/35">0</span>
+          </h2>
+          <p class="text-xs text-zinc-400 mt-0.5">Getrennt nach Animes &amp; Mangas – inklusive Glücksrad &amp; Zufalls-Picker für die nächste Wahl.</p>
+        </div>
+
+        <div class="inline-flex items-center p-1 rounded-xl bg-black border border-[#222226] gap-1">
+          <button type="button" data-wlfilter="anime" class="wl-filter-btn px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/45">
+            Animes <span id="wl-count-anime" class="ml-1 opacity-75">0</span>
+          </button>
+          <button type="button" data-wlfilter="manga" class="wl-filter-btn px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer text-zinc-400 hover:text-white border border-transparent">
+            Mangas <span id="wl-count-manga" class="ml-1 opacity-75">0</span>
+          </button>
+          <button type="button" data-wlfilter="all" class="wl-filter-btn px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer text-zinc-400 hover:text-white border border-transparent">
+            Alle <span id="wl-count-all" class="ml-1 opacity-75">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 2-Spalten Layout: Links Liste, Rechts Glücksrad -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+        <!-- Linke Spalte: Hinzufügen & Geplante Einträge -->
+        <div class="xl:col-span-7 p-5 rounded-2xl bg-[#0d0d0f] border border-[#222226] space-y-4">
+          <div class="p-3.5 rounded-2xl bg-black border border-[#222226] space-y-2.5">
+            <div class="flex flex-col sm:flex-row gap-2">
+              <select id="watchlist-existing-select" class="flex-1 px-3 py-2 rounded-xl bg-[#0d0d0f] border border-[#222226] focus:border-sky-400 text-xs sm:text-sm text-white outline-none cursor-pointer">
+                <option value="">Aus deiner Liste zur Watchlist hinzufügen...</option>
+              </select>
+              <button id="watchlist-add-existing-btn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-sky-500 hover:bg-sky-400 text-black transition cursor-pointer shrink-0">
+                + Einplanen
+              </button>
+            </div>
+
+            <form id="watchlist-quick-form" class="flex flex-col sm:flex-row gap-2">
+              <select id="watchlist-quick-type" class="sm:w-28 px-3 py-2 rounded-xl bg-[#0d0d0f] border border-[#222226] text-xs text-white outline-none cursor-pointer">
+                <option value="anime">Anime</option>
+                <option value="manga">Manga</option>
+              </select>
+              <input id="watchlist-quick-input" type="text" placeholder="Oder neuen Titel direkt anlegen &amp; einplanen..." class="flex-1 px-3.5 py-2 rounded-xl bg-[#0d0d0f] border border-[#222226] focus:border-zinc-500 text-xs sm:text-sm text-white placeholder-zinc-600 outline-none">
+              <button type="submit" class="px-4 py-2 rounded-xl text-xs font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer shrink-0">
+                Neu &amp; Einplanen
+              </button>
+            </form>
+          </div>
+
+          <div id="watchlist-items" class="space-y-2.5"></div>
+        </div>
+
+        <!-- Rechte Spalte: Glücksrad & Randomizer -->
+        <div class="xl:col-span-5 p-5 rounded-2xl bg-[#0d0d0f] border border-sky-500/30 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-black text-white">Glücksrad &amp; Randomizer</h3>
+              <p id="wheel-pool-subtitle" class="text-[11px] text-zinc-400 mt-0.5">Wählt zufällig aus deiner aktuellen Watchlist.</p>
+            </div>
+            <span id="wheel-pool-count" class="px-2 py-0.5 rounded-lg text-[11px] font-black bg-sky-500/15 text-sky-300 border border-sky-500/35">0 Titel</span>
+          </div>
+
+          <!-- Canvas Glücksrad -->
+          <div class="relative flex flex-col items-center justify-center py-3 rounded-2xl bg-black border border-[#222226]">
+            <!-- Zeiger oben -->
+            <div class="relative z-10 -mb-2.5 drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
+              <svg class="w-7 h-7 text-amber-400" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 21L4 6h16L12 21z"></path>
+              </svg>
+            </div>
+            <canvas id="wheel-canvas" width="280" height="280" class="w-[260px] h-[260px] sm:w-[280px] sm:h-[280px] max-w-full"></canvas>
+          </div>
+
+          <!-- Buttons -->
+          <div class="grid grid-cols-2 gap-2.5">
+            <button id="btn-wheel-spin" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-black bg-gradient-to-r from-sky-400 to-cyan-300 hover:from-sky-300 hover:to-cyan-200 text-black transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">
+              Glücksrad drehen
+            </button>
+            <button id="btn-wheel-instant" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-black hover:bg-zinc-900 text-zinc-200 border border-[#222226] hover:border-zinc-500 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">
+              Sofort-Zufall
+            </button>
+          </div>
+
+          <!-- Gewinner-Anzeige -->
+          <div id="wheel-result" class="p-3.5 rounded-2xl bg-black border border-[#222226] text-center text-xs text-zinc-500">
+            Drehe das Rad oder klicke auf <b>Sofort-Zufall</b>, wenn du dich nicht entscheiden kannst.
+          </div>
         </div>
       </div>
     </section>
@@ -718,56 +829,6 @@
     </div>
   </div>
 
-  <!-- ==================== WATCHLIST MODAL ==================== -->
-  <div id="watchlist-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
-    <div class="relative w-full max-w-2xl max-h-[90vh] flex flex-col rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl overflow-hidden">
-      <div class="h-1.5 w-full bg-gradient-to-r from-sky-600 via-sky-300 to-sky-600"></div>
-
-      <div class="p-5 pb-4 border-b border-[#222226] flex items-center justify-between gap-3">
-        <div>
-          <h3 class="text-xl font-black text-white flex items-center gap-2">
-            <span>Watchlist &amp; Leseliste</span>
-            <span id="watchlist-modal-count" class="px-2 py-0.5 rounded-lg text-xs font-black bg-sky-500/20 text-sky-300 border border-sky-500/35">0</span>
-          </h3>
-          <p class="text-xs text-zinc-400 mt-0.5">Lege fest, welche Animes oder Mangas du als Nächstes startest – inklusive Reihenfolge.</p>
-        </div>
-        <button id="watchlist-close" type="button" class="p-2 rounded-xl bg-black hover:bg-zinc-800 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
-        </button>
-      </div>
-
-      <div class="p-5 pb-4 bg-black/40 border-b border-[#222226] space-y-3">
-        <div class="flex flex-col sm:flex-row gap-2">
-          <select id="watchlist-existing-select" class="flex-1 px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-sky-400 text-xs sm:text-sm text-white outline-none cursor-pointer">
-            <option value="">Aus deiner Liste zur Watchlist hinzufügen...</option>
-          </select>
-          <button id="watchlist-add-existing-btn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-sky-500 hover:bg-sky-400 text-black transition cursor-pointer shrink-0">
-            + Einplanen
-          </button>
-        </div>
-
-        <form id="watchlist-quick-form" class="flex flex-col sm:flex-row gap-2">
-          <select id="watchlist-quick-type" class="sm:w-28 px-3 py-2 rounded-xl bg-black border border-[#222226] text-xs text-white outline-none cursor-pointer">
-            <option value="anime">Anime</option>
-            <option value="manga">Manga</option>
-          </select>
-          <input id="watchlist-quick-input" type="text" placeholder="Oder neuen Titel direkt anlegen &amp; einplanen..." class="flex-1 px-3.5 py-2 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-xs sm:text-sm text-white placeholder-zinc-600 outline-none">
-          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer shrink-0">
-            Neu &amp; Einplanen
-          </button>
-        </form>
-      </div>
-
-      <div id="watchlist-items" class="p-5 overflow-y-auto space-y-2.5 flex-1"></div>
-
-      <div class="p-4 border-t border-[#222226] flex justify-end">
-        <button id="watchlist-done" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold bg-black hover:bg-zinc-900 text-zinc-300 border border-[#222226] transition cursor-pointer">
-          Schließen
-        </button>
-      </div>
-    </div>
-  </div>
-
   <!-- ==================== IMPORT / BACKUP MODAL ==================== -->
   <div id="backup-modal" class="fixed inset-0 z-50 items-center justify-center p-4 bg-black/85 backdrop-blur-sm hidden">
     <div class="relative w-full max-w-lg rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl p-6 space-y-5">
@@ -846,7 +907,7 @@
     // 1. INITIALE DATEN (DEINE 60 ANIMES INKL. ALLER COVER)
     // =========================================================================
     /* __INITIAL_DATA_START__ */
-    const DATA_EXPORT_VERSION = 1798080000000;
+    const DATA_EXPORT_VERSION = 1798100000000;
     const INITIAL_WATCHLIST = [];
     const INITIAL_SEQUEL_CACHE = {};
     const INITIAL_HIDDEN_SEQUELS = [];
@@ -874,6 +935,10 @@
     let activeStatusFilter = "all";
     let activeGenreFilter = "all";
     let activeStartedFilter = "all";
+    let activeWatchlistFilter = "anime"; // "anime" | "manga" | "all"
+    let wheelAngle = 0;
+    let wheelSpinning = false;
+    let wheelWinnerId = null;
     let hoveredStartedYear = null;
     let draggedAnimeId = null;
     let activeRadarFilter = "all_announced"; // "all_announced" | "with_date" | "tba" | "tv_only" | "movie_only"
@@ -1150,11 +1215,14 @@
       const addBtnLabel = document.getElementById("btn-add-label");
 
       const isStartedView = activeMediaView === "started";
-      document.getElementById("stats-bar")?.classList.toggle("hidden", isStartedView);
-      document.getElementById("controls-bar")?.classList.toggle("hidden", isStartedView);
-      document.getElementById("anime-grid")?.classList.toggle("hidden", isStartedView);
+      const isWatchlistView = activeMediaView === "watchlist";
+      const isSpecialView = isStartedView || isWatchlistView;
+      document.getElementById("stats-bar")?.classList.toggle("hidden", isSpecialView);
+      document.getElementById("controls-bar")?.classList.toggle("hidden", isSpecialView);
+      document.getElementById("anime-grid")?.classList.toggle("hidden", isSpecialView);
       document.getElementById("empty-state")?.classList.toggle("hidden", true);
       document.getElementById("started-view")?.classList.toggle("hidden", !isStartedView);
+      document.getElementById("watchlist-view")?.classList.toggle("hidden", !isWatchlistView);
 
       if (activeMediaView === "anime") {
         titleEl.textContent = "Anime Liste";
@@ -1166,8 +1234,11 @@
         watchedStatLabel.textContent = "Gelesen";
         pillWatchedLabel.textContent = "Gelesen";
         addBtnLabel.textContent = "Manga";
+      } else if (activeMediaView === "watchlist") {
+        titleEl.textContent = "Watchlist";
+        addBtnLabel.textContent = "Hinzufügen";
       } else if (activeMediaView === "started") {
-        titleEl.textContent = "Neu angefangen";
+        titleEl.textContent = "Statistik";
         addBtnLabel.textContent = "Hinzufügen";
       } else {
         titleEl.textContent = "Anime & Manga";
@@ -1184,6 +1255,8 @@
             btn.classList.add("bg-sky-500/20", "text-sky-300", "border-sky-500/50");
           } else if (v === "manga") {
             btn.classList.add("bg-fuchsia-500/20", "text-fuchsia-300", "border-fuchsia-500/50");
+          } else if (v === "watchlist") {
+            btn.classList.add("bg-cyan-500/20", "text-cyan-300", "border-cyan-500/50");
           } else if (v === "started") {
             btn.classList.add("bg-emerald-500/20", "text-emerald-300", "border-emerald-500/50");
           } else {
@@ -1244,7 +1317,7 @@
     }
 
     function canDragRank() {
-      if (activeMediaView === "started") return false;
+      if (activeMediaView === "started" || activeMediaView === "watchlist") return false;
       const query = document.getElementById("search-input")?.value.trim() || "";
       const sortBy = document.getElementById("sort-by")?.value || "rank-asc";
       return sortBy === "rank-asc" && activeStatusFilter === "all" && activeGenreFilter === "all" && query === "";
@@ -1317,6 +1390,10 @@
       populateGenreFilter();
       if (activeMediaView === "started") {
         renderStartedView();
+        return;
+      }
+      if (activeMediaView === "watchlist") {
+        renderWatchlistView();
         return;
       }
       const grid = document.getElementById("anime-grid");
@@ -1616,6 +1693,84 @@
       `;
     };
 
+    window.jumpToGenreFromStats = function(genre) {
+      activeMediaView = activeStartedFilter === "manga" ? "manga" : (activeStartedFilter === "anime" ? "anime" : "all");
+      activeGenreFilter = genre;
+      const gf = document.getElementById("genre-filter");
+      if (gf) gf.value = genre;
+      renderStats();
+      renderGrid();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    function renderTopGenresStats() {
+      const container = document.getElementById("stats-top-genres");
+      if (!container) return;
+
+      const items = animeList.filter(a => {
+        if (activeStartedFilter === "all") return true;
+        return normalizeMediaType(a) === activeStartedFilter;
+      });
+
+      const genreMap = new Map();
+      items.forEach(item => {
+        if (item.rating === null || item.rating === undefined || isNaN(Number(item.rating))) return;
+        const r = Number(item.rating);
+        const genres = getGenresForItem(item);
+        genres.forEach(g => {
+          if (!genreMap.has(g)) genreMap.set(g, { sum: 0, count: 0 });
+          const entry = genreMap.get(g);
+          entry.sum += r;
+          entry.count += 1;
+        });
+      });
+
+      const ranked = Array.from(genreMap.entries())
+        .map(([genre, { sum, count }]) => ({
+          genre,
+          avg: sum / count,
+          count
+        }))
+        .sort((a, b) => {
+          if (b.avg !== a.avg) return b.avg - a.avg;
+          return b.count - a.count;
+        })
+        .slice(0, 5);
+
+      if (ranked.length === 0) {
+        container.innerHTML = `
+          <div class="p-6 text-center rounded-xl bg-black border border-[#222226] text-xs text-zinc-500">
+            Noch keine Genre-Daten für diesen Filter vorhanden. Sobald der GitHub-Scan gelaufen ist, erscheinen hier automatisch deine Top 5 Genres.
+          </div>
+        `;
+        return;
+      }
+
+      const barGradient = activeStartedFilter === "manga"
+        ? "from-fuchsia-600 to-pink-400"
+        : "from-emerald-500 to-sky-400";
+
+      container.innerHTML = ranked.map((g, i) => {
+        const pct = Math.max(8, Math.round((g.avg / 10) * 100));
+        const ratingStyle = getRatingStyle(g.avg);
+        return `
+          <button type="button" onclick="jumpToGenreFromStats('${escapeHTML(g.genre).replace(/'/g, "\'")}')" class="w-full p-3 rounded-xl bg-black hover:bg-[#141417] border border-[#222226] hover:border-zinc-500 transition text-left cursor-pointer space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-6 h-6 rounded-lg bg-[#141417] border border-[#222226] text-xs font-black ${i === 0 ? "text-amber-400 border-amber-500/40" : "text-zinc-300"} flex items-center justify-center shrink-0">#${i + 1}</span>
+                <span class="text-sm font-extrabold text-white truncate">${escapeHTML(g.genre)}</span>
+                <span class="text-[11px] text-zinc-500 shrink-0">(${g.count} ${g.count === 1 ? "Titel" : "Titel"})</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-lg text-xs font-black shrink-0 ${ratingStyle.cls}">Ø ${g.avg.toFixed(2)}</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-zinc-900 overflow-hidden">
+              <div class="h-full rounded-full bg-gradient-to-r ${barGradient}" style="width: ${pct}%"></div>
+            </div>
+          </button>
+        `;
+      }).join("");
+    }
+
     function renderStartedView() {
       // Filter-Buttons aktualisieren
       document.querySelectorAll(".started-filter-btn").forEach(btn => {
@@ -1628,6 +1783,11 @@
       const summaryEl = document.getElementById("started-summary");
       const chartEl = document.getElementById("started-chart");
       const panelEl = document.getElementById("started-hover-panel");
+      const legendEl = document.getElementById("started-legend");
+
+      if (legendEl) {
+        legendEl.classList.toggle("hidden", activeStartedFilter !== "all");
+      }
 
       let peakYear = "—";
       let peakCount = 0;
@@ -1655,6 +1815,8 @@
         </div>
       `;
 
+      renderTopGenresStats();
+
       if (years.length === 0) {
         chartEl.innerHTML = `<div class="w-full text-center text-xs text-zinc-500 self-center">Noch keine Einträge mit Startdatum vorhanden.</div>`;
         panelEl.innerHTML = `<div class="text-xs text-zinc-500 text-center py-6">Trage bei deinen Animes oder Mangas ein Startdatum ein, um das Diagramm zu füllen.</div>`;
@@ -1664,13 +1826,35 @@
       const maxVal = Math.max(...years.map(y => byYear.get(y).length), 1);
 
       chartEl.innerHTML = years.map(y => {
-        const count = byYear.get(y).length;
-        const pct = Math.max(10, Math.round((count / maxVal) * 100));
+        const yearItems = byYear.get(y);
+        const count = yearItems.length;
+        const animeCount = yearItems.filter(a => normalizeMediaType(a) === "anime").length;
+        const mangaCount = yearItems.filter(a => normalizeMediaType(a) === "manga").length;
+        const totalPct = Math.max(10, Math.round((count / maxVal) * 100));
+
+        let barInner = "";
+        if (activeStartedFilter === "manga") {
+          barInner = `<div class="started-bar-fill w-full rounded-t-xl bg-gradient-to-t from-fuchsia-700/90 via-fuchsia-500 to-pink-300 group-hover:from-fuchsia-500 group-hover:to-white transition-all duration-200" style="height: ${totalPct}%"></div>`;
+        } else if (activeStartedFilter === "anime" || mangaCount === 0) {
+          barInner = `<div class="started-bar-fill w-full rounded-t-xl bg-gradient-to-t from-emerald-600/80 via-emerald-400/90 to-sky-300 group-hover:from-emerald-500 group-hover:to-white transition-all duration-200" style="height: ${totalPct}%"></div>`;
+        } else if (animeCount === 0) {
+          barInner = `<div class="started-bar-fill w-full rounded-t-xl bg-gradient-to-t from-fuchsia-700/90 via-fuchsia-500 to-pink-300 group-hover:from-fuchsia-500 group-hover:to-white transition-all duration-200" style="height: ${totalPct}%"></div>`;
+        } else {
+          const mangaShare = Math.round((mangaCount / count) * 100);
+          const animeShare = 100 - mangaShare;
+          barInner = `
+            <div class="started-bar-fill w-full rounded-t-xl overflow-hidden flex flex-col justify-end transition-all duration-200" style="height: ${totalPct}%">
+              <div class="w-full bg-gradient-to-t from-fuchsia-600 to-pink-400" style="height: ${mangaShare}%" title="${mangaCount} Manga(s)"></div>
+              <div class="w-full bg-gradient-to-t from-emerald-600/90 to-sky-400" style="height: ${animeShare}%" title="${animeCount} Anime(s)"></div>
+            </div>
+          `;
+        }
+
         return `
           <div data-year="${y}" onmouseenter="showStartedYearPreview(${y})" onclick="showStartedYearPreview(${y})" class="started-bar-col flex flex-col items-center justify-end h-full min-w-[52px] flex-1 max-w-[96px] cursor-pointer group">
-            <span class="text-xs font-black text-zinc-200 group-hover:text-emerald-300 mb-1.5 transition">${count}</span>
+            <span class="text-xs font-black text-zinc-200 group-hover:text-white mb-1.5 transition">${count}</span>
             <div class="w-full flex-1 flex items-end">
-              <div class="started-bar-fill w-full rounded-t-xl bg-gradient-to-t from-emerald-600/80 via-emerald-400/90 to-sky-300 group-hover:from-emerald-500 group-hover:to-white transition-all duration-200" style="height: ${pct}%"></div>
+              ${barInner}
             </div>
             <span class="text-xs font-extrabold text-zinc-400 group-hover:text-white mt-2 transition">${y}</span>
           </div>
@@ -2121,13 +2305,31 @@
     };
 
     // =========================================================================
-    // 6A. WATCHLIST FUNKTIONEN
+    // 6A. WATCHLIST & GLÜCKSRAD / RANDOMIZER FUNKTIONEN
     // =========================================================================
+    function getWatchlistItemsForFilter(filterMode = activeWatchlistFilter) {
+      return watchlist
+        .map(id => animeList.find(a => a.id === id))
+        .filter(Boolean)
+        .filter(item => filterMode === "all" ? true : normalizeMediaType(item) === filterMode);
+    }
+
     function renderWatchlistBadge() {
       const badge = document.getElementById("watchlist-count-badge");
       if (badge) badge.textContent = watchlist.length;
-      const modalBadge = document.getElementById("watchlist-modal-count");
-      if (modalBadge) modalBadge.textContent = watchlist.length;
+      const tabBadge = document.getElementById("tab-count-watchlist");
+      if (tabBadge) tabBadge.textContent = watchlist.length;
+      const viewBadge = document.getElementById("watchlist-view-count");
+      if (viewBadge) viewBadge.textContent = watchlist.length;
+
+      const animeCnt = getWatchlistItemsForFilter("anime").length;
+      const mangaCnt = getWatchlistItemsForFilter("manga").length;
+      const aEl = document.getElementById("wl-count-anime");
+      const mEl = document.getElementById("wl-count-manga");
+      const allEl = document.getElementById("wl-count-all");
+      if (aEl) aEl.textContent = animeCnt;
+      if (mEl) mEl.textContent = mangaCnt;
+      if (allEl) allEl.textContent = animeCnt + mangaCnt;
     }
 
     window.toggleWatchlist = function(id, refreshDetail = false) {
@@ -2139,6 +2341,7 @@
         showToast(`"${anime.name}" zur Watchlist hinzugefügt.`);
       } else {
         watchlist.splice(idx, 1);
+        if (wheelWinnerId === id) wheelWinnerId = null;
         showToast(`"${anime.name}" aus Watchlist entfernt.`);
       }
       saveState();
@@ -2148,21 +2351,27 @@
     };
 
     window.moveWatchlistItem = function(id, direction) {
-      const idx = watchlist.indexOf(id);
-      if (idx === -1) return;
-      const target = idx + direction;
-      if (target < 0 || target >= watchlist.length) return;
-      [watchlist[idx], watchlist[target]] = [watchlist[target], watchlist[idx]];
+      const filtered = getWatchlistItemsForFilter(activeWatchlistFilter);
+      const pos = filtered.findIndex(item => item.id === id);
+      if (pos === -1) return;
+      const targetPos = pos + direction;
+      if (targetPos < 0 || targetPos >= filtered.length) return;
+
+      const otherId = filtered[targetPos].id;
+      const idxA = watchlist.indexOf(id);
+      const idxB = watchlist.indexOf(otherId);
+      if (idxA === -1 || idxB === -1) return;
+      [watchlist[idxA], watchlist[idxB]] = [watchlist[idxB], watchlist[idxA]];
       saveState();
-      renderWatchlistModal();
-      renderGrid();
+      renderWatchlistView();
     };
 
     window.removeWatchlistItem = function(id) {
       watchlist = watchlist.filter(wId => wId !== id);
+      if (wheelWinnerId === id) wheelWinnerId = null;
       saveState();
-      renderWatchlistModal();
-      renderGrid();
+      renderWatchlistBadge();
+      renderWatchlistView();
     };
 
     window.markWatchlistWatched = function(id) {
@@ -2170,59 +2379,334 @@
       if (idx !== -1) {
         animeList[idx].status = "geschaut";
         watchlist = watchlist.filter(wId => wId !== id);
+        if (wheelWinnerId === id) wheelWinnerId = null;
         saveState();
         renderStats();
-        renderWatchlistModal();
-        renderGrid();
+        renderWatchlistBadge();
+        renderWatchlistView();
         const verb = normalizeMediaType(animeList[idx]) === "manga" ? "gelesen" : "geschaut";
         showToast(`"${animeList[idx].name}" als ${verb} markiert!`);
       }
     };
 
     function openWatchlistModal() {
-      document.getElementById("watchlist-quick-type").value = activeMediaView === "manga" ? "manga" : "anime";
-      renderWatchlistModal();
-      const modal = document.getElementById("watchlist-modal");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
+      if (activeMediaView === "manga") {
+        activeWatchlistFilter = "manga";
+      } else if (activeMediaView === "anime") {
+        activeWatchlistFilter = "anime";
+      }
+      activeMediaView = "watchlist";
+      closeDetailModal();
+      renderStats();
+      renderGrid();
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function closeWatchlistModal() {
-      const modal = document.getElementById("watchlist-modal");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
+      // Watchlist ist jetzt ein eigener Tab (kein Modal mehr)
     }
 
     function renderWatchlistModal() {
+      renderWatchlistView();
+    }
+
+    // ==================== GLÜCKSRAD & RANDOMIZER ====================
+    const WHEEL_PALETTE = [
+      "#0284c7", "#7c3aed", "#059669", "#d97706",
+      "#e11d48", "#0891b2", "#4f46e5", "#16a34a",
+      "#ea580c", "#db2777", "#2563eb", "#9333ea"
+    ];
+
+    function drawWatchlistWheel() {
+      const canvas = document.getElementById("wheel-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const items = getWatchlistItemsForFilter(activeWatchlistFilter);
+
+      const dpr = window.devicePixelRatio || 1;
+      const size = 280;
+      if (canvas.width !== size * dpr || canvas.height !== size * dpr) {
+        canvas.width = size * dpr;
+        canvas.height = size * dpr;
+      }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, size, size);
+
+      const cx = size / 2;
+      const cy = size / 2;
+      const r = size / 2 - 8;
+
+      if (items.length === 0) {
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.fillStyle = "#111115";
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = "#27272a";
+        ctx.stroke();
+
+        ctx.fillStyle = "#71717a";
+        ctx.font = "700 12px Inter, sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText("Keine Titel in dieser Liste", cx, cy);
+        return;
+      }
+
+      const sliceAngle = (Math.PI * 2) / items.length;
+      const baseOffset = -Math.PI / 2; // 0 rad = oben (12 Uhr, unter dem Zeiger)
+
+      items.forEach((item, i) => {
+        const start = baseOffset + wheelAngle + i * sliceAngle;
+        const end = start + sliceAngle;
+
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.arc(cx, cy, r, start, end);
+        ctx.closePath();
+        ctx.fillStyle = WHEEL_PALETTE[i % WHEEL_PALETTE.length];
+        ctx.fill();
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = "#09090b";
+        ctx.stroke();
+
+        // Titel im Segment zeichnen
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(start + sliceAngle / 2);
+        ctx.textAlign = "right";
+        ctx.textBaseline = "middle";
+        ctx.fillStyle = "#ffffff";
+        const fontSize = items.length > 14 ? 9 : (items.length > 8 ? 10 : 11);
+        ctx.font = `800 ${fontSize}px Inter, sans-serif`;
+        const maxChars = items.length > 12 ? 12 : 16;
+        const label = item.name.length > maxChars ? item.name.slice(0, maxChars - 1) + "…" : item.name;
+        ctx.shadowColor = "rgba(0,0,0,0.65)";
+        ctx.shadowBlur = 3;
+        ctx.fillText(label, r - 12, 0);
+        ctx.restore();
+      });
+
+      // Äußerer Ring
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = "#27272a";
+      ctx.stroke();
+
+      // Nabe in der Mitte
+      ctx.beginPath();
+      ctx.arc(cx, cy, 20, 0, Math.PI * 2);
+      ctx.fillStyle = "#09090b";
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = "#38bdf8";
+      ctx.stroke();
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "900 10px Inter, sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("GO", cx, cy);
+    }
+
+    function renderWheelWinner(item) {
+      const box = document.getElementById("wheel-result");
+      if (!box) return;
+      if (!item) {
+        box.innerHTML = `Drehe das Rad oder klicke auf <b>Sofort-Zufall</b>, wenn du dich nicht entscheiden kannst.`;
+        return;
+      }
+      const mType = normalizeMediaType(item);
+      const statusInfo = getStatusMeta(item.status, mType);
+      const verb = mType === "manga" ? "Als gelesen" : "Als geschaut";
+      box.innerHTML = `
+        <div class="text-left space-y-3">
+          <div class="text-[10px] font-black uppercase tracking-wider text-amber-400">Dein nächster Titel</div>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-16 rounded-xl overflow-hidden bg-[#0d0d0f] border border-amber-400/40 shrink-0">
+              ${item.cover ? `<img src="${escapeHTML(item.cover)}" alt="${escapeHTML(item.name)}" class="w-full h-full object-cover object-top" />` : `<div class="w-full h-full flex items-center justify-center text-[10px] text-zinc-600">—</div>`}
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-1.5 mb-1">
+                ${getMediaTypeBadge(mType)}
+                <span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold ${statusInfo.badgeCls}">${statusInfo.label}</span>
+              </div>
+              <div class="text-sm font-black text-white leading-snug line-clamp-2">${escapeHTML(item.name)}</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 pt-1">
+            <button type="button" onclick="openDetailModal(${item.id})" class="flex-1 px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">
+              Details öffnen
+            </button>
+            <button type="button" onclick="markWatchlistWatched(${item.id})" class="px-3 py-1.5 rounded-xl text-[11px] font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/35 transition cursor-pointer">
+              ✓ ${verb}
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function spinWatchlistWheel(instant = false) {
+      if (wheelSpinning) return;
+      const items = getWatchlistItemsForFilter(activeWatchlistFilter);
+      if (items.length === 0) {
+        showToast("Füge zuerst mindestens einen Titel zur Watchlist hinzu.");
+        return;
+      }
+
+      const winnerIndex = Math.floor(Math.random() * items.length);
+      const winner = items[winnerIndex];
+      const sliceAngle = (Math.PI * 2) / items.length;
+
+      // Winkel berechnen, sodass das gewählte Segment exakt oben (unter dem Zeiger) landet
+      // Ein Punkt im Segment winnerIndex liegt bei: wheelAngle + (winnerIndex + 0.5) * sliceAngle = 0 (mod 2*PI)
+      const jitter = (Math.random() - 0.5) * sliceAngle * 0.65;
+      const targetMod = ((-((winnerIndex + 0.5) * sliceAngle + jitter)) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+
+      if (instant) {
+        wheelAngle = targetMod;
+        wheelWinnerId = winner.id;
+        drawWatchlistWheel();
+        renderWheelWinner(winner);
+        showToast(`Zufallswahl: "${winner.name}"!`);
+        return;
+      }
+
+      wheelSpinning = true;
+      const spinBtn = document.getElementById("btn-wheel-spin");
+      const instBtn = document.getElementById("btn-wheel-instant");
+      if (spinBtn) spinBtn.disabled = true;
+      if (instBtn) instBtn.disabled = true;
+
+      const startAngle = wheelAngle;
+      const currentMod = ((startAngle % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
+      const deltaMod = ((targetMod - currentMod) + Math.PI * 2) % (Math.PI * 2);
+      const extraSpins = (5 + Math.floor(Math.random() * 3)) * Math.PI * 2;
+      const totalDelta = extraSpins + deltaMod;
+      const duration = 3800;
+      const startTime = performance.now();
+
+      const animate = (now) => {
+        const elapsed = now - startTime;
+        const t = Math.min(1, elapsed / duration);
+        // Sanftes Abbremsen (easeOutQuart)
+        const eased = 1 - Math.pow(1 - t, 4);
+        wheelAngle = startAngle + totalDelta * eased;
+        drawWatchlistWheel();
+
+        if (t < 1) {
+          requestAnimationFrame(animate);
+        } else {
+          wheelSpinning = false;
+          wheelWinnerId = winner.id;
+          if (spinBtn) spinBtn.disabled = false;
+          if (instBtn) instBtn.disabled = false;
+          renderWheelWinner(winner);
+          showToast(`Gewonnen: "${winner.name}"!`);
+        }
+      };
+
+      requestAnimationFrame(animate);
+    }
+
+    function renderWatchlistView() {
       renderWatchlistBadge();
+
+      // Sub-Filter-Buttons stylen
+      document.querySelectorAll(".wl-filter-btn").forEach(btn => {
+        const f = btn.dataset.wlfilter;
+        btn.className = "wl-filter-btn px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer border";
+        if (f === activeWatchlistFilter) {
+          if (f === "anime") {
+            btn.classList.add("bg-sky-500/20", "text-sky-300", "border-sky-500/50");
+          } else if (f === "manga") {
+            btn.classList.add("bg-fuchsia-500/20", "text-fuchsia-300", "border-fuchsia-500/50");
+          } else {
+            btn.classList.add("bg-white", "text-black", "border-white");
+          }
+        } else {
+          btn.classList.add("text-zinc-400", "hover:text-white", "border-transparent");
+        }
+      });
+
+      // Quick-Type automatisch anpassen
+      const quickTypeEl = document.getElementById("watchlist-quick-type");
+      if (quickTypeEl && (activeWatchlistFilter === "anime" || activeWatchlistFilter === "manga")) {
+        quickTypeEl.value = activeWatchlistFilter;
+      }
+
+      // Dropdown mit noch nicht eingeplanten Einträgen befüllen (passend zum Filter)
       const select = document.getElementById("watchlist-existing-select");
-      const notInWl = animeList
-        .filter(a => !watchlist.includes(a.id))
-        .sort((a, b) => a.name.localeCompare(b.name, "de"));
+      if (select) {
+        const notInWl = animeList
+          .filter(a => !watchlist.includes(a.id))
+          .filter(a => activeWatchlistFilter === "all" ? true : normalizeMediaType(a) === activeWatchlistFilter)
+          .sort((a, b) => a.name.localeCompare(b.name, "de"));
 
-      select.innerHTML = `<option value="">Aus deiner Liste zur Watchlist hinzufügen...</option>` +
-        notInWl.map(a => `<option value="${a.id}">[${normalizeMediaType(a) === "manga" ? "Manga" : "Anime"}] ${escapeHTML(a.name)}</option>`).join("");
+        const placeholderLabel = activeWatchlistFilter === "manga"
+          ? "Manga aus deiner Liste einplanen..."
+          : activeWatchlistFilter === "anime"
+            ? "Anime aus deiner Liste einplanen..."
+            : "Aus deiner Liste zur Watchlist hinzufügen...";
 
+        select.innerHTML = `<option value="">${placeholderLabel}</option>` +
+          notInWl.map(a => `<option value="${a.id}">[${normalizeMediaType(a) === "manga" ? "Manga" : "Anime"}] ${escapeHTML(a.name)}</option>`).join("");
+      }
+
+      const items = getWatchlistItemsForFilter(activeWatchlistFilter);
+
+      // Glücksrad-Infos & Buttons aktualisieren
+      const poolSub = document.getElementById("wheel-pool-subtitle");
+      const poolCnt = document.getElementById("wheel-pool-count");
+      if (poolSub) {
+        poolSub.textContent = activeWatchlistFilter === "anime"
+          ? "Zufallswahl aus deiner Anime-Watchlist."
+          : activeWatchlistFilter === "manga"
+            ? "Zufallswahl aus deiner Manga-Leseliste."
+            : "Zufallswahl aus allen Watchlist-Einträgen.";
+      }
+      if (poolCnt) poolCnt.textContent = `${items.length} ${items.length === 1 ? "Titel" : "Titel"}`;
+
+      const spinBtn = document.getElementById("btn-wheel-spin");
+      const instBtn = document.getElementById("btn-wheel-instant");
+      if (spinBtn && !wheelSpinning) spinBtn.disabled = items.length === 0;
+      if (instBtn && !wheelSpinning) instBtn.disabled = items.length === 0;
+
+      drawWatchlistWheel();
+      const winnerItem = items.find(i => i.id === wheelWinnerId) || null;
+      renderWheelWinner(winnerItem);
+
+      // Watchlist-Liste rendern
       const container = document.getElementById("watchlist-items");
-      if (watchlist.length === 0) {
+      if (!container) return;
+
+      if (items.length === 0) {
+        const emptyLabel = activeWatchlistFilter === "manga"
+          ? "Deine Manga-Leseliste ist leer"
+          : activeWatchlistFilter === "anime"
+            ? "Deine Anime-Watchlist ist leer"
+            : "Deine Watchlist ist leer";
         container.innerHTML = `
-          <div class="py-10 text-center rounded-2xl bg-black border border-[#222226]">
-            <p class="text-sm font-bold text-zinc-300">Deine Watchlist ist leer</p>
-            <p class="text-xs text-zinc-500 mt-1">Wähle oben einen Anime/Manga aus oder lege direkt einen neuen Titel an.</p>
+          <div class="py-12 text-center rounded-2xl bg-black border border-[#222226]">
+            <p class="text-sm font-bold text-zinc-300">${emptyLabel}</p>
+            <p class="text-xs text-zinc-500 mt-1">Wähle oben einen Titel aus deiner Liste oder lege direkt einen neuen an.</p>
           </div>
         `;
         return;
       }
 
-      container.innerHTML = watchlist.map((id, index) => {
-        const anime = animeList.find(a => a.id === id);
-        if (!anime) return "";
+      container.innerHTML = items.map((anime, index) => {
         const mType = normalizeMediaType(anime);
         const statusInfo = getStatusMeta(anime.status, mType);
+        const isWinner = anime.id === wheelWinnerId;
         return `
-          <div class="flex items-center gap-3 p-3 rounded-2xl bg-black border border-[#222226] hover:border-[#323238] transition">
+          <div class="flex items-center gap-3 p-3 rounded-2xl bg-black border ${isWinner ? "border-amber-400/70 ring-1 ring-amber-400/30" : "border-[#222226] hover:border-[#323238]"} transition">
             <span class="w-7 h-7 rounded-xl bg-sky-500/15 text-sky-300 border border-sky-500/35 flex items-center justify-center text-xs font-black shrink-0">#${index + 1}</span>
-            <div class="flex-1 min-w-0 cursor-pointer" onclick="closeWatchlistModal(); openDetailModal(${anime.id})">
+            <div class="w-9 h-12 rounded-lg overflow-hidden bg-[#0d0d0f] border border-[#222226] shrink-0 cursor-pointer" onclick="openDetailModal(${anime.id})">
+              ${anime.cover ? `<img src="${escapeHTML(anime.cover)}" alt="${escapeHTML(anime.name)}" loading="lazy" class="w-full h-full object-cover object-top" />` : `<div class="w-full h-full flex items-center justify-center text-[9px] text-zinc-600">—</div>`}
+            </div>
+            <div class="flex-1 min-w-0 cursor-pointer" onclick="openDetailModal(${anime.id})">
               <div class="flex items-center gap-1.5">
                 ${getMediaTypeBadge(mType)}
                 <span class="text-sm font-bold text-white truncate">${escapeHTML(anime.name)}</span>
@@ -2234,7 +2718,7 @@
             </div>
             <div class="flex items-center gap-1 shrink-0">
               <button type="button" onclick="moveWatchlistItem(${anime.id}, -1)" ${index === 0 ? "disabled" : ""} class="p-1.5 rounded-lg bg-[#141417] hover:bg-zinc-800 disabled:opacity-30 text-zinc-300 border border-[#222226] cursor-pointer" title="Nach oben">↑</button>
-              <button type="button" onclick="moveWatchlistItem(${anime.id}, 1)" ${index === watchlist.length - 1 ? "disabled" : ""} class="p-1.5 rounded-lg bg-[#141417] hover:bg-zinc-800 disabled:opacity-30 text-zinc-300 border border-[#222226] cursor-pointer" title="Nach unten">↓</button>
+              <button type="button" onclick="moveWatchlistItem(${anime.id}, 1)" ${index === items.length - 1 ? "disabled" : ""} class="p-1.5 rounded-lg bg-[#141417] hover:bg-zinc-800 disabled:opacity-30 text-zinc-300 border border-[#222226] cursor-pointer" title="Nach unten">↓</button>
               <button type="button" onclick="markWatchlistWatched(${anime.id})" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/35 cursor-pointer" title="Als erledigt markieren">✓</button>
               <button type="button" onclick="removeWatchlistItem(${anime.id})" class="px-2 py-1.5 rounded-lg text-[11px] font-bold bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/30 cursor-pointer" title="Entfernen">✕</button>
             </div>
@@ -3590,10 +4074,18 @@
         });
       });
 
-      // Watchlist Modal Events
+      // Watchlist & Glücksrad Events
       document.getElementById("btn-watchlist").addEventListener("click", openWatchlistModal);
-      document.getElementById("watchlist-close").addEventListener("click", closeWatchlistModal);
-      document.getElementById("watchlist-done").addEventListener("click", closeWatchlistModal);
+      document.querySelectorAll(".wl-filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          if (wheelSpinning) return;
+          activeWatchlistFilter = btn.dataset.wlfilter;
+          wheelWinnerId = null;
+          renderWatchlistView();
+        });
+      });
+      document.getElementById("btn-wheel-spin").addEventListener("click", () => spinWatchlistWheel(false));
+      document.getElementById("btn-wheel-instant").addEventListener("click", () => spinWatchlistWheel(true));
 
       document.getElementById("watchlist-add-existing-btn").addEventListener("click", () => {
         const val = document.getElementById("watchlist-existing-select").value;
@@ -3955,7 +4447,6 @@
         ["detail-modal", closeDetailModal],
         ["form-modal", closeFormModal],
         ["cover-modal", closeCoverModal],
-        ["watchlist-modal", closeWatchlistModal],
         ["radar-modal", closeRadarModal],
         ["backup-modal", closeBackupModal],
         ["confirm-modal", closeConfirm]
