@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><script type='text/javascript' nonce='nmQ1ivUV8UsPLx5gIEMPpA==' src='https://contribution.usercontent.google.com/iqbpz6Kn6jRHhF5bymBC-NpnzNW7eaiBbEeBoTUDFteR3dCYGPUd76Z-C_O7STNs3S490q6opWmZNzH6sjL9N4eD0FQn6n-hpozVFwDWg2CWQoa6hbNNoIBPEUcStbDUpLkuhkhYBcv1o71dSlv00tDJCdKtDxmDeCtJlQpcxJ7vGgKbfAsDdrahCh61xBNIpPnveaOEbbrsdoO_ZixiwRgMuanC32Ff3wfoowngahv1TrjsjN9aRuA0V7FOw9l3sKkrZXu4hXoIL655EdFmY3QEGZwboL-SBZT5c1AMTYXW8IXt7iYj7sVrnmgdcvbKZwcrAd2lsvrb_k1ypqKLMRp-Epb-_2hhTN15WgBRaQv4FewXVa2tBKFWZzbSwe-OD8yUMEf7Z3jxjobjWzEJetzT8BMeI-sv5JfLWCrzh69buD9du6V8lIC8xEnUg1W_V4agLWwanCpwE_WdQQAUj3G5lxbglwqIoqpKsHeMXRpXjnh2ZC3mMjNm239UHT-pv3y7I3AFsGnwrPn6tp2uHlcYfLOc3ECy6D9l5GhXn0tGzAYawoEGdc1FwR6Aeh5DMyeIwFuZ9tpzLlp7Di1YvnKinELSH1xvwTZB5t-90h0-arPQ1r-xpKEYCJdieM8zOBTJASF5xl6XSaJUYGfJPkZpXC9FEm5dABGyZFw8TTebb2BuPzVKdYX0rXZwbBP8ZW48fZxMvt-8dLq3lK0pN_IpIN7pACg1QSusSb6Qdov0'></script>
+<html lang="de"><head><script type='text/javascript' nonce='EItByCkYeCRSth+zcDpA8g==' src='https://contribution.usercontent.google.com/G7arJRKA_xd3xJR_7sXHm8Sq7HopwbzFK2v4Ja4ypUENas_DnmvY7EahuRPSAyrauQ8hoXEfMRYKfolYoagXdOISzDEzioJ81lFkVMF6A8DYoS4hERqPVxXCqmDCWAN9ve9GTQWYM6k-j7h6G5zT8uaaaXjr0crRpisMA561VDM45eQ34339yU8cSHA0SK9VXSGvNhtLWJvGcR7UMaXJDJn_qODn3gUSojUUaBBE_0bhsucgcAocF1CLhtJGACjvnplyI0hplGKpy26aNbtuQ1HA_rdbxGwrqTVtLVDS4mZXjH2Y0r92hpKpDuhWMdvIWwVfG1m43acV1LVng7AbrLaf7xFDxmdWnlkUM79TdjVAYGjXrA9lFKuqaJ68gWyKljWTeUNFDbTdieqbjxai7MZAKT_2pu1668mhPHBxnEVKT6KKb0RbjLJ28aK37cx3YAVN6g7BnWW__rSf3gZjBCaXYF66e0WGddCEAQWumHtm2mSoiqqO5KU6EkT6EDkQDq7zSO7qA7fWsJTb-HCLBSKbH84-PZW4KAFD6VyukZpzQ63kA0D1Opbj7Ex7VSFgZtd_H1-5OKxJWJZ6KvF1HxsfTdN2U1FbbIBmh6ouX-4KmjLpl163fk8WPKITxsEDsu7-tmN7HijEiIUYkpGA7aq2r8oZQW6jzKJPijF9ZvegJc7bsM5UUpbIgj6CcXz3AfvPEkI_EYxn5LqSXVND0F6jX4T6xPNBBHgn-pqJytuB'></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anime &amp; Manga Liste</title>
@@ -172,6 +172,9 @@
           <button type="button" data-view="all" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer text-zinc-400 hover:text-white border border-transparent">
             Zusammen <span id="tab-count-all" class="ml-1 opacity-75">0</span>
           </button>
+          <button type="button" data-view="started" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer text-zinc-400 hover:text-white border border-transparent">
+            Neu angefangen
+          </button>
         </div>
       </div>
 
@@ -233,7 +236,7 @@
     </section>
 
     <!-- ==================== STATS BAR ==================== -->
-    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+    <section id="stats-bar" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
       <div class="p-3.5 rounded-2xl bg-[#0d0d0f] border border-[#222226]">
         <div id="stat-total-label" class="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Gesamt</div>
         <div id="stat-total" class="mt-1 text-2xl font-black text-white">0</div>
@@ -264,7 +267,7 @@
     </section>
 
     <!-- ==================== CONTROLS BAR ==================== -->
-    <section class="p-4 rounded-2xl bg-[#0d0d0f] border border-[#222226] space-y-3.5">
+    <section id="controls-bar" class="p-4 rounded-2xl bg-[#0d0d0f] border border-[#222226] space-y-3.5">
       <div class="flex flex-col md:flex-row gap-3">
         <!-- Search -->
         <div class="relative flex-1">
@@ -273,6 +276,13 @@
           <button id="search-clear" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-zinc-500 hover:text-white cursor-pointer">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
           </button>
+        </div>
+
+        <!-- Genre Filter -->
+        <div class="md:w-44 shrink-0">
+          <select id="genre-filter" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-[#222226] focus:border-zinc-500 text-sm text-white outline-none cursor-pointer">
+            <option value="all">Genre: Alle</option>
+          </select>
         </div>
 
         <!-- Sort -->
@@ -303,7 +313,10 @@
           </button>
         </div>
 
-        <span id="results-count" class="text-xs font-medium text-zinc-500">0 Einträge angezeigt</span>
+        <div class="flex items-center gap-2.5">
+          <span id="drag-rank-hint" class="hidden px-2.5 py-1 rounded-lg text-[11px] font-bold bg-sky-500/10 text-sky-300 border border-sky-500/30">⇅ Drag &amp; Drop aktiv</span>
+          <span id="results-count" class="text-xs font-medium text-zinc-500">0 Einträge angezeigt</span>
+        </div>
       </div>
     </section>
 
@@ -321,6 +334,36 @@
         <button id="btn-empty-add" type="button" class="px-4 py-2 rounded-xl bg-white hover:bg-zinc-200 text-black text-xs font-bold transition cursor-pointer">
           + Neu hinzufügen
         </button>
+      </div>
+    </section>
+
+    <!-- ==================== NEU ANGEFANGEN (JAHRES-BALKENDIAGRAMM) ==================== -->
+    <section id="started-view" class="hidden space-y-5">
+      <div class="p-5 rounded-2xl bg-[#0d0d0f] border border-[#222226] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-white">Neu angefangen pro Jahr</h2>
+            <p class="text-xs text-zinc-400 mt-0.5">Fahre mit der Maus über einen Balken (oder tippe ihn an), um alle Titel &amp; Cover des Jahres zu sehen.</p>
+          </div>
+          <div class="inline-flex items-center p-1 rounded-xl bg-black border border-[#222226] gap-1">
+            <button type="button" data-sfilter="all" class="started-filter-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer bg-white text-black">Alle</button>
+            <button type="button" data-sfilter="anime" class="started-filter-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">Animes</button>
+            <button type="button" data-sfilter="manga" class="started-filter-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">Mangas</button>
+          </div>
+        </div>
+
+        <!-- Summary Pills -->
+        <div id="started-summary" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+
+        <!-- Bar Chart Container -->
+        <div class="relative p-4 sm:p-6 rounded-2xl bg-black border border-[#222226]">
+          <div id="started-chart" class="flex items-end justify-around gap-3 sm:gap-5 h-64 pt-8 pb-2 overflow-x-auto"></div>
+        </div>
+
+        <!-- Hover / Selection Preview Panel (kleine Cover + Titel) -->
+        <div id="started-hover-panel" class="p-4 rounded-2xl bg-black border border-[#222226] min-h-[120px] transition-all">
+          <div class="text-xs text-zinc-500 text-center py-8">Fahre über einen Balken oben, um die in diesem Jahr neu angefangenen Titel zu sehen.</div>
+        </div>
       </div>
     </section>
     </main>
@@ -803,7 +846,7 @@
     // 1. INITIALE DATEN (DEINE 60 ANIMES INKL. ALLER COVER)
     // =========================================================================
     /* __INITIAL_DATA_START__ */
-    const DATA_EXPORT_VERSION = 1798070859853;
+    const DATA_EXPORT_VERSION = 1798080000000;
     const INITIAL_WATCHLIST = [];
     const INITIAL_SEQUEL_CACHE = {};
     const INITIAL_HIDDEN_SEQUELS = [];
@@ -829,6 +872,10 @@
     let radarPinned = false;
     let activeMediaView = "anime"; // "anime" | "manga" | "all"
     let activeStatusFilter = "all";
+    let activeGenreFilter = "all";
+    let activeStartedFilter = "all";
+    let hoveredStartedYear = null;
+    let draggedAnimeId = null;
     let activeRadarFilter = "all_announced"; // "all_announced" | "with_date" | "tba" | "tv_only" | "movie_only"
     let radarScanning = false;
     let radarAbortFlag = false;
@@ -1102,16 +1149,26 @@
       const pillWatchedLabel = document.getElementById("pill-watched-label");
       const addBtnLabel = document.getElementById("btn-add-label");
 
+      const isStartedView = activeMediaView === "started";
+      document.getElementById("stats-bar")?.classList.toggle("hidden", isStartedView);
+      document.getElementById("controls-bar")?.classList.toggle("hidden", isStartedView);
+      document.getElementById("anime-grid")?.classList.toggle("hidden", isStartedView);
+      document.getElementById("empty-state")?.classList.toggle("hidden", true);
+      document.getElementById("started-view")?.classList.toggle("hidden", !isStartedView);
+
       if (activeMediaView === "anime") {
         titleEl.textContent = "Anime Liste";
         watchedStatLabel.textContent = "Geschaut";
         pillWatchedLabel.textContent = "Geschaut";
-        addBtnLabel.textContent = "Anime +";
+        addBtnLabel.textContent = "Anime";
       } else if (activeMediaView === "manga") {
         titleEl.textContent = "Manga Liste";
         watchedStatLabel.textContent = "Gelesen";
         pillWatchedLabel.textContent = "Gelesen";
-        addBtnLabel.textContent = "Manga +";
+        addBtnLabel.textContent = "Manga";
+      } else if (activeMediaView === "started") {
+        titleEl.textContent = "Neu angefangen";
+        addBtnLabel.textContent = "Hinzufügen";
       } else {
         titleEl.textContent = "Anime & Manga";
         watchedStatLabel.textContent = "Fertig";
@@ -1127,6 +1184,8 @@
             btn.classList.add("bg-sky-500/20", "text-sky-300", "border-sky-500/50");
           } else if (v === "manga") {
             btn.classList.add("bg-fuchsia-500/20", "text-fuchsia-300", "border-fuchsia-500/50");
+          } else if (v === "started") {
+            btn.classList.add("bg-emerald-500/20", "text-emerald-300", "border-emerald-500/50");
           } else {
             btn.classList.add("bg-white", "text-black", "border-white");
           }
@@ -1158,6 +1217,39 @@
       document.getElementById("stat-avg").textContent = avg;
     }
 
+    function getGenresForItem(item) {
+      if (Array.isArray(item.genres) && item.genres.length > 0) return item.genres;
+      const cached = sequelCache[String(item.id)];
+      if (cached && Array.isArray(cached.genres) && cached.genres.length > 0) return cached.genres;
+      return [];
+    }
+
+    function populateGenreFilter() {
+      const sel = document.getElementById("genre-filter");
+      if (!sel) return;
+      const allGenres = new Set();
+      animeList.forEach(item => {
+        getGenresForItem(item).forEach(g => allGenres.add(g));
+      });
+      const sorted = Array.from(allGenres).sort((a, b) => a.localeCompare(b, "de"));
+      const prev = activeGenreFilter;
+      sel.innerHTML = `<option value="all">Genre: Alle${sorted.length ? ` (${sorted.length})` : ""}</option>` +
+        sorted.map(g => `<option value="${escapeHTML(g)}">${escapeHTML(g)}</option>`).join("");
+      if (sorted.includes(prev)) {
+        sel.value = prev;
+      } else {
+        activeGenreFilter = "all";
+        sel.value = "all";
+      }
+    }
+
+    function canDragRank() {
+      if (activeMediaView === "started") return false;
+      const query = document.getElementById("search-input")?.value.trim() || "";
+      const sortBy = document.getElementById("sort-by")?.value || "rank-asc";
+      return sortBy === "rank-asc" && activeStatusFilter === "all" && activeGenreFilter === "all" && query === "";
+    }
+
     function getFilteredAndSortedList() {
       const query = document.getElementById("search-input").value.trim().toLowerCase();
       const sortBy = document.getElementById("sort-by").value;
@@ -1167,6 +1259,10 @@
         if (activeStatusFilter !== "all" && item.status !== activeStatusFilter) {
           return false;
         }
+        if (activeGenreFilter !== "all") {
+          const itemGenres = getGenresForItem(item);
+          if (!itemGenres.includes(activeGenreFilter)) return false;
+        }
         if (query) {
           const haystack = [
             item.name,
@@ -1175,6 +1271,7 @@
             item.char3,
             item.note,
             item.lang,
+            ...getGenresForItem(item),
             normalizeMediaType(item)
           ].join(" ").toLowerCase();
           if (!haystack.includes(query)) return false;
@@ -1217,9 +1314,17 @@
     }
 
     function renderGrid() {
+      populateGenreFilter();
+      if (activeMediaView === "started") {
+        renderStartedView();
+        return;
+      }
       const grid = document.getElementById("anime-grid");
       const empty = document.getElementById("empty-state");
       const countEl = document.getElementById("results-count");
+      const dragHint = document.getElementById("drag-rank-hint");
+      const dragEnabled = canDragRank();
+      if (dragHint) dragHint.classList.toggle("hidden", !dragEnabled);
       const list = getFilteredAndSortedList();
 
       const unit = activeMediaView === "manga"
@@ -1256,7 +1361,7 @@
         const upcomingSeq = mType === "anime" ? getUpcomingSequelCountForAnime(anime.id) : 0;
 
         return `
-          <article onclick="openDetailModal(${anime.id})" class="group min-w-0 flex flex-col rounded-2xl overflow-hidden bg-[#0d0d0f] hover:bg-[#141417] border border-[#222226] hover:border-[#323238] transition-all duration-200 cursor-pointer ${ratingInfo.isSpecial ? "special-card" : ""}">
+          <article data-id="${anime.id}" ${dragEnabled ? 'draggable="true" ondragstart="onRankDragStart(event, ' + anime.id + ')" ondragover="onRankDragOver(event)" ondragleave="onRankDragLeave(event)" ondrop="onRankDrop(event, ' + anime.id + ')" ondragend="onRankDragEnd(event)"' : ''} onclick="openDetailModal(${anime.id})" class="group min-w-0 flex flex-col rounded-2xl overflow-hidden bg-[#0d0d0f] hover:bg-[#141417] border border-[#222226] hover:border-[#323238] transition-all duration-200 ${dragEnabled ? "cursor-grab active:cursor-grabbing" : "cursor-pointer"} ${ratingInfo.isSpecial ? "special-card" : ""}">
             <div class="relative w-full aspect-[2/3] bg-[#060608] overflow-hidden border-b border-[#1c1c20] shrink-0">
               ${hasCover ? `
                 <img src="${escapeHTML(anime.cover)}" alt="${escapeHTML(anime.name)}" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300" onerror="this.style.display='none'" />
@@ -1376,6 +1481,208 @@
       openDetailModal(id);
       showToast(`Geändert zu: ${next === "manga" ? "Manga" : "Anime"}`);
     };
+
+    // ==================== DRAG & DROP RANKING ====================
+    window.onRankDragStart = function(e, id) {
+      draggedAnimeId = id;
+      e.dataTransfer.effectAllowed = "move";
+      e.dataTransfer.setData("text/plain", String(id));
+      e.currentTarget.classList.add("opacity-40", "scale-[0.98]");
+    };
+
+    window.onRankDragOver = function(e) {
+      if (draggedAnimeId === null) return;
+      e.preventDefault();
+      e.dataTransfer.dropEffect = "move";
+      e.currentTarget.classList.add("ring-2", "ring-sky-400", "border-sky-400");
+    };
+
+    window.onRankDragLeave = function(e) {
+      e.currentTarget.classList.remove("ring-2", "ring-sky-400", "border-sky-400");
+    };
+
+    window.onRankDragEnd = function(e) {
+      draggedAnimeId = null;
+      document.querySelectorAll("#anime-grid article").forEach(el => {
+        el.classList.remove("opacity-40", "scale-[0.98]", "ring-2", "ring-sky-400", "border-sky-400");
+      });
+    };
+
+    window.onRankDrop = function(e, targetId) {
+      e.preventDefault();
+      e.currentTarget.classList.remove("ring-2", "ring-sky-400", "border-sky-400");
+      if (draggedAnimeId === null || draggedAnimeId === targetId) return;
+
+      const currentOrder = getFilteredAndSortedList().map(a => a.id);
+      const fromIdx = currentOrder.indexOf(draggedAnimeId);
+      const toIdx = currentOrder.indexOf(targetId);
+      if (fromIdx === -1 || toIdx === -1) return;
+
+      currentOrder.splice(fromIdx, 1);
+      currentOrder.splice(toIdx, 0, draggedAnimeId);
+
+      // Neue Ränge 1..N sauber vergeben
+      currentOrder.forEach((itemId, i) => {
+        const idx = animeList.findIndex(a => a.id === itemId);
+        if (idx !== -1) animeList[idx].rank = i + 1;
+      });
+
+      draggedAnimeId = null;
+      saveState();
+      renderGrid();
+      showToast("Ranking aktualisiert!");
+    };
+
+    // ==================== NEU ANGEFANGEN (BALKENDIAGRAMM + HOVER) ====================
+    function extractStartYear(startStr) {
+      const s = String(startStr || "").trim();
+      if (!s) return null;
+      const mDe = s.match(/^\d{1,2}\.\d{1,2}\.(\d{4})$/);
+      if (mDe) return parseInt(mDe[1], 10);
+      const mIso = s.match(/^(\d{4})-\d{2}-\d{2}$/);
+      if (mIso) return parseInt(mIso[1], 10);
+      const mYear = s.match(/\b(19\d{2}|20\d{2})\b/);
+      if (mYear) return parseInt(mYear[1], 10);
+      return null;
+    }
+
+    function getStartedGroups() {
+      const items = animeList.filter(a => {
+        if (activeStartedFilter === "all") return true;
+        return normalizeMediaType(a) === activeStartedFilter;
+      });
+
+      const byYear = new Map();
+      let noDateCount = 0;
+
+      items.forEach(item => {
+        const y = extractStartYear(item.start);
+        if (!y) {
+          noDateCount++;
+          return;
+        }
+        if (!byYear.has(y)) byYear.set(y, []);
+        byYear.get(y).push(item);
+      });
+
+      const years = Array.from(byYear.keys()).sort((a, b) => a - b);
+      years.forEach(y => {
+        byYear.get(y).sort((a, b) => (a.rank ?? 9999) - (b.rank ?? 9999));
+      });
+
+      return { years, byYear, noDateCount, totalWithDate: items.length - noDateCount };
+    }
+
+    window.showStartedYearPreview = function(year) {
+      hoveredStartedYear = year;
+      const { byYear } = getStartedGroups();
+      const items = byYear.get(year) || [];
+      const panel = document.getElementById("started-hover-panel");
+      if (!panel) return;
+
+      // Aktiven Balken hervorheben
+      document.querySelectorAll(".started-bar-col").forEach(col => {
+        const isThis = parseInt(col.dataset.year, 10) === year;
+        const bar = col.querySelector(".started-bar-fill");
+        if (bar) {
+          bar.classList.toggle("ring-2", isThis);
+          bar.classList.toggle("ring-white", isThis);
+        }
+      });
+
+      if (items.length === 0) {
+        panel.innerHTML = `<div class="text-xs text-zinc-500 text-center py-6">Keine Einträge für ${year}.</div>`;
+        return;
+      }
+
+      panel.innerHTML = `
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <div class="text-sm font-black text-white">${year} <span class="text-xs font-bold text-emerald-400 ml-1">(${items.length} neu angefangen)</span></div>
+          <span class="text-[11px] text-zinc-500">Klicken für Details</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">
+          ${items.map(item => `
+            <button type="button" onclick="openDetailModal(${item.id})" class="flex items-center gap-2 p-1.5 rounded-xl bg-[#0d0d0f] hover:bg-[#141417] border border-[#222226] hover:border-zinc-500 transition text-left cursor-pointer group">
+              <div class="w-8 h-11 rounded-md overflow-hidden bg-black border border-[#222226] shrink-0">
+                ${item.cover ? `<img src="${escapeHTML(item.cover)}" alt="${escapeHTML(item.name)}" class="w-full h-full object-cover object-top" />` : `<div class="w-full h-full flex items-center justify-center text-[9px] text-zinc-600">—</div>`}
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-[11px] font-bold text-zinc-200 group-hover:text-white line-clamp-2 leading-tight">${escapeHTML(item.name)}</div>
+                <div class="text-[10px] text-zinc-500 mt-0.5">${escapeHTML(item.start || "")}</div>
+              </div>
+            </button>
+          `).join("")}
+        </div>
+      `;
+    };
+
+    function renderStartedView() {
+      // Filter-Buttons aktualisieren
+      document.querySelectorAll(".started-filter-btn").forEach(btn => {
+        const active = btn.dataset.sfilter === activeStartedFilter;
+        btn.className = "started-filter-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer " +
+          (active ? "bg-white text-black" : "text-zinc-400 hover:text-white");
+      });
+
+      const { years, byYear, noDateCount, totalWithDate } = getStartedGroups();
+      const summaryEl = document.getElementById("started-summary");
+      const chartEl = document.getElementById("started-chart");
+      const panelEl = document.getElementById("started-hover-panel");
+
+      let peakYear = "—";
+      let peakCount = 0;
+      years.forEach(y => {
+        const c = byYear.get(y).length;
+        if (c > peakCount) { peakCount = c; peakYear = String(y); }
+      });
+
+      summaryEl.innerHTML = `
+        <div class="p-3 rounded-xl bg-black border border-[#222226]">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-zinc-500">Mit Startdatum</div>
+          <div class="mt-1 text-xl font-black text-white">${totalWithDate}</div>
+        </div>
+        <div class="p-3 rounded-xl bg-black border border-[#222226]">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-400">Stärkstes Jahr</div>
+          <div class="mt-1 text-xl font-black text-emerald-400">${peakYear} ${peakCount ? `<span class="text-xs font-bold text-zinc-400">(${peakCount})</span>` : ""}</div>
+        </div>
+        <div class="p-3 rounded-xl bg-black border border-[#222226]">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-zinc-500">Aktive Jahre</div>
+          <div class="mt-1 text-xl font-black text-white">${years.length}</div>
+        </div>
+        <div class="p-3 rounded-xl bg-black border border-[#222226]">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-zinc-500">Ohne Datum</div>
+          <div class="mt-1 text-xl font-black text-zinc-400">${noDateCount}</div>
+        </div>
+      `;
+
+      if (years.length === 0) {
+        chartEl.innerHTML = `<div class="w-full text-center text-xs text-zinc-500 self-center">Noch keine Einträge mit Startdatum vorhanden.</div>`;
+        panelEl.innerHTML = `<div class="text-xs text-zinc-500 text-center py-6">Trage bei deinen Animes oder Mangas ein Startdatum ein, um das Diagramm zu füllen.</div>`;
+        return;
+      }
+
+      const maxVal = Math.max(...years.map(y => byYear.get(y).length), 1);
+
+      chartEl.innerHTML = years.map(y => {
+        const count = byYear.get(y).length;
+        const pct = Math.max(10, Math.round((count / maxVal) * 100));
+        return `
+          <div data-year="${y}" onmouseenter="showStartedYearPreview(${y})" onclick="showStartedYearPreview(${y})" class="started-bar-col flex flex-col items-center justify-end h-full min-w-[52px] flex-1 max-w-[96px] cursor-pointer group">
+            <span class="text-xs font-black text-zinc-200 group-hover:text-emerald-300 mb-1.5 transition">${count}</span>
+            <div class="w-full flex-1 flex items-end">
+              <div class="started-bar-fill w-full rounded-t-xl bg-gradient-to-t from-emerald-600/80 via-emerald-400/90 to-sky-300 group-hover:from-emerald-500 group-hover:to-white transition-all duration-200" style="height: ${pct}%"></div>
+            </div>
+            <span class="text-xs font-extrabold text-zinc-400 group-hover:text-white mt-2 transition">${y}</span>
+          </div>
+        `;
+      }).join("");
+
+      // Standardmäßig letztes Jahr anzeigen, wenn noch nichts ausgewählt
+      const targetYear = (hoveredStartedYear && byYear.has(hoveredStartedYear))
+        ? hoveredStartedYear
+        : years[years.length - 1];
+      showStartedYearPreview(targetYear);
+    }
 
     // ==================== DATUMS-HELFER & KURZTASTEN (G / H / M) ====================
     function deDateToIso(str) {
@@ -1629,6 +1936,17 @@
                   </div>
                 </div>
               </div>
+
+              ${(() => {
+                const genres = getGenresForItem(anime);
+                if (genres.length === 0) return "";
+                return `
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-zinc-500 mr-1">Genres:</span>
+                    ${genres.map(g => `<span class="px-2 py-0.5 rounded-lg text-[11px] font-bold bg-sky-500/10 text-sky-300 border border-sky-500/30">${escapeHTML(g)}</span>`).join("")}
+                  </div>
+                `;
+              })()}
 
               <div onclick="startDetailInlineEdit(event, ${anime.id}, 'lang', this)" title="Klicken zum Bearbeiten" class="inline-editable flex flex-wrap items-center gap-2 rounded-xl px-1.5 py-1 -mx-1.5 cursor-pointer">
                 <span class="text-[11px] font-bold uppercase tracking-wider text-zinc-500">Sprache:</span>
@@ -2603,6 +2921,9 @@
         const rel = edge.relationType;
         const n = edge.node;
         if (!n || n.type !== "ANIME") continue;
+        const qLow = String(animeName || "").toLowerCase();
+        const nTitleLow = `${n.title?.english || ""} ${n.title?.romaji || ""}`.toLowerCase();
+        if (qLow.includes("naruto") && !qLow.includes("boruto") && nTitleLow.includes("boruto")) continue;
 
         const isSequel = rel === "SEQUEL";
         const isAltMatch = (rel === "ALTERNATIVE" || rel === "SIDE_STORY") &&
@@ -2761,11 +3082,15 @@
           const localEntry = sequelCache[idKey];
           const serverTs = Number(serverEntry.checkedAt || updatedAt);
           const localTs = Number(localEntry?.checkedAt || 0);
-          if (!localEntry || serverTs >= localTs) {
+          if (!localEntry || serverTs >= localTs || (Array.isArray(serverEntry.genres) && !localEntry?.genres)) {
             sequelCache[idKey] = {
               checkedAt: serverTs,
-              sequels: serverEntry.sequels
+              sequels: serverEntry.sequels,
+              genres: Array.isArray(serverEntry.genres) ? serverEntry.genres : (localEntry?.genres || [])
             };
+            if (Array.isArray(serverEntry.genres) && serverEntry.genres.length > 0) {
+              anime.genres = serverEntry.genres;
+            }
             mergedCount++;
           }
         }
@@ -3182,6 +3507,17 @@
       });
 
       document.getElementById("sort-by").addEventListener("change", renderGrid);
+      document.getElementById("genre-filter").addEventListener("change", (e) => {
+        activeGenreFilter = e.target.value;
+        renderGrid();
+      });
+      document.querySelectorAll(".started-filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeStartedFilter = btn.dataset.sfilter;
+          hoveredStartedYear = null;
+          renderStartedView();
+        });
+      });
 
       // Status Pills
       document.querySelectorAll(".status-pill").forEach(btn => {
@@ -3197,6 +3533,9 @@
         searchInput.value = "";
         searchClear.classList.add("hidden");
         activeStatusFilter = "all";
+        activeGenreFilter = "all";
+        const gf = document.getElementById("genre-filter");
+        if (gf) gf.value = "all";
         document.getElementById("sort-by").value = "rank-asc";
         updateStatusPills();
         renderGrid();
