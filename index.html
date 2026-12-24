@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><script type='text/javascript' nonce='A9bZit5aeQW2mcIt1TBZpg==' src='https://contribution.usercontent.google.com/ghZLDXghiuBN9o0E7TMyFQv-n7dYQF-SPklSVweXwDS83VmofDYDW1PyuH4w0_ooMwaXfT9QOe4ZtnORYo75AxYN8b4pPpCKpP2SvRAE0SarNl1SOJetkobetGnh5IwZtBnuvpj-usvtXp3Ad69hoFo5wqFcK00NU-bHlQlvM3_rJvHA2xi1k7JxA2qsgOrkRO5mA669Pe0R_P2eY9AbqooFBFWlhhfEYrSWpDaYUB7H-hXuB9jI4uA814pYLRfoNkR9ZywmHEoKtziuRzCJiepAUP7PD2QOtxMUAZRzJZBEDrqSjRZVYZt5tapytRGJ8JPcYBnSN7kSpFlM8ME8sKus8Hs3gswj0qu4GfUzJVlI9iHSwW_-PiFGoDj_YL9eXTj1XaHLK1TFSKDT1dyYU6HYJCbdPGM3sYkpqNRmOmH9WscrvQeHKyVZzNE35Xp3XFOCdrYVZFb6t0OdO3P5-g0dGOizuF37LXpuHk4Ve23Xq0pb61Vt-QqD-bsmvQHbNQw93FaisCdE2xmqLJBNkaqgYPr_bPSgxTIajxAMIg_jyUJmaq6yCuxMOOWsFBc5sIa0x_gtHozpcqe6nsyBTOVR41hBtiiamJXHFz5lKNjdGZJ5IlK9ywB-kmA9O2Vbyzvekq4_bQoIEL_qSKlcFXtGB9re5bZQC7-AHUH9Sm9tuUnkQ1_lzTgK1UwrY1mlZNaYwQf_ykHmOMieXlFJVc9QvdfQfIcYyjn5QiMzF5mP'></script>
+<html lang="de"><head><script type='text/javascript' nonce='fj6ROGdAe7MtltAOGbalvQ==' src='https://contribution.usercontent.google.com/JGLktZ255CLXgwg5llqVHFpj8X_xAQtbkdmrJeuUyoZJB8qMfAXeWqwcn_Ff-CA8ER-sd8lfUxS5gu3ug9wxCvD_n5A_w33z9U-0-4rJw78laU9bCre7Y5WunaGV8gVa9YfyZtInQTgtMOyIkWuq2te4lGyglo8eiKV-FEeJsJvBGROFlcjxg_FLAR0QlqeDlYmAG43tTNGTvrO8uGY0x7Cl28Pg6lanbS-vn6CPjF5gIbA4ypcIKb2034hlrYXVPEmEwn75g5hbGtKp6tMTA98O113Aw0MIm8ObM-FvLuH3TjO7DVyL2sItvaABQv0zr9l3gz9EBPMRK7ZCkKssFOGRlGU5koUlq3E6ls_vx5rwqhGGk1GexZfTcEwF4UXmiK_Gkn5CNn0_thLvAEly6jgX2WoCyQ-tTKm9QYDbjceXhy0pFoOP1Kx12rI-ck-MXIalEdZVxkGyLfD3iBLjRpkxPjJDs7yTeluJu--079BE6xGHmmo93jc6kA3Bz3jC1Pv2rABAg-qurO8Dy7W6MEjctqVlhWFE9rLxVOI9reGwH0DjERGpDrW1LfaEoZ19pH88AAsoyAJOl1RdWFcZeWpLpjoOMtVrobSLhhL_brLukwS-hDqdy59zq2mdkzVafzkTbkfMXc6SHN5BcShRCCAz7zHYO-05Psg68HhWGr7BxqXWpWsF3HLiwt9zI7RW4DVNwAPZV--cRRSm5plhyS8-z6EvY_5x6Gv9SkLWnYHG'></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anime &amp; Manga Liste</title>
@@ -907,7 +907,7 @@
     // 1. INITIALE DATEN (DEINE 60 ANIMES INKL. ALLER COVER)
     // =========================================================================
     /* __INITIAL_DATA_START__ */
-    const DATA_EXPORT_VERSION = 1798100000000;
+    const DATA_EXPORT_VERSION = 1798110000000;
     const INITIAL_WATCHLIST = [];
     const INITIAL_SEQUEL_CACHE = {};
     const INITIAL_HIDDEN_SEQUELS = [];
@@ -1196,18 +1196,24 @@
       return langStr.split(",").map(s => s.trim()).filter(Boolean);
     }
 
+    function getMainList() {
+      return animeList.filter(item => !watchlist.includes(item.id));
+    }
+
     function getItemsForActiveView() {
-      if (activeMediaView === "all") return animeList;
-      return animeList.filter(item => normalizeMediaType(item) === activeMediaView);
+      const mainList = getMainList();
+      if (activeMediaView === "all") return mainList;
+      return mainList.filter(item => normalizeMediaType(item) === activeMediaView);
     }
 
     function updateViewTabsUI() {
-      const animeCount = animeList.filter(a => normalizeMediaType(a) === "anime").length;
-      const mangaCount = animeList.filter(a => normalizeMediaType(a) === "manga").length;
+      const mainList = getMainList();
+      const animeCount = mainList.filter(a => normalizeMediaType(a) === "anime").length;
+      const mangaCount = mainList.filter(a => normalizeMediaType(a) === "manga").length;
 
       document.getElementById("tab-count-anime").textContent = animeCount;
       document.getElementById("tab-count-manga").textContent = mangaCount;
-      document.getElementById("tab-count-all").textContent = animeList.length;
+      document.getElementById("tab-count-all").textContent = mainList.length;
 
       const titleEl = document.getElementById("header-title");
       const watchedStatLabel = document.getElementById("stat-watched-label");
@@ -1624,7 +1630,7 @@
     }
 
     function getStartedGroups() {
-      const items = animeList.filter(a => {
+      const items = getMainList().filter(a => {
         if (activeStartedFilter === "all") return true;
         return normalizeMediaType(a) === activeStartedFilter;
       });
@@ -1707,7 +1713,7 @@
       const container = document.getElementById("stats-top-genres");
       if (!container) return;
 
-      const items = animeList.filter(a => {
+      const items = getMainList().filter(a => {
         if (activeStartedFilter === "all") return true;
         return normalizeMediaType(a) === activeStartedFilter;
       });
@@ -2345,6 +2351,7 @@
         showToast(`"${anime.name}" aus Watchlist entfernt.`);
       }
       saveState();
+      renderStats();
       renderWatchlistBadge();
       renderGrid();
       if (refreshDetail) openDetailModal(id);
@@ -2387,6 +2394,20 @@
         const verb = normalizeMediaType(animeList[idx]) === "manga" ? "gelesen" : "geschaut";
         showToast(`"${animeList[idx].name}" als ${verb} markiert!`);
       }
+    };
+
+    window.moveWatchlistToMainList = function(id) {
+      const idx = animeList.findIndex(a => a.id === id);
+      if (idx === -1) return;
+      const todayDe = isoDateToDe(getRelativeIsoDate(0));
+      animeList[idx].start = todayDe;
+      watchlist = watchlist.filter(wId => wId !== id);
+      if (wheelWinnerId === id) wheelWinnerId = null;
+      saveState();
+      renderStats();
+      renderWatchlistBadge();
+      renderWatchlistView();
+      showToast(`"${animeList[idx].name}" hinzugefügt (Start: ${todayDe}).`);
     };
 
     function openWatchlistModal() {
@@ -2539,8 +2560,8 @@
             <button type="button" onclick="openDetailModal(${item.id})" class="flex-1 px-3 py-1.5 rounded-xl text-[11px] font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">
               Details öffnen
             </button>
-            <button type="button" onclick="markWatchlistWatched(${item.id})" class="px-3 py-1.5 rounded-xl text-[11px] font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/35 transition cursor-pointer">
-              ✓ ${verb}
+            <button type="button" onclick="moveWatchlistToMainList(${item.id})" class="px-3 py-1.5 rounded-xl text-[11px] font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/35 transition cursor-pointer">
+              + Hinzufügen
             </button>
           </div>
         </div>
@@ -2719,7 +2740,7 @@
             <div class="flex items-center gap-1 shrink-0">
               <button type="button" onclick="moveWatchlistItem(${anime.id}, -1)" ${index === 0 ? "disabled" : ""} class="p-1.5 rounded-lg bg-[#141417] hover:bg-zinc-800 disabled:opacity-30 text-zinc-300 border border-[#222226] cursor-pointer" title="Nach oben">↑</button>
               <button type="button" onclick="moveWatchlistItem(${anime.id}, 1)" ${index === items.length - 1 ? "disabled" : ""} class="p-1.5 rounded-lg bg-[#141417] hover:bg-zinc-800 disabled:opacity-30 text-zinc-300 border border-[#222226] cursor-pointer" title="Nach unten">↓</button>
-              <button type="button" onclick="markWatchlistWatched(${anime.id})" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/35 cursor-pointer" title="Als erledigt markieren">✓</button>
+              <button type="button" onclick="moveWatchlistToMainList(${anime.id})" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 border border-emerald-500/35 cursor-pointer" title="In deine Liste verschieben &amp; heutiges Startdatum eintragen">+ Hinzufügen</button>
               <button type="button" onclick="removeWatchlistItem(${anime.id})" class="px-2 py-1.5 rounded-lg text-[11px] font-bold bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/30 cursor-pointer" title="Entfernen">✕</button>
             </div>
           </div>
@@ -4097,6 +4118,7 @@
         if (!watchlist.includes(id)) {
           watchlist.push(id);
           saveState();
+          renderStats();
           renderWatchlistModal();
           renderGrid();
           showToast("Zur Watchlist hinzugefügt.");
