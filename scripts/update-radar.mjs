@@ -1,4 +1,4 @@
-// Automatischer AniList Fortsetzungs-Scanner für GitHub Actions
+// Automatischer AniList Fortsetzungs- & Genre-Scanner für GitHub Actions
 // Liest alle Animes aus index.html und schreibt den fertigen Cache in radar-cache.json.
 // Keine externen npm-Pakete nötig (benötigt Node.js 18+).
 
@@ -19,6 +19,7 @@ const ANILIST_SEARCH_QUERY = `
         episodes
         season
         seasonYear
+        genres
         startDate { year month day }
         siteUrl
         title { romaji english native }
@@ -120,7 +121,18 @@ function normalizeTitleForMatch(str) {
     .trim();
 }
 
+// Verhindert, dass Naruto Classic / Shippuden in Boruto-Ankündigungen reinläuft
+function isBlockedCrossSeries(queryName, node) {
+  const qLow = String(queryName || "").toLowerCase();
+  const titleLow = `${node?.title?.english || ""} ${node?.title?.romaji || ""}`.toLowerCase();
+  if (qLow.includes("naruto") && !qLow.includes("boruto") && titleLow.includes("boruto")) {
+    return true;
+  }
+  return false;
+}
+
 function scoreAnimeCandidate(queryRaw, candidate) {
+  if (isBlockedCrossSeries(queryRaw, candidate)) return -1;
   const q = normalizeTitleForMatch(queryRaw);
   if (!q) return -1;
   const qTokens = q.split(" ").filter(Boolean);
@@ -255,6 +267,7 @@ function collectFromRelations(edges, visited, announcedList, nextFetchIds, anime
     const rel = edge.relationType;
     const n = edge.node;
     if (!n || n.type !== "ANIME") continue;
+    if (isBlockedCrossSeries(animeName, n)) continue;
 
     const isSequel = rel === "SEQUEL";
     const isAltMatch = (rel === "ALTERNATIVE" || rel === "SIDE_STORY") &&
@@ -277,6 +290,7 @@ function collectFromRelations(edges, visited, announcedList, nextFetchIds, anime
         const subRel = subEdge.relationType;
         const sn = subEdge.node;
         if (!sn || sn.type !== "ANIME") continue;
+        if (isBlockedCrossSeries(animeName, sn)) continue;
         const subIsSequel = subRel === "SEQUEL";
         const subIsAlt = (subRel === "ALTERNATIVE" || subRel === "SIDE_STORY") &&
           sn.status === "NOT_YET_RELEASED" &&
@@ -336,22 +350,30 @@ async function anilistPost(query, variables) {
   return { ok: false, data: null };
 }
 
-async function fetchLatestAnnouncementForAnime(animeName) {
-  const searchRes = await anilistPost(ANILIST_SEARCH_QUERY, { search: animeName });
+async function fetchDataForAnime(rawName) {
+  // Für zusammengefasste Slots (z. B. "Fate/Zero, Fate/Stay Night, ...") ersten Titel nutzen
+  const searchName = rawName.includes(",") ? rawName.split(",")[0].trim() : rawName;
+
+  const searchRes = await anilistPost(ANILIST_SEARCH_QUERY, { search: searchName });
   if (!searchRes.ok) return null;
 
   const candidates = searchRes.data?.data?.Page?.media;
-  if (!Array.isArray(candidates) || candidates.length === 0) return [];
+  if (!Array.isArray(candidates) || candidates.length === 0) {
+    return { sequels: [], genres: [] };
+  }
 
   const scored = candidates
-    .map((c) => ({ node: c, score: scoreAnimeCandidate(animeName, c) }))
+    .map((c) => ({ node: c, score: scoreAnimeCandidate(searchName, c) }))
     .filter((x) => x.score >= 20)
     .sort((a, b) => b.score - a.score);
 
-  if (scored.length === 0) return [];
+  if (scored.length === 0) {
+    return { sequels: [], genres: [] };
+  }
 
-  // Wenn es einen exakten Haupttitel-Treffer gibt (z. B. "Monster"),
-  // keine schwach passenden Fremd-Serien (wie "Monster #8") mitnehmen
+  // Genres vom besten Haupttreffer übernehmen
+  const genres = Array.isArray(scored[0].node.genres) ? scored[0].node.genres : [];
+
   const hasExactMatch = scored[0].score >= 120;
   const relevant = hasExactMatch
     ? scored.filter((x) => x.score >= 85)
@@ -375,7 +397,7 @@ async function fetchLatestAnnouncementForAnime(animeName) {
   const seeds = relevant.slice(0, hasExactMatch ? 1 : 3).map((x) => x.node);
   for (const seed of seeds) {
     visited.add(seed.id);
-    collectFromRelations(seed.relations?.edges, visited, announcedList, nextFetchIds, animeName);
+    collectFromRelations(seed.relations?.edges, visited, announcedList, nextFetchIds, searchName);
   }
 
   let hop = 0;
@@ -390,12 +412,15 @@ async function fetchLatestAnnouncementForAnime(animeName) {
       const hopRes = await anilistPost(ANILIST_BY_ID_QUERY, { id: nextId });
       if (!hopRes.ok) continue;
       const edges = hopRes.data?.data?.Media?.relations?.edges || [];
-      collectFromRelations(edges, visited, announcedList, nextFetchIds, animeName);
+      collectFromRelations(edges, visited, announcedList, nextFetchIds, searchName);
     }
   }
 
   const latest = pickBestLatestAnnouncement(announcedList);
-  return latest ? [latest] : [];
+  return {
+    sequels: latest ? [latest] : [],
+    genres
+  };
 }
 
 async function main() {
@@ -411,9 +436,8 @@ async function main() {
 
   const allItems = JSON.parse(match[1]);
   const animes = allItems.filter((item) => (item.mediaType || "anime") === "anime");
-  console.log(`Starte AniList-Scan für ${animes.length} Animes...`);
+  console.log(`Starte AniList-Scan (Fortsetzungen + Genres) für ${animes.length} Animes...`);
 
-  // Vorherigen Cache laden als Fallback bei temporären Fehlern
   let prevItems = {};
   if (fs.existsSync(OUTPUT_JSON_PATH)) {
     try {
@@ -429,27 +453,27 @@ async function main() {
   for (let i = 0; i < animes.length; i++) {
     const anime = animes[i];
     const idKey = String(anime.id);
-    process.stdout.write(`[${i + 1}/${animes.length}] ${anime.name} ... `);
+    process.stdout.write(`[${i + 1}/${animes.length}] ${anime.name.slice(0, 45)} ... `);
 
-    const sequels = await fetchLatestAnnouncementForAnime(anime.name);
-    if (sequels === null) {
+    const res = await fetchDataForAnime(anime.name);
+    if (res === null) {
       console.log("FEHLER (behalte alten Stand)");
       if (prevItems[idKey]) nextItems[idKey] = prevItems[idKey];
     } else {
       nextItems[idKey] = {
         animeName: anime.name,
         checkedAt: now,
-        sequels
+        genres: res.genres,
+        sequels: res.sequels
       };
-      if (sequels.length > 0) {
+      if (res.sequels.length > 0) {
         foundCount++;
-        console.log(`GEFUNDEN: ${sequels[0].title}`);
+        console.log(`GEFUNDEN: ${res.sequels[0].title} | Genres: ${res.genres.join(", ")}`);
       } else {
-        console.log("keine Ankündigung");
+        console.log(`keine Ankündigung | Genres: ${res.genres.join(", ")}`);
       }
     }
 
-    // Freundliche Pause für AniList Rate-Limit (30 Req/Min)
     await sleep(1600);
   }
 
@@ -462,7 +486,7 @@ async function main() {
   };
 
   fs.writeFileSync(OUTPUT_JSON_PATH, JSON.stringify(output, null, 2) + "\n", "utf-8");
-  console.log(`\nFertig! ${foundCount} Ankündigungen in radar-cache.json gespeichert.`);
+  console.log(`\nFertig! ${foundCount} Ankündigungen & Genres in radar-cache.json gespeichert.`);
 }
 
 main().catch((err) => {
