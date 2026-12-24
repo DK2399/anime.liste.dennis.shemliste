@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><script type='text/javascript' nonce='1LYHCBy4t24gvt5zPxJp2g==' src='https://contribution.usercontent.google.com/FKK--snOVMR5YPilm1S3ZE9Tl2cXcR1NsJnVKcAHcuZd4LLklferHPDRZlwDuHM5lg5986JFFuJi-cfdDG8Wa1ZpdbjY0VHkRu1KHNmmU9SmUPMIzsW2ovIE8EIdKFk1ardgRZQkQ_ogklm60Q44kGRms-dvXR01lO6mmCyQikeMUfqzGhI6Ud1Jfb7fD4k0Dc6asIQqUNr_V29H65TAD034Iii9wjQ3xvcyUImIVS_xaMc5gz9REj1MVatXqjBkifw1Duthosup8paZApPlb6rSTwYLwQSRUV7Sc6TktIFXMXTi_aV553mSpdCTF4i-pzn21jvRJj8Mm46mWsvpEWIUfC79igymdxzd6sMx0F2WaRW2KeLR4ng-C0M6JB7sHbvnBNEjzBDRfZLvZmQR7mMzKKBuS0uoON2ltOPC7DOVNl_KOe4N8WX_qCAWL3whRO97k2z2EKxUFKFAZrcs6ey0qzXDtGscMbCf1mVKZdOAkYImdz7L74HYd_g-lBd8oLwpvwFNghxSmOpoj_CLz-TXBNN3q3GlkvTHAJfu6MZ-FafCrsL3Y90D_3E5_rF_-CC3IhVbOGX1sjBHVbmEcKmDXLZMxeZxAIn5-akTQfDUn81y3zlKQLhtbKTFpYfti2QwAWtqaPoKcRtzVnfBoyPhYurwXndOJ-iF06XnDnoSQG5Tnx_TJS3dRvCo0gHJ3YKps-7ac__zstiq97rBNha4Ui18N0ymNrTqDcNyYxGF'></script>
+<html lang="de"><head><script type='text/javascript' nonce='pe2QIdpJ580vV/QnFR4C8g==' src='https://contribution.usercontent.google.com/xTEHkc8HrZj-p2e8CbQ0BiCX7AtVkkovojLYmbYi08VyNCR1L0vZ_eE-L3o1W2eQCXDRCnOkjaxLoF88FUvHkQSUMpHOX-dxfvGEqMJdXFlEgQItzyfW_dGBDYdCtaid4UX0kXjWf7Nk67T9xmNTcUNlyTOlu1sAGkA7Ou02oh0J6f0R8tJEopG9h482saQRWqbieI8726nQDnpNwx9xSz1-liqeISOJIpSHXGjBx6cygc70nXBILhRuejVo_pxWrh8XK9C79LqW1M0gjE8oUbIt7rK9SW72tPPXQ5U0JnD83lEsC5W82zW2obqZxHEqU6U-8tdlyKlYnWQlxqbdez-MtX0m6Yo9oFsD5lDk1hw_Q6nS_VT6gUOeEB61viZ54Fd5cijD9KIFTgH3EqKjCDFRgfLk871C8hNBa6NXyK3vG6z1_QGldhJRcawAZPSIKbrsqIcd9tMwrc9Yo7u4e-_7xNZXWk_SVFSujkwiOkYwChf_-5pd1QUISQtRbvvyHXsSYAm6yeWmsWp_La22PbtrYXElFJ2itO04EYbosRwvZwO_PVR0-3aZZf3uZjdpDvn4pC9vSeNvsFDsB2TtRaO_8nKvh6Cx_u6H9A8yFC2d9MJANh77AWdEM4diQDZ-uksL3pH0CSzQr4eJ48oeQoP5gJHjdbxCzWRYXkFbymyEigiG69G4Lv-wHwie2TasAfrOHCwKvGjZe8rw7cy4zzp7J0M9RPv5Br2sTa2lyrj0'></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anime &amp; Manga Liste</title>
@@ -204,7 +204,8 @@
 
         <button id="btn-backup" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-[#0d0d0f] hover:bg-[#141417] text-zinc-300 hover:text-white border border-[#222226] transition cursor-pointer">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4"></path></svg>
-          <span>Import / Backup</span>
+          <span>Sync / Backup</span>
+          <span id="gh-header-dot" class="hidden w-2 h-2 rounded-full bg-emerald-400" title="GitHub Auto-Sync aktiv"></span>
         </button>
 
         <button id="btn-add" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">
@@ -658,7 +659,7 @@
               <span>Release-Kalender</span>
               <span id="cal-week-range" class="px-2.5 py-0.5 rounded-lg text-xs font-bold bg-orange-500/15 text-orange-300 border border-orange-500/35">Diese Woche</span>
             </h2>
-            <p class="text-xs text-zinc-400 mt-0.5">Wöchentliche Anime-Folgen mit Wochentag, Datum, Uhrzeit, Staffel &amp; Episode – wird täglich automatisch aktualisiert.</p>
+            <p class="text-xs text-zinc-400 mt-0.5">Wöchentliche Folgen für Animes aus deiner Liste &amp; Watchlist (Wochentag, Datum, Uhrzeit, Staffel &amp; Episode) – wird täglich automatisch aktualisiert.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <span id="cal-last-updated" class="text-[11px] text-zinc-500">Wird geladen…</span>
@@ -679,8 +680,9 @@
 
           <div class="flex flex-wrap items-center gap-2 flex-1 md:justify-end">
             <div class="inline-flex items-center p-1 rounded-xl bg-black border border-[#222226] gap-1">
-              <button type="button" data-calscope="all" onclick="setCalendarScope('all')" class="cal-scope-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer bg-white text-black">Alle Simulcasts</button>
-              <button type="button" data-calscope="mine" onclick="setCalendarScope('mine')" class="cal-scope-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">Meine Liste</button>
+              <button type="button" data-calscope="mine" onclick="setCalendarScope('mine')" class="cal-scope-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer bg-white text-black">Liste &amp; Watchlist</button>
+              <button type="button" data-calscope="main" onclick="setCalendarScope('main')" class="cal-scope-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">Nur Liste</button>
+              <button type="button" data-calscope="watchlist" onclick="setCalendarScope('watchlist')" class="cal-scope-btn px-3 py-1 rounded-lg text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">Nur Watchlist</button>
             </div>
             <input id="cal-search-input" type="text" oninput="renderReleaseCalendar()" placeholder="Im Kalender suchen..." class="w-full sm:w-52 px-3 py-1.5 rounded-xl bg-black border border-[#222226] focus:border-orange-400 text-xs text-white placeholder-zinc-600 outline-none">
           </div>
@@ -1050,12 +1052,45 @@
 
   <!-- ==================== IMPORT / BACKUP MODAL ==================== -->
   <div id="backup-modal" class="fixed inset-0 z-50 items-center justify-center p-4 bg-black/85 backdrop-blur-sm hidden">
-    <div class="relative w-full max-w-lg rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl p-6 space-y-5">
+    <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-3xl bg-[#141417] border border-[#222226] shadow-2xl p-6 space-y-5">
       <div class="flex items-center justify-between">
-        <h3 class="text-lg font-black text-white">Import &amp; Backup</h3>
+        <h3 class="text-lg font-black text-white">GitHub Sync &amp; Backup</h3>
         <button id="backup-close" type="button" class="p-2 rounded-xl bg-black hover:bg-zinc-800 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
         </button>
+      </div>
+
+      <div class="p-4 rounded-2xl bg-black border border-emerald-500/40 space-y-3">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-300">GitHub Auto-Sync (anime-data.json)</div>
+          <p class="text-[11px] text-zinc-400 mt-0.5">Speichert alle Änderungen (Liste, Cover, Ratings, Watchlist) automatisch in deinem GitHub-Repo. Bei gelöschtem Cache wird alles automatisch wieder geladen.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <div class="sm:col-span-2">
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Repository (Benutzer/Repo)</label>
+            <input id="gh-sync-repo" type="text" placeholder="z.B. DeinName/anime-liste" class="w-full px-3 py-2 rounded-xl bg-[#0d0d0f] border border-[#222226] focus:border-emerald-400 text-xs text-white placeholder-zinc-600 outline-none">
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Branch</label>
+            <input id="gh-sync-branch" type="text" value="main" placeholder="main" class="w-full px-3 py-2 rounded-xl bg-[#0d0d0f] border border-[#222226] focus:border-emerald-400 text-xs text-white placeholder-zinc-600 outline-none">
+          </div>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-zinc-500 mb-1">GitHub Fine-grained Token (wird nur lokal im Browser gespeichert)</label>
+          <input id="gh-sync-token" type="password" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl bg-[#0d0d0f] border border-[#222226] focus:border-emerald-400 text-xs text-white placeholder-zinc-600 outline-none">
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="saveGitHubSyncConfigAndPush()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-400 hover:bg-emerald-300 text-black transition cursor-pointer">
+            Verbinden &amp; Jetzt sichern
+          </button>
+          <button type="button" onclick="pullFromGitHubManual()" class="px-3 py-2 rounded-xl text-xs font-bold bg-[#141417] hover:bg-zinc-800 text-white border border-[#222226] transition cursor-pointer">
+            Von GitHub laden
+          </button>
+          <button type="button" onclick="disconnectGitHubSync()" class="px-3 py-2 rounded-xl text-xs font-bold bg-black hover:bg-red-950/60 text-zinc-400 hover:text-red-300 border border-[#222226] transition cursor-pointer">
+            Trennen
+          </button>
+        </div>
+        <div id="gh-sync-status" class="text-[11px] font-medium text-zinc-400">Status: Nicht verbunden (lokaler Speicher aktiv)</div>
       </div>
 
       <div class="p-4 rounded-2xl bg-black border border-[#222226] space-y-3">
@@ -1126,7 +1161,7 @@
     // 1. INITIALE DATEN (DEINE 60 ANIMES INKL. ALLER COVER)
     // =========================================================================
     /* __INITIAL_DATA_START__ */
-    const DATA_EXPORT_VERSION = 1798112200000;
+    const DATA_EXPORT_VERSION = 1798122989879;
     const INITIAL_WATCHLIST = [61,62,63,64];
     const INITIAL_SEQUEL_CACHE = {"1":{"checkedAt":1798075712607,"sequels":[{"anilistId":203651,"title":"Code Geass: Hoshi Oi no Aspal","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/203651","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203651-FhjuDfAm2Ziw.jpg"}],"genres":["Action","Drama","Mecha","Sci-Fi","Thriller"]},"2":{"checkedAt":1798075712607,"sequels":[{"anilistId":209827,"title":"[Oshi no Ko] Final Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/209827","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209827-uHqVlWylCpTT.jpg"}],"genres":["Drama","Mystery","Psychological","Supernatural"]},"3":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Supernatural"]},"4":{"checkedAt":1798075712607,"sequels":[],"genres":["Drama","Psychological","Sci-Fi","Thriller"]},"5":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Mystery","Supernatural"]},"6":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Drama","Horror","Supernatural"]},"7":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Comedy","Mystery","Supernatural"]},"8":{"checkedAt":1798075712607,"sequels":[{"anilistId":219904,"title":"Re:Zero kara Hajimeru Isekai Seikatsu 5th Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/219904","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219904-DQOTtKhwpB8S.jpg"}],"genres":["Action","Adventure","Drama","Fantasy","Psychological","Romance","Thriller"]},"9":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Fantasy","Supernatural"]},"10":{"checkedAt":1798075712607,"sequels":[],"genres":["Drama","Horror","Mystery","Psychological","Thriller"]},"11":{"checkedAt":1798075712607,"sequels":[{"anilistId":218099,"title":"Dr.STONE: TERRAFORMING","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/218099","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218099-D8t4YUt0Jonv.jpg"}],"genres":["Action","Adventure","Comedy","Sci-Fi"]},"12":{"checkedAt":1798075712607,"sequels":[{"anilistId":205081,"title":"Kaguya-sama wa Kokurasetai: Kanketsu-hen","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/205081","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205081-h34dlv9iprh6.png"}],"genres":["Comedy","Psychological","Romance","Slice of Life"]},"13":{"checkedAt":1798075712607,"sequels":[{"anilistId":213477,"title":"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 5th Season 2-nensei-hen Ni Gakki - Zenhan","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213477","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213477-PtHVy5u7YFSk.jpg"}],"genres":["Drama","Psychological"]},"14":{"checkedAt":1798075712607,"sequels":[{"anilistId":217331,"title":"Tensei Shitara Slime Datta Ken 4th Season Part 3 & Part 4","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":7,"day":null},"siteUrl":"https://anilist.co/anime/217331","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217331-LZ8mcnvlfZKd.jpg"}],"genres":["Action","Adventure","Comedy","Fantasy"]},"15":{"checkedAt":1798075712607,"sequels":[],"genres":["Drama","Mystery","Psychological","Thriller"]},"16":{"checkedAt":1798075712607,"sequels":[{"anilistId":213702,"title":"Witch Hat Atelier Season 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213702","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213702-vCWQFcAfDF8c.jpg"}],"genres":["Adventure","Drama","Fantasy"]},"17":{"checkedAt":1798075712607,"sequels":[{"anilistId":215855,"title":"ONE PIECE FILM: GOD VALLEY","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":8,"day":6},"siteUrl":"https://anilist.co/anime/215855","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215855-7eNLZc0JZZZb.jpg"}],"genres":["Action","Adventure","Comedy","Drama","Fantasy"]},"18":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Ecchi","Romance","Slice of Life"]},"19":{"checkedAt":1798075712607,"sequels":[{"anilistId":174871,"title":"Haikyuu!!: VS Chiisana Kyojin","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":"SPRING","seasonYear":2027,"startDate":{"year":2027,"month":6,"day":4},"siteUrl":"https://anilist.co/anime/174871","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174871-P6gzt4IJ4sFd.jpg"}],"genres":["Comedy","Drama","Sports"]},"20":{"checkedAt":1798075712607,"sequels":[{"anilistId":199404,"title":"BLUE LOCK NEO EGOIST LEAGUE","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/199404","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199404-zpQfeRq7AftA.jpg"}],"genres":["Action","Drama","Sports"]},"21":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Fantasy","Mystery"]},"22":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Horror","Supernatural"]},"23":{"checkedAt":1798075712607,"sequels":[{"anilistId":204429,"title":"Chainsaw Man: Shikaku-hen","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/204429","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204429-9scYA2ab3Zz3.jpg"}],"genres":["Action","Drama","Horror","Supernatural"]},"24":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy"]},"25":{"checkedAt":1798075712607,"sequels":[{"anilistId":209895,"title":"Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"FALL","seasonYear":2027,"startDate":{"year":2027,"month":10,"day":null},"siteUrl":"https://anilist.co/anime/209895","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209895-vTRv4YqkdAbX.jpg"}],"genres":["Action","Drama","Supernatural"]},"26":{"checkedAt":1798075712607,"sequels":[{"anilistId":171952,"title":"The Eminence in Shadow: Lost Echoes","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":"SPRING","seasonYear":2027,"startDate":{"year":2027,"month":5,"day":null},"siteUrl":"https://anilist.co/anime/171952","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171952-BJFSnfUfmlc0.png"}],"genres":["Action","Comedy","Fantasy"]},"27":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Horror","Mystery","Psychological","Supernatural"]},"28":{"checkedAt":1798075712607,"sequels":[{"anilistId":217434,"title":"Mushoku Tensei III: Isekai Ittara Honki Dasu Part 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/217434","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217434-xqZNBp5U3hgY.jpg"}],"genres":["Adventure","Drama","Ecchi","Fantasy"]},"29":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"30":{"checkedAt":1798075712607,"sequels":[{"anilistId":209939,"title":"Sousou no Frieren 3rd Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"FALL","seasonYear":2027,"startDate":{"year":2027,"month":10,"day":null},"siteUrl":"https://anilist.co/anime/209939","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209939-g2Njkml1rheG.jpg"}],"genres":["Adventure","Drama","Fantasy"]},"31":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Mystery","Supernatural"]},"32":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy"]},"33":{"checkedAt":1798075712607,"sequels":[{"anilistId":219714,"title":"SPY x FAMILY Season 4","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"FALL","seasonYear":2027,"startDate":{"year":2027,"month":10,"day":null},"siteUrl":"https://anilist.co/anime/219714","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219714-1qmlRk0eU1tb.jpg"}],"genres":["Action","Comedy","Slice of Life","Supernatural"]},"34":{"checkedAt":1798075712607,"sequels":[{"anilistId":156631,"title":"Sword Art Online: Integral Domain","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2028,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/156631","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx156631-4Qsjbjpx8kE7.jpg"}],"genres":["Action","Adventure","Fantasy","Romance"]},"35":{"checkedAt":1798075712607,"sequels":[{"anilistId":213846,"title":"Solo Leveling: Beyond the System","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213846","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213846-M5s9a58Vng7Q.png"}],"genres":["Action","Adventure","Fantasy"]},"36":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Romance"]},"37":{"checkedAt":1798075712607,"sequels":[{"anilistId":198966,"title":"DAN DA DAN Season 3","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":7,"day":null},"siteUrl":"https://anilist.co/anime/198966","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198966-dcwU6MBGgbwH.png"}],"genres":["Action","Comedy","Drama","Romance","Sci-Fi","Supernatural"]},"38":{"checkedAt":1798075712607,"sequels":[{"anilistId":204747,"title":"One Punch Man Season 3 Part 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"WINTER","seasonYear":2027,"startDate":{"year":2027,"month":1,"day":9},"siteUrl":"https://anilist.co/anime/204747","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png"}],"genres":["Action","Comedy","Sci-Fi","Supernatural"]},"39":{"checkedAt":1798075712607,"sequels":[],"genres":["Romance","Slice of Life"]},"40":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Romance","Slice of Life"]},"41":{"checkedAt":1798075712607,"sequels":[{"anilistId":181641,"title":"Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/181641","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181641-4BnzXGnA7CJL.jpg"}],"genres":["Comedy","Romance","Slice of Life"]},"42":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Slice of Life","Supernatural"]},"43":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Slice of Life","Supernatural"]},"44":{"checkedAt":1798075712607,"sequels":[{"anilistId":204362,"title":"Kaijuu 8-gou: Kanketsu-hen","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/204362","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204362-LapbhALZUGsR.jpg"}],"genres":["Action","Sci-Fi"]},"45":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Drama","Fantasy","Supernatural"]},"46":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Drama"]},"47":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"48":{"checkedAt":1798075712607,"sequels":[{"anilistId":177704,"title":"MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"WINTER","seasonYear":2027,"startDate":{"year":2027,"month":1,"day":10},"siteUrl":"https://anilist.co/anime/177704","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png"}],"genres":["Action","Comedy","Fantasy"]},"49":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Music","Sci-Fi","Thriller"]},"50":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"51":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy","Music"]},"52":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy"]},"53":{"checkedAt":1798075712607,"sequels":[{"anilistId":218835,"title":"Kimi to Boku no Saigo no Senjou, Arui wa Sekai ga Hajimaru Seisen Season III","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/218835","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218835-V5kpcX5a8Qzi.jpg"}],"genres":["Action","Fantasy","Romance"]},"54":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Supernatural"]},"55":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Ecchi","Romance","Slice of Life"]},"56":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Comedy","Fantasy"]},"57":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Ecchi","Supernatural"]},"58":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"59":{"checkedAt":1798075712607,"sequels":[{"anilistId":213581,"title":"Kanojo, Okarishimasu 6th Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213581","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213581-sywAYAYI7lVU.jpg"}],"genres":["Comedy","Drama","Romance"]},"60":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Ecchi","Sports"]}};
     const INITIAL_HIDDEN_SEQUELS = [];
@@ -1270,14 +1305,18 @@
       const validIds = new Set(animeList.map(a => a.id));
       watchlist = watchlist.filter(id => validIds.has(id));
 
-      saveState();
+      saveState({ skipGitHubSync: true });
     }
 
-    function saveState() {
+    function saveState(opts = {}) {
       const listSnapshot = animeList.map(item => ({ ...item, mediaType: normalizeMediaType(item) }));
       const watchlistSnapshot = [...watchlist];
       const cacheSnapshot = { ...sequelCache };
       const hiddenSnapshot = [...hiddenSequels];
+      if (!opts.skipGitHubSync) {
+        try { localStorage.setItem("anime_local_updated_at", String(Date.now())); } catch {}
+        if (typeof scheduleGitHubSync === "function") scheduleGitHubSync();
+      }
 
       saveQueue = saveQueue.then(async () => {
         try {
@@ -4218,6 +4257,8 @@
       attachDateShortcuts(document.getElementById("field-end"));
 
       await loadState();
+      initGitHubSyncUI();
+      const ghLoaded = await loadFromGitHubIfNewer();
       renderStats();
       renderWatchlistBadge();
       renderRadarBadge();
@@ -4765,7 +4806,7 @@
     let serverReleaseCalendar = null;
     let calWeekOffset = 0; // 0 = aktuelle Woche (Mo-So)
     let calSelectedDay = "all"; // "all" oder 0..6 (Mo..So)
-    let calScope = "all"; // "all" | "mine"
+    let calScope = "mine"; // "mine" (Liste + Watchlist) | "main" | "watchlist"
     let calItems = [];
     let calLastUpdated = 0;
     let calIsLoading = false;
@@ -4818,9 +4859,8 @@
       if (!en && !ro) return null;
       return animeList.find(a => {
         if (normalizeMediaType(a) !== "anime") return false;
-        const n = norm(a.name);
-        if (!n || n.length < 3) return false;
-        return (en && (en.includes(n) || n.includes(en))) || (ro && (ro.includes(n) || n.includes(ro)));
+        const parts = String(a.name || "").split(",").map(p => norm(p)).filter(p => p.length >= 3);
+        return parts.some(n => (en && (en.includes(n) || n.includes(en))) || (ro && (ro.includes(n) || n.includes(ro))));
       }) || null;
     }
 
@@ -5038,7 +5078,10 @@
       const byDay = Array.from({ length: 7 }, () => []);
       calItems.forEach(item => {
         const localMatch = matchLocalAnime(item.title, item.titleRomaji);
-        if (calScope === "mine" && !localMatch) return;
+        if (!localMatch) return;
+        const isWl = watchlist.includes(localMatch.id);
+        if (calScope === "main" && isWl) return;
+        if (calScope === "watchlist" && !isWl) return;
         if (query && !item.title.toLowerCase().includes(query) && !item.titleRomaji.toLowerCase().includes(query)) return;
         const d = new Date(item.airingAt * 1000);
         const dayIdx = (d.getDay() + 6) % 7; // Mo=0 .. So=6
@@ -5154,7 +5197,275 @@
         `;
       }).filter(Boolean).join("");
 
-      contentEl.innerHTML = sections || `<div class="p-10 rounded-2xl bg-[#0d0d0f] border border-[#222226] text-center text-xs text-zinc-400">Keine passenden Releases für diese Auswahl gefunden.</div>`;
+      contentEl.innerHTML = sections || `<div class="p-10 rounded-2xl bg-[#0d0d0f] border border-[#222226] text-center text-xs text-zinc-400">In dieser Woche laufen aktuell keine neuen Folgen für Animes aus deiner Liste oder Watchlist.</div>`;
+    };
+
+  
+    // ==================== GITHUB AUTO-SYNC (anime-data.json) ====================
+    const GH_SYNC_CONFIG_KEY = "anime_gh_sync_config_v1";
+    const GH_DATA_FILENAME = "anime-data.json";
+    let ghSyncTimer = null;
+    let ghSyncInFlight = false;
+
+    function detectGitHubRepoFromLocation() {
+      try {
+        const host = window.location.hostname || "";
+        const pathParts = (window.location.pathname || "").split("/").filter(Boolean);
+        if (host.endsWith(".github.io")) {
+          const owner = host.replace(/\.github\.io$/i, "");
+          const repo = pathParts[0] || `${owner}.github.io`;
+          return `${owner}/${repo}`;
+        }
+      } catch {}
+      return "";
+    }
+
+    function getGitHubSyncConfig() {
+      try {
+        const raw = JSON.parse(localStorage.getItem(GH_SYNC_CONFIG_KEY) || "null");
+        if (raw && typeof raw === "object") {
+          return {
+            repo: String(raw.repo || "").trim(),
+            branch: String(raw.branch || "main").trim() || "main",
+            token: String(raw.token || "").trim()
+          };
+        }
+      } catch {}
+      return { repo: detectGitHubRepoFromLocation(), branch: "main", token: "" };
+    }
+
+    function setGitHubSyncStatus(text, isError = false, isSuccess = false) {
+      const el = document.getElementById("gh-sync-status");
+      if (el) {
+        el.textContent = text;
+        el.className = "text-[11px] font-medium " + (isError ? "text-red-400" : isSuccess ? "text-emerald-400" : "text-zinc-400");
+      }
+      const dot = document.getElementById("gh-header-dot");
+      const cfg = getGitHubSyncConfig();
+      if (dot) {
+        if (cfg.repo && cfg.token) {
+          dot.classList.remove("hidden");
+          dot.className = "w-2 h-2 rounded-full " + (isError ? "bg-red-400" : "bg-emerald-400");
+        } else {
+          dot.classList.add("hidden");
+        }
+      }
+    }
+
+    function initGitHubSyncUI() {
+      const cfg = getGitHubSyncConfig();
+      const repoEl = document.getElementById("gh-sync-repo");
+      const branchEl = document.getElementById("gh-sync-branch");
+      const tokenEl = document.getElementById("gh-sync-token");
+      if (repoEl && !repoEl.value) repoEl.value = cfg.repo || detectGitHubRepoFromLocation();
+      if (branchEl) branchEl.value = cfg.branch || "main";
+      if (tokenEl && cfg.token) tokenEl.value = cfg.token;
+      if (cfg.repo && cfg.token) {
+        setGitHubSyncStatus(`Verbunden mit ${cfg.repo} (${cfg.branch}) – Auto-Sync aktiv`, false, true);
+      } else {
+        setGitHubSyncStatus("Status: Nicht verbunden (lokaler Speicher aktiv)");
+      }
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let binary = "";
+      const chunkSize = 0x8000;
+      for (let i = 0; i < bytes.length; i += chunkSize) {
+        binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+      }
+      return btoa(binary);
+    }
+
+    function base64ToUtf8(b64) {
+      const binary = atob(b64.replace(/\s+/g, ""));
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function scheduleGitHubSync() {
+      const cfg = getGitHubSyncConfig();
+      if (!cfg.repo || !cfg.token) return;
+      clearTimeout(ghSyncTimer);
+      setGitHubSyncStatus("Änderungen vorgemerkt – speichere gleich auf GitHub...");
+      ghSyncTimer = setTimeout(() => {
+        pushToGitHub(false);
+      }, 3000);
+    }
+
+    async function pushToGitHub(showAlertOnSuccess = false) {
+      const cfg = getGitHubSyncConfig();
+      if (!cfg.repo || !cfg.token) return false;
+      if (ghSyncInFlight) {
+        scheduleGitHubSync();
+        return false;
+      }
+      ghSyncInFlight = true;
+      setGitHubSyncStatus("Speichere anime-data.json auf GitHub...");
+
+      try {
+        const apiUrl = `https://api.github.com/repos/${cfg.repo}/contents/${GH_DATA_FILENAME}`;
+        const headers = {
+          "Authorization": `Bearer ${cfg.token}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        };
+
+        let existingSha = null;
+        const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`, { headers, cache: "no-store" });
+        if (getRes.ok) {
+          const getData = await getRes.json();
+          existingSha = getData.sha || null;
+        } else if (getRes.status !== 404) {
+          const errJson = await getRes.json().catch(() => ({}));
+          throw new Error(errJson.message || `HTTP ${getRes.status}`);
+        }
+
+        const nowTs = Date.now();
+        const payload = {
+          updatedAt: nowTs,
+          animeList: animeList.map(item => ({ ...item, mediaType: normalizeMediaType(item) })),
+          watchlist: [...watchlist],
+          hiddenSequels: [...hiddenSequels]
+        };
+
+        const body = {
+          message: "Auto-Sync: anime-data.json aktualisiert",
+          content: utf8ToBase64(JSON.stringify(payload, null, 2) + "\n"),
+          branch: cfg.branch
+        };
+        if (existingSha) body.sha = existingSha;
+
+        const putRes = await fetch(apiUrl, {
+          method: "PUT",
+          headers,
+          body: JSON.stringify(body)
+        });
+
+        if (!putRes.ok) {
+          const errJson = await putRes.json().catch(() => ({}));
+          throw new Error(errJson.message || `HTTP ${putRes.status}`);
+        }
+
+        try { localStorage.setItem("anime_local_updated_at", String(nowTs)); } catch {}
+        const d = new Date(nowTs);
+        const timeStr = `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")} Uhr`;
+        setGitHubSyncStatus(`Gespeichert auf GitHub (${timeStr})`, false, true);
+        if (showAlertOnSuccess) {
+          showToast("Auf GitHub in anime-data.json gesichert!", "success");
+        }
+        return true;
+      } catch (err) {
+        console.error("GitHub Sync Fehler:", err);
+        setGitHubSyncStatus(`GitHub-Sync Fehler: ${err.message}`, true, false);
+        return false;
+      } finally {
+        ghSyncInFlight = false;
+      }
+    }
+
+    async function fetchRemoteAnimeData() {
+      const cfg = getGitHubSyncConfig();
+      // 1. Wenn Token vorhanden: direkt über GitHub API (immer sofort aktuell, kein Pages-Cache)
+      if (cfg.repo && cfg.token) {
+        try {
+          const apiUrl = `https://api.github.com/repos/${cfg.repo}/contents/${GH_DATA_FILENAME}?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`;
+          const res = await fetch(apiUrl, {
+            headers: {
+              "Authorization": `Bearer ${cfg.token}`,
+              "Accept": "application/vnd.github+json"
+            },
+            cache: "no-store"
+          });
+          if (res.ok) {
+            const meta = await res.json();
+            if (meta.content) {
+              return JSON.parse(base64ToUtf8(meta.content));
+            }
+            if (meta.download_url) {
+              const rawRes = await fetch(`${meta.download_url}?t=${Date.now()}`, { cache: "no-store" });
+              if (rawRes.ok) return await rawRes.json();
+            }
+          }
+        } catch (e) {
+          console.warn("GitHub API Laden fehlgeschlagen, versuche Pages-Fallback:", e);
+        }
+      }
+      // 2. Fallback über GitHub Pages (funktioniert auch nach komplett gelöschtem Browser-Cache ohne Token!)
+      if (window.location && /^https?:$/i.test(window.location.protocol)) {
+        try {
+          const res = await fetch(`./${GH_DATA_FILENAME}?t=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) return await res.json();
+        } catch {}
+      }
+      return null;
+    }
+
+    async function loadFromGitHubIfNewer(force = false) {
+      const remote = await fetchRemoteAnimeData();
+      if (!remote || !Array.isArray(remote.animeList) || remote.animeList.length === 0) {
+        return false;
+      }
+      const remoteTs = Number(remote.updatedAt || 0);
+      const localTs = Number(localStorage.getItem("anime_local_updated_at") || 0);
+      if (!force && localTs > 0 && remoteTs <= localTs) {
+        return false;
+      }
+
+      animeList = remote.animeList.map(item => ({ ...item, mediaType: normalizeMediaType(item) }));
+      const validIds = new Set(animeList.map(a => a.id));
+      if (Array.isArray(remote.watchlist)) {
+        watchlist = remote.watchlist.filter(id => validIds.has(id));
+      }
+      if (Array.isArray(remote.hiddenSequels)) {
+        hiddenSequels = [...remote.hiddenSequels];
+      }
+      try { localStorage.setItem("anime_local_updated_at", String(remoteTs || Date.now())); } catch {}
+      saveState({ skipGitHubSync: true });
+      const d = new Date(remoteTs || Date.now());
+      const timeStr = `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")} Uhr`;
+      setGitHubSyncStatus(`Aktueller Stand von GitHub geladen (${timeStr})`, false, true);
+      return true;
+    }
+
+    window.saveGitHubSyncConfigAndPush = async function() {
+      const repo = (document.getElementById("gh-sync-repo")?.value || "").trim();
+      const branch = (document.getElementById("gh-sync-branch")?.value || "main").trim() || "main";
+      const token = (document.getElementById("gh-sync-token")?.value || "").trim();
+      if (!repo || !repo.includes("/")) {
+        setGitHubSyncStatus("Bitte Repository im Format Benutzername/RepoName angeben.", true);
+        return;
+      }
+      if (!token) {
+        setGitHubSyncStatus("Bitte einen GitHub Personal Access Token eingeben.", true);
+        return;
+      }
+      localStorage.setItem(GH_SYNC_CONFIG_KEY, JSON.stringify({ repo, branch, token }));
+      await pushToGitHub(true);
+    };
+
+    window.pullFromGitHubManual = async function() {
+      setGitHubSyncStatus("Lade anime-data.json von GitHub...");
+      const ok = await loadFromGitHubIfNewer(true);
+      if (ok) {
+        renderStats();
+        renderWatchlistBadge();
+        renderRadarBadge();
+        updateStatusPills();
+        renderGrid();
+        showToast("Daten erfolgreich von GitHub geladen!", "success");
+      } else {
+        setGitHubSyncStatus("Keine anime-data.json auf GitHub gefunden.", true);
+      }
+    };
+
+    window.disconnectGitHubSync = function() {
+      localStorage.removeItem(GH_SYNC_CONFIG_KEY);
+      const tokenEl = document.getElementById("gh-sync-token");
+      if (tokenEl) tokenEl.value = "";
+      setGitHubSyncStatus("Status: Getrennt (lokaler Speicher aktiv)");
+      showToast("GitHub Auto-Sync getrennt.", "info");
     };
 
   </script>
