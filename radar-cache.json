@@ -1,12 +1,19 @@
 {
-  "updatedAt": 1798071044188,
+  "updatedAt": 1798072099930,
   "source": "github-actions",
   "totalAnimes": 60,
-  "foundCount": 27,
+  "foundCount": 26,
   "items": {
     "1": {
       "animeName": "Code Geass",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Thriller"
+      ],
       "sequels": [
         {
           "anilistId": 203651,
@@ -28,7 +35,13 @@
     },
     "2": {
       "animeName": "Oshi no ko",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
       "sequels": [
         {
           "anilistId": 209827,
@@ -50,32 +63,71 @@
     },
     "3": {
       "animeName": "Bleach",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "4": {
       "animeName": "Steins;Gate",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
       "sequels": []
     },
     "5": {
       "animeName": "To Be Hero X",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "6": {
       "animeName": "JoJo's Bizarre Adventure",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "7": {
       "animeName": "Bungo Stray Dogs",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "8": {
       "animeName": "Re:ZERO -Starting Life in Another World-",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Romance",
+        "Thriller"
+      ],
       "sequels": [
         {
           "anilistId": 219904,
@@ -97,17 +149,36 @@
     },
     "9": {
       "animeName": "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "10": {
       "animeName": "Monster",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
       "sequels": []
     },
     "11": {
       "animeName": "Dr. Stone",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
       "sequels": [
         {
           "anilistId": 218099,
@@ -129,7 +200,13 @@
     },
     "12": {
       "animeName": "Kaguya-sama: Love Is War",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance",
+        "Slice of Life"
+      ],
       "sequels": [
         {
           "anilistId": 205081,
@@ -151,7 +228,11 @@
     },
     "13": {
       "animeName": "Classroom of the elite",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
       "sequels": [
         {
           "anilistId": 213477,
@@ -173,7 +254,13 @@
     },
     "14": {
       "animeName": "Meine Wiedergeburt als Schleim in einer anderen Welt",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 217331,
@@ -195,12 +282,23 @@
     },
     "15": {
       "animeName": "Odd Taxi",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
       "sequels": []
     },
     "16": {
       "animeName": "Atelier of Witch Hat",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 213702,
@@ -222,7 +320,14 @@
     },
     "17": {
       "animeName": "One Piece",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 215855,
@@ -244,12 +349,23 @@
     },
     "18": {
       "animeName": "My Dress up Darling",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice of Life"
+      ],
       "sequels": []
     },
     "19": {
       "animeName": "Haikyu!!",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
       "sequels": [
         {
           "anilistId": 174871,
@@ -271,7 +387,12 @@
     },
     "20": {
       "animeName": "Blue Lock",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sports"
+      ],
       "sequels": [
         {
           "anilistId": 199404,
@@ -293,17 +414,36 @@
     },
     "21": {
       "animeName": "Attack on Titan",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
       "sequels": []
     },
     "22": {
       "animeName": "ZOM100",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Horror",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "23": {
       "animeName": "Chainsaw Man",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
       "sequels": [
         {
           "anilistId": 204429,
@@ -325,12 +465,21 @@
     },
     "24": {
       "animeName": "Devil May Cry",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
       "sequels": []
     },
     "25": {
       "animeName": "Jujutsu Kaisen",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
       "sequels": [
         {
           "anilistId": 209895,
@@ -352,7 +501,12 @@
     },
     "26": {
       "animeName": "The Eminence in Shadow",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 171952,
@@ -374,12 +528,26 @@
     },
     "27": {
       "animeName": "Tokyo Ghoul",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "28": {
       "animeName": "Mushoku Tensei: Jobless Reincarnation",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 217434,
@@ -401,12 +569,18 @@
     },
     "29": {
       "animeName": "Demonslayer",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [],
       "sequels": []
     },
     "30": {
       "animeName": "Frieren",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 209939,
@@ -428,17 +602,33 @@
     },
     "31": {
       "animeName": "Hell's Paradise",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "32": {
       "animeName": "Misfit of Demon Academy",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
       "sequels": []
     },
     "33": {
       "animeName": "Spy x Family",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
       "sequels": [
         {
           "anilistId": 219714,
@@ -460,7 +650,13 @@
     },
     "34": {
       "animeName": "Sword Art Online",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
       "sequels": [
         {
           "anilistId": 156631,
@@ -482,7 +678,12 @@
     },
     "35": {
       "animeName": "Solo Leveling",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 213846,
@@ -504,12 +705,24 @@
     },
     "36": {
       "animeName": "Dealing with Mikadono Sisters Is a Breeze",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
       "sequels": []
     },
     "37": {
       "animeName": "Dandadan",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Supernatural"
+      ],
       "sequels": [
         {
           "anilistId": 198966,
@@ -531,7 +744,13 @@
     },
     "38": {
       "animeName": "One-Punch Man",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
       "sequels": [
         {
           "anilistId": 204747,
@@ -553,17 +772,31 @@
     },
     "39": {
       "animeName": "The angel next door spoils me rotten",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
       "sequels": []
     },
     "40": {
       "animeName": "Horimiya",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
       "sequels": []
     },
     "41": {
       "animeName": "Alya Sometimes Hides Her Feelings in Russian",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
       "sequels": [
         {
           "anilistId": 181641,
@@ -585,17 +818,31 @@
     },
     "42": {
       "animeName": "The Disastrous Life of Saiki K.",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "43": {
       "animeName": "The Disastrous Life of Saiki K.: Reawakened",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "44": {
       "animeName": "Kaiju No. 8",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
       "sequels": [
         {
           "anilistId": 204362,
@@ -617,39 +864,41 @@
     },
     "45": {
       "animeName": "Naruto Shippuden",
-      "checkedAt": 1798071044188,
-      "sequels": [
-        {
-          "anilistId": 165523,
-          "title": "BORUTO: NARUTO NEXT GENERATIONS Part 2",
-          "status": "NOT_YET_RELEASED",
-          "format": "TV",
-          "episodes": null,
-          "season": null,
-          "seasonYear": null,
-          "startDate": {
-            "year": null,
-            "month": null,
-            "day": null
-          },
-          "siteUrl": "https://anilist.co/anime/165523",
-          "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b165523-zpuZUkdTTRD3.jpg"
-        }
-      ]
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "sequels": []
     },
     "46": {
       "animeName": "Vinland Saga",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
       "sequels": []
     },
     "47": {
       "animeName": "Naruto Classic",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [],
       "sequels": []
     },
     "48": {
       "animeName": "Mashle",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
       "sequels": [
         {
           "anilistId": 177704,
@@ -671,27 +920,49 @@
     },
     "49": {
       "animeName": "Vivy: Fluorite Eye's Song",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Drama",
+        "Music",
+        "Sci-Fi",
+        "Thriller"
+      ],
       "sequels": []
     },
     "50": {
       "animeName": "Our Dating Story: Meine erfahrene Freundin und ich",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [],
       "sequels": []
     },
     "51": {
       "animeName": "Takt Op.Destiny",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Music"
+      ],
       "sequels": []
     },
     "52": {
       "animeName": "Reign of the Seven Spellblades",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
       "sequels": []
     },
     "53": {
       "animeName": "Our Last Crusade or the Rise of a new world",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance"
+      ],
       "sequels": [
         {
           "anilistId": 218835,
@@ -713,32 +984,62 @@
     },
     "54": {
       "animeName": "Noragami",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "55": {
       "animeName": "My First Girlfriend is a Gal",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Slice of Life"
+      ],
       "sequels": []
     },
     "56": {
       "animeName": "Akashic Records of Bastard Magic Instructor",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
       "sequels": []
     },
     "57": {
       "animeName": "Blood Lad",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Supernatural"
+      ],
       "sequels": []
     },
     "58": {
       "animeName": "The Aristocrat's Otherworldy Adventure",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [],
       "sequels": []
     },
     "59": {
       "animeName": "Rent-a-Girlfriend",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
       "sequels": [
         {
           "anilistId": 213581,
@@ -760,7 +1061,12 @@
     },
     "60": {
       "animeName": "Keijo!!!!!",
-      "checkedAt": 1798071044188,
+      "checkedAt": 1798072099930,
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Sports"
+      ],
       "sequels": []
     }
   }
