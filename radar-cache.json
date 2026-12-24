@@ -1,12 +1,13 @@
 {
-  "updatedAt": 1798125873381,
+  "updatedAt": 1798134777557,
   "source": "github-actions",
   "totalAnimes": 64,
   "foundCount": 27,
   "items": {
     "1": {
       "animeName": "Code Geass",
-      "checkedAt": 1798125873381,
+      "anilistId": 1575,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -35,7 +36,8 @@
     },
     "2": {
       "animeName": "Oshi no ko",
-      "checkedAt": 1798125873381,
+      "anilistId": 150672,
+      "checkedAt": 1798134777557,
       "genres": [
         "Drama",
         "Mystery",
@@ -63,7 +65,8 @@
     },
     "3": {
       "animeName": "Bleach",
-      "checkedAt": 1798125873381,
+      "anilistId": 269,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -73,7 +76,8 @@
     },
     "4": {
       "animeName": "Steins;Gate",
-      "checkedAt": 1798125873381,
+      "anilistId": 9253,
+      "checkedAt": 1798134777557,
       "genres": [
         "Drama",
         "Psychological",
@@ -84,7 +88,8 @@
     },
     "5": {
       "animeName": "To Be Hero X",
-      "checkedAt": 1798125873381,
+      "anilistId": 156092,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -95,7 +100,8 @@
     },
     "6": {
       "animeName": "JoJo's Bizarre Adventure",
-      "checkedAt": 1798125873381,
+      "anilistId": 666,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -107,7 +113,8 @@
     },
     "7": {
       "animeName": "Bungo Stray Dogs",
-      "checkedAt": 1798125873381,
+      "anilistId": 21311,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -118,7 +125,8 @@
     },
     "8": {
       "animeName": "Re:ZERO -Starting Life in Another World-",
-      "checkedAt": 1798125873381,
+      "anilistId": 21355,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -149,7 +157,8 @@
     },
     "9": {
       "animeName": "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake",
-      "checkedAt": 1798125873381,
+      "anilistId": 10087,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -160,7 +169,8 @@
     },
     "10": {
       "animeName": "Monster",
-      "checkedAt": 1798125873381,
+      "anilistId": 19,
+      "checkedAt": 1798134777557,
       "genres": [
         "Drama",
         "Horror",
@@ -172,7 +182,8 @@
     },
     "11": {
       "animeName": "Dr. Stone",
-      "checkedAt": 1798125873381,
+      "anilistId": 105333,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -200,7 +211,8 @@
     },
     "12": {
       "animeName": "Kaguya-sama: Love Is War",
-      "checkedAt": 1798125873381,
+      "anilistId": 101921,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Psychological",
@@ -228,7 +240,8 @@
     },
     "13": {
       "animeName": "Classroom of the elite",
-      "checkedAt": 1798125873381,
+      "anilistId": 98659,
+      "checkedAt": 1798134777557,
       "genres": [
         "Drama",
         "Psychological"
@@ -254,7 +267,8 @@
     },
     "14": {
       "animeName": "Meine Wiedergeburt als Schleim in einer anderen Welt",
-      "checkedAt": 1798125873381,
+      "anilistId": 101280,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -282,7 +296,8 @@
     },
     "15": {
       "animeName": "Odd Taxi",
-      "checkedAt": 1798125873381,
+      "anilistId": 128547,
+      "checkedAt": 1798134777557,
       "genres": [
         "Drama",
         "Mystery",
@@ -293,7 +308,8 @@
     },
     "16": {
       "animeName": "Atelier of Witch Hat",
-      "checkedAt": 1798125873381,
+      "anilistId": 147105,
+      "checkedAt": 1798134777557,
       "genres": [
         "Adventure",
         "Drama",
@@ -320,7 +336,8 @@
     },
     "17": {
       "animeName": "One Piece",
-      "checkedAt": 1798125873381,
+      "anilistId": 21,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -349,7 +366,8 @@
     },
     "18": {
       "animeName": "My Dress up Darling",
-      "checkedAt": 1798125873381,
+      "anilistId": 132405,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -360,7 +378,8 @@
     },
     "19": {
       "animeName": "Haikyu!!",
-      "checkedAt": 1798125873381,
+      "anilistId": 20464,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Drama",
@@ -387,7 +406,8 @@
     },
     "20": {
       "animeName": "Blue Lock",
-      "checkedAt": 1798125873381,
+      "anilistId": 137822,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -414,7 +434,8 @@
     },
     "21": {
       "animeName": "Attack on Titan",
-      "checkedAt": 1798125873381,
+      "anilistId": 16498,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -425,7 +446,8 @@
     },
     "22": {
       "animeName": "ZOM100",
-      "checkedAt": 1798125873381,
+      "anilistId": 159831,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -437,7 +459,8 @@
     },
     "23": {
       "animeName": "Chainsaw Man",
-      "checkedAt": 1798125873381,
+      "anilistId": 127230,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -465,7 +488,8 @@
     },
     "24": {
       "animeName": "Devil May Cry",
-      "checkedAt": 1798125873381,
+      "anilistId": 1726,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Fantasy"
@@ -474,7 +498,8 @@
     },
     "25": {
       "animeName": "Jujutsu Kaisen",
-      "checkedAt": 1798125873381,
+      "anilistId": 113415,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -501,7 +526,8 @@
     },
     "26": {
       "animeName": "The Eminence in Shadow",
-      "checkedAt": 1798125873381,
+      "anilistId": 130298,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -528,7 +554,8 @@
     },
     "27": {
       "animeName": "Tokyo Ghoul",
-      "checkedAt": 1798125873381,
+      "anilistId": 20605,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -541,7 +568,8 @@
     },
     "28": {
       "animeName": "Mushoku Tensei: Jobless Reincarnation",
-      "checkedAt": 1798125873381,
+      "anilistId": 108465,
+      "checkedAt": 1798134777557,
       "genres": [
         "Adventure",
         "Drama",
@@ -569,13 +597,15 @@
     },
     "29": {
       "animeName": "Demonslayer",
-      "checkedAt": 1798125873381,
+      "anilistId": null,
+      "checkedAt": 1798134777557,
       "genres": [],
       "sequels": []
     },
     "30": {
       "animeName": "Frieren",
-      "checkedAt": 1798125873381,
+      "anilistId": 154587,
+      "checkedAt": 1798134777557,
       "genres": [
         "Adventure",
         "Drama",
@@ -602,7 +632,8 @@
     },
     "31": {
       "animeName": "Hell's Paradise",
-      "checkedAt": 1798125873381,
+      "anilistId": 128893,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -613,7 +644,8 @@
     },
     "32": {
       "animeName": "Misfit of Demon Academy",
-      "checkedAt": 1798125873381,
+      "anilistId": 130590,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Fantasy"
@@ -622,7 +654,8 @@
     },
     "33": {
       "animeName": "Spy x Family",
-      "checkedAt": 1798125873381,
+      "anilistId": 140960,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -650,7 +683,8 @@
     },
     "34": {
       "animeName": "Sword Art Online",
-      "checkedAt": 1798125873381,
+      "anilistId": 11757,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -678,7 +712,8 @@
     },
     "35": {
       "animeName": "Solo Leveling",
-      "checkedAt": 1798125873381,
+      "anilistId": 151807,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -705,7 +740,8 @@
     },
     "36": {
       "animeName": "Dealing with Mikadono Sisters Is a Breeze",
-      "checkedAt": 1798125873381,
+      "anilistId": 178886,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Romance"
@@ -714,7 +750,8 @@
     },
     "37": {
       "animeName": "Dandadan",
-      "checkedAt": 1798125873381,
+      "anilistId": 171018,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -744,7 +781,8 @@
     },
     "38": {
       "animeName": "One-Punch Man",
-      "checkedAt": 1798125873381,
+      "anilistId": 21087,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -772,7 +810,8 @@
     },
     "39": {
       "animeName": "The angel next door spoils me rotten",
-      "checkedAt": 1798125873381,
+      "anilistId": 143338,
+      "checkedAt": 1798134777557,
       "genres": [
         "Romance",
         "Slice of Life"
@@ -781,7 +820,8 @@
     },
     "40": {
       "animeName": "Horimiya",
-      "checkedAt": 1798125873381,
+      "anilistId": 124080,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Romance",
@@ -791,7 +831,8 @@
     },
     "41": {
       "animeName": "Alya Sometimes Hides Her Feelings in Russian",
-      "checkedAt": 1798125873381,
+      "anilistId": 162804,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Romance",
@@ -818,7 +859,8 @@
     },
     "42": {
       "animeName": "The Disastrous Life of Saiki K.",
-      "checkedAt": 1798125873381,
+      "anilistId": 21804,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -828,7 +870,8 @@
     },
     "43": {
       "animeName": "The Disastrous Life of Saiki K.: Reawakened",
-      "checkedAt": 1798125873381,
+      "anilistId": 112625,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -838,7 +881,8 @@
     },
     "44": {
       "animeName": "Kaiju No. 8",
-      "checkedAt": 1798125873381,
+      "anilistId": 153288,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Sci-Fi"
@@ -864,7 +908,8 @@
     },
     "45": {
       "animeName": "Naruto Shippuden",
-      "checkedAt": 1798125873381,
+      "anilistId": 1735,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -877,7 +922,8 @@
     },
     "46": {
       "animeName": "Vinland Saga",
-      "checkedAt": 1798125873381,
+      "anilistId": 101348,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -887,13 +933,15 @@
     },
     "47": {
       "animeName": "Naruto Classic",
-      "checkedAt": 1798125873381,
+      "anilistId": null,
+      "checkedAt": 1798134777557,
       "genres": [],
       "sequels": []
     },
     "48": {
       "animeName": "Mashle",
-      "checkedAt": 1798125873381,
+      "anilistId": 151801,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -920,7 +968,8 @@
     },
     "49": {
       "animeName": "Vivy: Fluorite Eye's Song",
-      "checkedAt": 1798125873381,
+      "anilistId": 128546,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -932,13 +981,15 @@
     },
     "50": {
       "animeName": "Our Dating Story: Meine erfahrene Freundin und ich",
-      "checkedAt": 1798125873381,
+      "anilistId": null,
+      "checkedAt": 1798134777557,
       "genres": [],
       "sequels": []
     },
     "51": {
       "animeName": "Takt Op.Destiny",
-      "checkedAt": 1798125873381,
+      "anilistId": 131565,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Fantasy",
@@ -948,7 +999,8 @@
     },
     "52": {
       "animeName": "Reign of the Seven Spellblades",
-      "checkedAt": 1798125873381,
+      "anilistId": 142598,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Fantasy"
@@ -957,7 +1009,8 @@
     },
     "53": {
       "animeName": "Our Last Crusade or the Rise of a new world",
-      "checkedAt": 1798125873381,
+      "anilistId": 112667,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Fantasy",
@@ -984,7 +1037,8 @@
     },
     "54": {
       "animeName": "Noragami",
-      "checkedAt": 1798125873381,
+      "anilistId": 20447,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -995,7 +1049,8 @@
     },
     "55": {
       "animeName": "My First Girlfriend is a Gal",
-      "checkedAt": 1798125873381,
+      "anilistId": 97863,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1006,7 +1061,8 @@
     },
     "56": {
       "animeName": "Akashic Records of Bastard Magic Instructor",
-      "checkedAt": 1798125873381,
+      "anilistId": 21700,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -1016,7 +1072,8 @@
     },
     "57": {
       "animeName": "Blood Lad",
-      "checkedAt": 1798125873381,
+      "anilistId": 11633,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Adventure",
@@ -1028,13 +1085,15 @@
     },
     "58": {
       "animeName": "The Aristocrat's Otherworldy Adventure",
-      "checkedAt": 1798125873381,
+      "anilistId": null,
+      "checkedAt": 1798134777557,
       "genres": [],
       "sequels": []
     },
     "59": {
       "animeName": "Rent-a-Girlfriend",
-      "checkedAt": 1798125873381,
+      "anilistId": 113813,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Drama",
@@ -1061,7 +1120,8 @@
     },
     "60": {
       "animeName": "Keijo!!!!!",
-      "checkedAt": 1798125873381,
+      "anilistId": 21639,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1071,7 +1131,8 @@
     },
     "61": {
       "animeName": "Darling in the FRANXX",
-      "checkedAt": 1798125873381,
+      "anilistId": 99423,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -1084,7 +1145,8 @@
     },
     "62": {
       "animeName": "Marriage Toxin",
-      "checkedAt": 1798125873381,
+      "anilistId": 199547,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Comedy",
@@ -1112,7 +1174,8 @@
     },
     "63": {
       "animeName": "86 Eighty Six",
-      "checkedAt": 1798125873381,
+      "anilistId": 116589,
+      "checkedAt": 1798134777557,
       "genres": [
         "Action",
         "Drama",
@@ -1123,7 +1186,8 @@
     },
     "64": {
       "animeName": "My Teen Romantic Comedy SNAFU",
-      "checkedAt": 1798125873381,
+      "anilistId": 14813,
+      "checkedAt": 1798134777557,
       "genres": [
         "Comedy",
         "Drama",
@@ -1134,7 +1198,7 @@
     }
   },
   "releaseCalendar": {
-    "updatedAt": 1798126072112,
+    "updatedAt": 1798135020331,
     "startSec": 1797811200,
     "endSec": 1799020799,
     "items": [
@@ -1649,21 +1713,6 @@
         "popularity": 4430
       },
       {
-        "scheduleId": 424272,
-        "airingAt": 1798124160,
-        "episode": 13,
-        "anilistId": 213805,
-        "title": "The Ramparts of Ice Season 2",
-        "titleRomaji": "Koori no Jouheki 2nd Season",
-        "format": "TV",
-        "episodes": 13,
-        "season": "FALL",
-        "seasonYear": 2026,
-        "siteUrl": "https://anilist.co/anime/213805",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-        "popularity": 48591
-      },
-      {
         "scheduleId": 418971,
         "airingAt": 1798124400,
         "episode": 12,
@@ -1707,6 +1756,21 @@
         "siteUrl": "https://anilist.co/anime/180136",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
         "popularity": 83950
+      },
+      {
+        "scheduleId": 426084,
+        "airingAt": 1798127760,
+        "episode": 13,
+        "anilistId": 213805,
+        "title": "The Ramparts of Ice Season 2",
+        "titleRomaji": "Koori no Jouheki 2nd Season",
+        "format": "TV",
+        "episodes": 13,
+        "season": "FALL",
+        "seasonYear": 2026,
+        "siteUrl": "https://anilist.co/anime/213805",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
+        "popularity": 48591
       },
       {
         "scheduleId": 425545,
@@ -3226,81 +3290,70 @@
     ]
   },
   "recommendations": {
-    "updatedAt": 1798126223471,
+    "updatedAt": 1798135172115,
     "minRating": 5,
     "sourceCount": 47,
+    "watchedAnilistIds": [
+      1575,
+      150672,
+      269,
+      9253,
+      156092,
+      666,
+      21311,
+      21355,
+      10087,
+      19,
+      105333,
+      101921,
+      98659,
+      101280,
+      128547,
+      147105,
+      21,
+      132405,
+      20464,
+      137822,
+      16498,
+      159831,
+      127230,
+      1726,
+      113415,
+      130298,
+      20605,
+      108465,
+      154587,
+      128893,
+      130590,
+      140960,
+      11757,
+      151807,
+      178886,
+      171018,
+      21087,
+      143338,
+      124080,
+      162804,
+      21804,
+      112625,
+      153288,
+      1735,
+      101348,
+      151801,
+      128546,
+      131565,
+      142598,
+      112667,
+      20447,
+      97863,
+      21700,
+      11633,
+      113813,
+      21639,
+      126830,
+      112301
+    ],
     "items": [
-      {
-        "anilistId": 113415,
-        "title": "JUJUTSU KAISEN",
-        "titleRomaji": "Jujutsu Kaisen",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg",
-        "format": "TV",
-        "episodes": 24,
-        "seasonYear": 2020,
-        "averageScore": 84,
-        "genres": [
-          "Action",
-          "Drama",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/113415",
-        "basedOn": [
-          "Bleach",
-          "Chainsaw Man",
-          "Tokyo Ghoul",
-          "Hell's Paradise",
-          "Dandadan",
-          "Kaiju No. 8",
-          "Naruto Shippuden"
-        ],
-        "basedOnIds": [
-          3,
-          23,
-          27,
-          31,
-          37,
-          44,
-          45
-        ],
-        "recVotes": 3140
-      },
-      {
-        "anilistId": 127230,
-        "title": "Chainsaw Man",
-        "titleRomaji": "Chainsaw Man",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx127230-DdP4vAdssLoz.png",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2022,
-        "averageScore": 83,
-        "genres": [
-          "Action",
-          "Drama",
-          "Horror",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/127230",
-        "basedOn": [
-          "ZOM100",
-          "Jujutsu Kaisen",
-          "Tokyo Ghoul",
-          "Devil May Cry",
-          "Hell's Paradise",
-          "Dandadan",
-          "Kaiju No. 8"
-        ],
-        "basedOnIds": [
-          22,
-          25,
-          27,
-          24,
-          31,
-          37,
-          44
-        ],
-        "recVotes": 2239
-      },
       {
         "anilistId": 20623,
         "title": "Parasyte -the maxim-",
@@ -3364,65 +3417,6 @@
         "recVotes": 3582
       },
       {
-        "anilistId": 124080,
-        "title": "Horimiya",
-        "titleRomaji": "Horimiya",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx124080-3i22mRVPBS0T.jpg",
-        "format": "TV",
-        "episodes": 13,
-        "seasonYear": 2021,
-        "averageScore": 81,
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/124080",
-        "basedOn": [
-          "Kaguya-sama: Love Is War",
-          "My Dress up Darling",
-          "The angel next door spoils me rotten",
-          "Alya Sometimes Hides Her Feelings in Russian"
-        ],
-        "basedOnIds": [
-          12,
-          18,
-          39,
-          41
-        ],
-        "recVotes": 2666
-      },
-      {
-        "anilistId": 101921,
-        "title": "Kaguya-sama: Love is War",
-        "titleRomaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101921-ufrjLzhSz7L1.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2019,
-        "averageScore": 83,
-        "genres": [
-          "Comedy",
-          "Psychological",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/101921",
-        "basedOn": [
-          "Oshi no ko",
-          "Spy x Family",
-          "Horimiya",
-          "Alya Sometimes Hides Her Feelings in Russian"
-        ],
-        "basedOnIds": [
-          2,
-          33,
-          40,
-          41
-        ],
-        "recVotes": 2363
-      },
-      {
         "anilistId": 101291,
         "title": "Rascal Does Not Dream of Bunny Girl Senpai",
         "titleRomaji": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
@@ -3484,65 +3478,6 @@
         "recVotes": 1369
       },
       {
-        "anilistId": 101280,
-        "title": "That Time I Got Reincarnated as a Slime",
-        "titleRomaji": "Tensei Shitara Slime Datta Ken",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101280-tDxCVJm714nt.jpg",
-        "format": "TV",
-        "episodes": 24,
-        "seasonYear": 2018,
-        "averageScore": 80,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/101280",
-        "basedOn": [
-          "Dr. Stone",
-          "The Eminence in Shadow",
-          "Mushoku Tensei: Jobless Reincarnation",
-          "Sword Art Online"
-        ],
-        "basedOnIds": [
-          11,
-          26,
-          28,
-          34
-        ],
-        "recVotes": 939
-      },
-      {
-        "anilistId": 130298,
-        "title": "The Eminence in Shadow",
-        "titleRomaji": "Kage no Jitsuryokusha ni Naritakute!",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130298-YMdcKHytpWNH.jpg",
-        "format": "TV",
-        "episodes": 20,
-        "seasonYear": 2022,
-        "averageScore": 81,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/130298",
-        "basedOn": [
-          "Meine Wiedergeburt als Schleim in einer anderen Welt",
-          "Mushoku Tensei: Jobless Reincarnation",
-          "Misfit of Demon Academy",
-          "Solo Leveling"
-        ],
-        "basedOnIds": [
-          14,
-          28,
-          32,
-          35
-        ],
-        "recVotes": 698
-      },
-      {
         "anilistId": 127911,
         "title": "Shikimori's Not Just a Cutie",
         "titleRomaji": "Kawaii dake ja Nai Shikimori-san",
@@ -3570,34 +3505,6 @@
           41
         ],
         "recVotes": 622
-      },
-      {
-        "anilistId": 153288,
-        "title": "Kaiju No. 8",
-        "titleRomaji": "Kaijuu 8-gou",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx153288-25FBfFJzEQ5O.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2024,
-        "averageScore": 81,
-        "genres": [
-          "Action",
-          "Sci-Fi"
-        ],
-        "siteUrl": "https://anilist.co/anime/153288",
-        "basedOn": [
-          "Chainsaw Man",
-          "Tokyo Ghoul",
-          "Attack on Titan",
-          "One-Punch Man"
-        ],
-        "basedOnIds": [
-          23,
-          27,
-          21,
-          38
-        ],
-        "recVotes": 509
       },
       {
         "anilistId": 21459,
@@ -3685,7 +3592,7 @@
           25,
           31
         ],
-        "recVotes": 3917
+        "recVotes": 3918
       },
       {
         "anilistId": 21234,
@@ -3715,64 +3622,6 @@
           8
         ],
         "recVotes": 2780
-      },
-      {
-        "anilistId": 21355,
-        "title": "Re:ZERO -Starting Life in Another World-",
-        "titleRomaji": "Re:Zero kara Hajimeru Isekai Seikatsu",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21355-wRVUrGxpvIQQ.jpg",
-        "format": "TV",
-        "episodes": 25,
-        "seasonYear": 2016,
-        "averageScore": 81,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Drama",
-          "Fantasy",
-          "Psychological",
-          "Romance",
-          "Thriller"
-        ],
-        "siteUrl": "https://anilist.co/anime/21355",
-        "basedOn": [
-          "Steins;Gate",
-          "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake",
-          "Mushoku Tensei: Jobless Reincarnation"
-        ],
-        "basedOnIds": [
-          4,
-          9,
-          28
-        ],
-        "recVotes": 1991
-      },
-      {
-        "anilistId": 269,
-        "title": "Bleach",
-        "titleRomaji": "BLEACH",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-        "format": "TV",
-        "episodes": 366,
-        "seasonYear": 2004,
-        "averageScore": 79,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/269",
-        "basedOn": [
-          "Jujutsu Kaisen",
-          "One Piece",
-          "Naruto Shippuden"
-        ],
-        "basedOnIds": [
-          25,
-          17,
-          45
-        ],
-        "recVotes": 1984
       },
       {
         "anilistId": 20,
@@ -3857,34 +3706,6 @@
           40
         ],
         "recVotes": 922
-      },
-      {
-        "anilistId": 108465,
-        "title": "Mushoku Tensei: Jobless Reincarnation",
-        "titleRomaji": "Mushoku Tensei: Isekai Ittara Honki Dasu",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx108465-1ANspF1EWyFx.jpg",
-        "format": "TV",
-        "episodes": 11,
-        "seasonYear": 2021,
-        "averageScore": 81,
-        "genres": [
-          "Adventure",
-          "Drama",
-          "Ecchi",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/108465",
-        "basedOn": [
-          "Re:ZERO -Starting Life in Another World-",
-          "Meine Wiedergeburt als Schleim in einer anderen Welt",
-          "The Eminence in Shadow"
-        ],
-        "basedOnIds": [
-          8,
-          14,
-          26
-        ],
-        "recVotes": 895
       },
       {
         "anilistId": 129898,
@@ -4028,34 +3849,6 @@
         "recVotes": 579
       },
       {
-        "anilistId": 140960,
-        "title": "SPY x FAMILY",
-        "titleRomaji": "SPY×FAMILY",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140960-Kb6R5nYQfjmP.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2022,
-        "averageScore": 83,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Slice of Life",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/140960",
-        "basedOn": [
-          "Kaguya-sama: Love Is War",
-          "The Disastrous Life of Saiki K.",
-          "The Disastrous Life of Saiki K.: Reawakened"
-        ],
-        "basedOnIds": [
-          12,
-          42,
-          43
-        ],
-        "recVotes": 541
-      },
-      {
         "anilistId": 98460,
         "title": "Devilman Crybaby",
         "titleRomaji": "DEVILMAN crybaby",
@@ -4085,33 +3878,6 @@
         "recVotes": 513
       },
       {
-        "anilistId": 21804,
-        "title": "The Disastrous Life of Saiki K.",
-        "titleRomaji": "Saiki Kusuo no Ψ-nan",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21804-As6tDLAvEvNY.jpg",
-        "format": "TV_SHORT",
-        "episodes": 120,
-        "seasonYear": 2016,
-        "averageScore": 83,
-        "genres": [
-          "Comedy",
-          "Slice of Life",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/21804",
-        "basedOn": [
-          "One-Punch Man",
-          "The Disastrous Life of Saiki K.",
-          "The Disastrous Life of Saiki K.: Reawakened"
-        ],
-        "basedOnIds": [
-          38,
-          42,
-          43
-        ],
-        "recVotes": 392
-      },
-      {
         "anilistId": 21507,
         "title": "Mob Psycho 100",
         "titleRomaji": "Mob Psycho 100",
@@ -4138,57 +3904,6 @@
           38
         ],
         "recVotes": 5754
-      },
-      {
-        "anilistId": 16498,
-        "title": "Attack on Titan",
-        "titleRomaji": "Shingeki no Kyojin",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16498-buvcRTBx4NSm.jpg",
-        "format": "TV",
-        "episodes": 25,
-        "seasonYear": 2013,
-        "averageScore": 85,
-        "genres": [
-          "Action",
-          "Drama",
-          "Fantasy",
-          "Mystery"
-        ],
-        "siteUrl": "https://anilist.co/anime/16498",
-        "basedOn": [
-          "Kaiju No. 8",
-          "Vinland Saga"
-        ],
-        "basedOnIds": [
-          44,
-          46
-        ],
-        "recVotes": 3115
-      },
-      {
-        "anilistId": 101348,
-        "title": "Vinland Saga",
-        "titleRomaji": "VINLAND SAGA",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101348-2fhDFPCuMNiz.jpg",
-        "format": "TV",
-        "episodes": 24,
-        "seasonYear": 2019,
-        "averageScore": 87,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Drama"
-        ],
-        "siteUrl": "https://anilist.co/anime/101348",
-        "basedOn": [
-          "Attack on Titan",
-          "Hell's Paradise"
-        ],
-        "basedOnIds": [
-          21,
-          31
-        ],
-        "recVotes": 2989
       },
       {
         "anilistId": 129201,
@@ -4246,34 +3961,6 @@
         "recVotes": 1168
       },
       {
-        "anilistId": 1735,
-        "title": "Naruto: Shippuden",
-        "titleRomaji": "NARUTO: Shippuuden",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1735-kGfVm0YqCPcu.png",
-        "format": "TV",
-        "episodes": 500,
-        "seasonYear": 2007,
-        "averageScore": 83,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Drama",
-          "Fantasy",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/1735",
-        "basedOn": [
-          "Bleach",
-          "One Piece"
-        ],
-        "basedOnIds": [
-          3,
-          17
-        ],
-        "recVotes": 1115
-      },
-      {
         "anilistId": 153518,
         "title": "Delicious in Dungeon",
         "titleRomaji": "Dungeon Meshi",
@@ -4297,59 +3984,6 @@
           30
         ],
         "recVotes": 1092
-      },
-      {
-        "anilistId": 132405,
-        "title": "My Dress-Up Darling",
-        "titleRomaji": "Sono Bisque Doll wa Koi wo Suru",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx132405-qP7FQYGmNI3d.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2022,
-        "averageScore": 80,
-        "genres": [
-          "Comedy",
-          "Ecchi",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/132405",
-        "basedOn": [
-          "Horimiya",
-          "Alya Sometimes Hides Her Feelings in Russian"
-        ],
-        "basedOnIds": [
-          40,
-          41
-        ],
-        "recVotes": 955
-      },
-      {
-        "anilistId": 21,
-        "title": "ONE PIECE",
-        "titleRomaji": "ONE PIECE",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-        "format": "TV",
-        "episodes": null,
-        "seasonYear": 1999,
-        "averageScore": 87,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Drama",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/21",
-        "basedOn": [
-          "Bleach",
-          "Naruto Shippuden"
-        ],
-        "basedOnIds": [
-          3,
-          45
-        ],
-        "recVotes": 925
       },
       {
         "anilistId": 101347,
@@ -4691,56 +4325,6 @@
         "recVotes": 508
       },
       {
-        "anilistId": 20447,
-        "title": "Noragami",
-        "titleRomaji": "Noragami",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20447-EoQXeygHaVCK.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2014,
-        "averageScore": 78,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/20447",
-        "basedOn": [
-          "Bungo Stray Dogs",
-          "Jujutsu Kaisen"
-        ],
-        "basedOnIds": [
-          7,
-          25
-        ],
-        "recVotes": 493
-      },
-      {
-        "anilistId": 143338,
-        "title": "The Angel Next Door Spoils Me Rotten",
-        "titleRomaji": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx143338-zhyDVYgEzsm5.png",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2023,
-        "averageScore": 78,
-        "genres": [
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/143338",
-        "basedOn": [
-          "Horimiya",
-          "Alya Sometimes Hides Her Feelings in Russian"
-        ],
-        "basedOnIds": [
-          40,
-          41
-        ],
-        "recVotes": 434
-      },
-      {
         "anilistId": 108268,
         "title": "Ascendance of a Bookworm",
         "titleRomaji": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen",
@@ -4944,60 +4528,6 @@
         "recVotes": 328
       },
       {
-        "anilistId": 128893,
-        "title": "Hell’s Paradise",
-        "titleRomaji": "Jigokuraku",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128893-Gc2t8b8M0mVu.jpg",
-        "format": "TV",
-        "episodes": 13,
-        "seasonYear": 2023,
-        "averageScore": 80,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Mystery",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/128893",
-        "basedOn": [
-          "Chainsaw Man",
-          "Devil May Cry"
-        ],
-        "basedOnIds": [
-          23,
-          24
-        ],
-        "recVotes": 263
-      },
-      {
-        "anilistId": 20605,
-        "title": "Tokyo Ghoul",
-        "titleRomaji": "Tokyo Ghoul",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20605-k665mVkSug8D.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2014,
-        "averageScore": 76,
-        "genres": [
-          "Action",
-          "Drama",
-          "Horror",
-          "Mystery",
-          "Psychological",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/20605",
-        "basedOn": [
-          "Chainsaw Man",
-          "Kaiju No. 8"
-        ],
-        "basedOnIds": [
-          23,
-          44
-        ],
-        "recVotes": 240
-      },
-      {
         "anilistId": 142877,
         "title": "Rurouni Kenshin (2023)",
         "titleRomaji": "Rurouni Kenshin: Meiji Kenkaku Romantan (2023)",
@@ -5150,32 +4680,6 @@
         "recVotes": 167
       },
       {
-        "anilistId": 128547,
-        "title": "ODDTAXI",
-        "titleRomaji": "Odd Taxi",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128547-nNekWTKqmvEi.jpg",
-        "format": "TV",
-        "episodes": 13,
-        "seasonYear": 2021,
-        "averageScore": 85,
-        "genres": [
-          "Drama",
-          "Mystery",
-          "Psychological",
-          "Thriller"
-        ],
-        "siteUrl": "https://anilist.co/anime/128547",
-        "basedOn": [
-          "Oshi no ko",
-          "Monster"
-        ],
-        "basedOnIds": [
-          2,
-          10
-        ],
-        "recVotes": 166
-      },
-      {
         "anilistId": 212888,
         "title": "Overgeared",
         "titleRomaji": "Tempal: Item no Chikara",
@@ -5200,32 +4704,6 @@
           35
         ],
         "recVotes": 135
-      },
-      {
-        "anilistId": 21087,
-        "title": "One-Punch Man",
-        "titleRomaji": "One Punch Man",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21087-B5DHjqZ3kW4b.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2015,
-        "averageScore": 82,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Sci-Fi",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/21087",
-        "basedOn": [
-          "To Be Hero X",
-          "Kaiju No. 8"
-        ],
-        "basedOnIds": [
-          5,
-          44
-        ],
-        "recVotes": 112
       },
       {
         "anilistId": 103871,
@@ -5403,30 +4881,6 @@
           43
         ],
         "recVotes": 2
-      },
-      {
-        "anilistId": 9253,
-        "title": "Steins;Gate",
-        "titleRomaji": "Steins;Gate",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9253-tIUXF2gfU8Sg.jpg",
-        "format": "TV",
-        "episodes": 24,
-        "seasonYear": 2011,
-        "averageScore": 89,
-        "genres": [
-          "Drama",
-          "Psychological",
-          "Sci-Fi",
-          "Thriller"
-        ],
-        "siteUrl": "https://anilist.co/anime/9253",
-        "basedOn": [
-          "Re:ZERO -Starting Life in Another World-"
-        ],
-        "basedOnIds": [
-          8
-        ],
-        "recVotes": 1683
       },
       {
         "anilistId": 21827,
@@ -5648,52 +5102,6 @@
         "recVotes": 460
       },
       {
-        "anilistId": 154587,
-        "title": "Frieren: Beyond Journey’s End",
-        "titleRomaji": "Sousou no Frieren",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg",
-        "format": "TV",
-        "episodes": 28,
-        "seasonYear": 2023,
-        "averageScore": 90,
-        "genres": [
-          "Adventure",
-          "Drama",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/154587",
-        "basedOn": [
-          "Atelier of Witch Hat"
-        ],
-        "basedOnIds": [
-          16
-        ],
-        "recVotes": 438
-      },
-      {
-        "anilistId": 147105,
-        "title": "Witch Hat Atelier",
-        "titleRomaji": "Tongari Boushi no Atelier",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx147105-rwOX8qyUy8gV.jpg",
-        "format": "ONA",
-        "episodes": 13,
-        "seasonYear": 2026,
-        "averageScore": 85,
-        "genres": [
-          "Adventure",
-          "Drama",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/147105",
-        "basedOn": [
-          "Frieren"
-        ],
-        "basedOnIds": [
-          30
-        ],
-        "recVotes": 438
-      },
-      {
         "anilistId": 107067,
         "title": "Science Fell in Love, So I Tried to Prove It",
         "titleRomaji": "Rikei ga Koi ni Ochita no de Shoumei shitemita.",
@@ -5810,80 +5218,6 @@
           25
         ],
         "recVotes": 392
-      },
-      {
-        "anilistId": 151801,
-        "title": "MASHLE: MAGIC AND MUSCLES",
-        "titleRomaji": "MASHLE",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151801-XxVf22Le6C8o.png",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2023,
-        "averageScore": 76,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/151801",
-        "basedOn": [
-          "One-Punch Man"
-        ],
-        "basedOnIds": [
-          38
-        ],
-        "recVotes": 391
-      },
-      {
-        "anilistId": 171018,
-        "title": "DAN DA DAN",
-        "titleRomaji": "Dandadan",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171018-60q1B6GK2Ghb.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2024,
-        "averageScore": 83,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Drama",
-          "Romance",
-          "Sci-Fi",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/171018",
-        "basedOn": [
-          "Chainsaw Man"
-        ],
-        "basedOnIds": [
-          23
-        ],
-        "recVotes": 389
-      },
-      {
-        "anilistId": 128546,
-        "title": "Vivy -Fluorite Eye's Song-",
-        "titleRomaji": "Vivy: Fluorite Eye’s Song",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128546-UIwyhuhjxmL0.jpg",
-        "format": "TV",
-        "episodes": 13,
-        "seasonYear": 2021,
-        "averageScore": 82,
-        "genres": [
-          "Action",
-          "Drama",
-          "Music",
-          "Sci-Fi",
-          "Thriller"
-        ],
-        "siteUrl": "https://anilist.co/anime/128546",
-        "basedOn": [
-          "Steins;Gate"
-        ],
-        "basedOnIds": [
-          4
-        ],
-        "recVotes": 386
       },
       {
         "anilistId": 99088,
@@ -6399,29 +5733,6 @@
         "recVotes": 271
       },
       {
-        "anilistId": 112301,
-        "title": "The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants",
-        "titleRomaji": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx112301-f88Fs2es4pSr.jpg",
-        "format": "TV",
-        "episodes": 13,
-        "seasonYear": 2020,
-        "averageScore": 72,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/112301",
-        "basedOn": [
-          "The Eminence in Shadow"
-        ],
-        "basedOnIds": [
-          26
-        ],
-        "recVotes": 268
-      },
-      {
         "anilistId": 14227,
         "title": "My Little Monster",
         "titleRomaji": "Tonari no Kaibutsu-kun",
@@ -6727,30 +6038,6 @@
         "recVotes": 220
       },
       {
-        "anilistId": 150672,
-        "title": "OSHI NO KO",
-        "titleRomaji": "[Oshi no Ko]",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx150672-WqmmwZ4nMzAy.png",
-        "format": "TV",
-        "episodes": 11,
-        "seasonYear": 2023,
-        "averageScore": 84,
-        "genres": [
-          "Drama",
-          "Mystery",
-          "Psychological",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/150672",
-        "basedOn": [
-          "Kaguya-sama: Love Is War"
-        ],
-        "basedOnIds": [
-          12
-        ],
-        "recVotes": 217
-      },
-      {
         "anilistId": 133965,
         "title": "Komi Can’t Communicate",
         "titleRomaji": "Komi-san wa, Komyushou desu.",
@@ -6914,30 +6201,6 @@
           21
         ],
         "recVotes": 204
-      },
-      {
-        "anilistId": 105333,
-        "title": "Dr. STONE",
-        "titleRomaji": "Dr. STONE",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx105333-GybuoSoOZfpH.jpg",
-        "format": "TV",
-        "episodes": 24,
-        "seasonYear": 2019,
-        "averageScore": 81,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Sci-Fi"
-        ],
-        "siteUrl": "https://anilist.co/anime/105333",
-        "basedOn": [
-          "Meine Wiedergeburt als Schleim in einer anderen Welt"
-        ],
-        "basedOnIds": [
-          14
-        ],
-        "recVotes": 203
       },
       {
         "anilistId": 8074,
@@ -7110,53 +6373,6 @@
         "recVotes": 173
       },
       {
-        "anilistId": 151807,
-        "title": "Solo Leveling",
-        "titleRomaji": "Ore dake Level Up na Ken",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151807-it355ZgzquUd.png",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2024,
-        "averageScore": 80,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/151807",
-        "basedOn": [
-          "Sword Art Online"
-        ],
-        "basedOnIds": [
-          34
-        ],
-        "recVotes": 171
-      },
-      {
-        "anilistId": 11757,
-        "title": "Sword Art Online",
-        "titleRomaji": "Sword Art Online",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11757-SxYDUzdr9rh2.jpg",
-        "format": "TV",
-        "episodes": 25,
-        "seasonYear": 2012,
-        "averageScore": 70,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy",
-          "Romance"
-        ],
-        "siteUrl": "https://anilist.co/anime/11757",
-        "basedOn": [
-          "Solo Leveling"
-        ],
-        "basedOnIds": [
-          35
-        ],
-        "recVotes": 171
-      },
-      {
         "anilistId": 183161,
         "title": "The Beginning After the End",
         "titleRomaji": "Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?",
@@ -7177,7 +6393,7 @@
         "basedOnIds": [
           28
         ],
-        "recVotes": 169
+        "recVotes": 170
       },
       {
         "anilistId": 114124,
@@ -7395,100 +6611,6 @@
           32
         ],
         "recVotes": 152
-      },
-      {
-        "anilistId": 162804,
-        "title": "Alya Sometimes Hides Her Feelings in Russian",
-        "titleRomaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx162804-TBeptcAfvqTd.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2024,
-        "averageScore": 75,
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/162804",
-        "basedOn": [
-          "The angel next door spoils me rotten"
-        ],
-        "basedOnIds": [
-          39
-        ],
-        "recVotes": 145
-      },
-      {
-        "anilistId": 20464,
-        "title": "HAIKYU!!",
-        "titleRomaji": "Haikyuu!!",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20464-ooZUyBe4ptp9.png",
-        "format": "TV",
-        "episodes": 25,
-        "seasonYear": 2014,
-        "averageScore": 83,
-        "genres": [
-          "Comedy",
-          "Drama",
-          "Sports"
-        ],
-        "siteUrl": "https://anilist.co/anime/20464",
-        "basedOn": [
-          "Blue Lock"
-        ],
-        "basedOnIds": [
-          20
-        ],
-        "recVotes": 144
-      },
-      {
-        "anilistId": 137822,
-        "title": "BLUE LOCK",
-        "titleRomaji": "Blue Lock",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137822-U8naszP96vzC.png",
-        "format": "TV",
-        "episodes": 24,
-        "seasonYear": 2022,
-        "averageScore": 79,
-        "genres": [
-          "Action",
-          "Drama",
-          "Sports"
-        ],
-        "siteUrl": "https://anilist.co/anime/137822",
-        "basedOn": [
-          "Haikyu!!"
-        ],
-        "basedOnIds": [
-          19
-        ],
-        "recVotes": 144
-      },
-      {
-        "anilistId": 19,
-        "title": "Monster",
-        "titleRomaji": "MONSTER",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx19-gtMC64182sm4.jpg",
-        "format": "TV",
-        "episodes": 74,
-        "seasonYear": 2004,
-        "averageScore": 88,
-        "genres": [
-          "Drama",
-          "Horror",
-          "Mystery",
-          "Psychological",
-          "Thriller"
-        ],
-        "siteUrl": "https://anilist.co/anime/19",
-        "basedOn": [
-          "Odd Taxi"
-        ],
-        "basedOnIds": [
-          15
-        ],
-        "recVotes": 142
       },
       {
         "anilistId": 184951,
@@ -7821,29 +6943,6 @@
           28
         ],
         "recVotes": 120
-      },
-      {
-        "anilistId": 21700,
-        "title": "Akashic Records of Bastard Magic Instructor",
-        "titleRomaji": "Rokudenashi Majutsu Koushi to Akashic Records",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21700-HhTEXPZKxupP.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2017,
-        "averageScore": 68,
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ],
-        "siteUrl": "https://anilist.co/anime/21700",
-        "basedOn": [
-          "Misfit of Demon Academy"
-        ],
-        "basedOnIds": [
-          32
-        ],
-        "recVotes": 119
       },
       {
         "anilistId": 21170,
@@ -8335,28 +7434,6 @@
         ],
         "basedOnIds": [
           10
-        ],
-        "recVotes": 97
-      },
-      {
-        "anilistId": 98659,
-        "title": "Classroom of the Elite",
-        "titleRomaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx98659-WNyPLIZDpGGY.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2017,
-        "averageScore": 76,
-        "genres": [
-          "Drama",
-          "Psychological"
-        ],
-        "siteUrl": "https://anilist.co/anime/98659",
-        "basedOn": [
-          "The Eminence in Shadow"
-        ],
-        "basedOnIds": [
-          26
         ],
         "recVotes": 97
       },
@@ -9236,30 +8313,6 @@
         "recVotes": 60
       },
       {
-        "anilistId": 156092,
-        "title": "To Be Hero X",
-        "titleRomaji": "Tu Bian Yingxiong X",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx156092-yHqgQZOF2mbg.jpg",
-        "format": "ONA",
-        "episodes": 24,
-        "seasonYear": 2025,
-        "averageScore": 85,
-        "genres": [
-          "Action",
-          "Drama",
-          "Mystery",
-          "Supernatural"
-        ],
-        "siteUrl": "https://anilist.co/anime/156092",
-        "basedOn": [
-          "One-Punch Man"
-        ],
-        "basedOnIds": [
-          38
-        ],
-        "recVotes": 60
-      },
-      {
         "anilistId": 97980,
         "title": "Re:CREATORS",
         "titleRomaji": "Re:CREATORS",
@@ -9283,29 +8336,6 @@
           9
         ],
         "recVotes": 59
-      },
-      {
-        "anilistId": 131565,
-        "title": "takt op.Destiny",
-        "titleRomaji": "takt op.Destiny",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx131565-3W2YEX6V3K3i.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2021,
-        "averageScore": 69,
-        "genres": [
-          "Action",
-          "Fantasy",
-          "Music"
-        ],
-        "siteUrl": "https://anilist.co/anime/131565",
-        "basedOn": [
-          "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake"
-        ],
-        "basedOnIds": [
-          9
-        ],
-        "recVotes": 58
       },
       {
         "anilistId": 160188,
