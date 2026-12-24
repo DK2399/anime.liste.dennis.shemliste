@@ -523,6 +523,106 @@ async function fetchReleaseCalendar2Weeks() {
   };
 }
 
+
+const ANILIST_RECS_QUERY = `
+  query ($search: String, $perPage: Int) {
+    Media(search: $search, type: ANIME, sort: [SEARCH_MATCH, POPULARITY_DESC]) {
+      id
+      title { english romaji }
+      recommendations(sort: RATING_DESC, perPage: $perPage) {
+        nodes {
+          rating
+          mediaRecommendation {
+            id
+            isAdult
+            format
+            episodes
+            seasonYear
+            averageScore
+            genres
+            siteUrl
+            title { english romaji }
+            coverImage { large medium }
+          }
+        }
+      }
+    }
+  }
+`;
+
+async function fetchRecommendationsForTopAnimes(animes) {
+  const minRating = 5;
+  const eligibleSources = animes
+    .filter((a) => (a.status || "geschaut") !== "offen" && (parseFloat(a.rating) || 0) >= minRating)
+    .slice()
+    .sort((a, b) => (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0) || (Number(a.id) - Number(b.id)));
+
+  console.log(`  Gefundene Animes mit Rating >= ${minRating}: ${eligibleSources.length}`);
+
+  const map = new Map();
+  for (let i = 0; i < eligibleSources.length; i++) {
+    const src = eligibleSources[i];
+    const cleanSearch = String(src.name || "").includes(",")
+      ? String(src.name).split(",")[0].trim()
+      : String(src.name || "").trim();
+    if (!cleanSearch) continue;
+
+    process.stdout.write(`  [Recs ${i + 1}/${eligibleSources.length}] ${src.name.slice(0, 40)} (${src.rating}/10) ... `);
+    const res = await anilistPost(ANILIST_RECS_QUERY, { search: cleanSearch, perPage: 10 });
+    if (!res.ok) {
+      console.log("FEHLER");
+    } else {
+      const nodes = res.data?.data?.Media?.recommendations?.nodes || [];
+      let added = 0;
+      for (const n of nodes) {
+        const m = n?.mediaRecommendation;
+        if (!m || !m.id || m.isAdult) continue;
+        const titleEn = m.title?.english || m.title?.romaji || "Unbekannt";
+        const titleRo = m.title?.romaji || "";
+        const votes = Math.max(1, Number(n.rating || 0));
+        if (!map.has(m.id)) {
+          map.set(m.id, {
+            anilistId: m.id,
+            title: titleEn,
+            titleRomaji: titleRo,
+            cover: m.coverImage?.large || m.coverImage?.medium || "",
+            format: m.format || "TV",
+            episodes: m.episodes || null,
+            seasonYear: m.seasonYear || null,
+            averageScore: m.averageScore || null,
+            genres: Array.isArray(m.genres) ? m.genres : [],
+            siteUrl: m.siteUrl || `https://anilist.co/anime/${m.id}`,
+            basedOn: [src.name],
+            basedOnIds: [src.id],
+            recVotes: votes
+          });
+        } else {
+          const existing = map.get(m.id);
+          if (!existing.basedOn.includes(src.name)) existing.basedOn.push(src.name);
+          if (!existing.basedOnIds.includes(src.id)) existing.basedOnIds.push(src.id);
+          existing.recVotes += votes;
+        }
+        added++;
+      }
+      console.log(`${added} Treffer`);
+    }
+    if (i < eligibleSources.length - 1) await sleep(1600);
+  }
+
+  const items = Array.from(map.values()).sort((a, b) => {
+    if (b.basedOn.length !== a.basedOn.length) return b.basedOn.length - a.basedOn.length;
+    if (b.recVotes !== a.recVotes) return b.recVotes - a.recVotes;
+    return (b.averageScore || 0) - (a.averageScore || 0);
+  });
+
+  return {
+    updatedAt: Date.now(),
+    minRating,
+    sourceCount: eligibleSources.length,
+    items
+  };
+}
+
 async function main() {
   let allItems = null;
   if (fs.existsSync(ANIME_DATA_JSON_PATH)) {
@@ -606,17 +706,33 @@ async function main() {
     }
   }
 
+  console.log("\nLade personalisierte Empfehlungen (alle Animes ab Rating 5.0) von AniList...");
+  let recommendations = null;
+  try {
+    recommendations = await fetchRecommendationsForTopAnimes(animes);
+    console.log(`Empfehlungen geladen: ${recommendations.items.length} Titel.`);
+  } catch (err) {
+    console.error("Empfehlungen Fehler (behalte ggf. alten Stand):", err.message);
+    if (fs.existsSync(OUTPUT_JSON_PATH)) {
+      try {
+        const prev = JSON.parse(fs.readFileSync(OUTPUT_JSON_PATH, "utf-8"));
+        if (prev && prev.recommendations) recommendations = prev.recommendations;
+      } catch {}
+    }
+  }
+
   const output = {
     updatedAt: now,
     source: "github-actions",
     totalAnimes: animes.length,
     foundCount,
     items: nextItems,
-    releaseCalendar
+    releaseCalendar,
+    recommendations
   };
 
   fs.writeFileSync(OUTPUT_JSON_PATH, JSON.stringify(output, null, 2) + "\n", "utf-8");
-  console.log(`\nFertig! ${foundCount} Ankündigungen, Genres & Release-Kalender in radar-cache.json gespeichert.`);
+  console.log(`\nFertig! ${foundCount} Ankündigungen, Genres, Release-Kalender & Empfehlungen in radar-cache.json gespeichert.`);
 }
 
 main().catch((err) => {
