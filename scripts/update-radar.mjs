@@ -7,6 +7,7 @@ import path from "node:path";
 
 const ANILIST_ENDPOINT = "https://graphql.anilist.co";
 const INDEX_HTML_PATH = path.resolve("index.html");
+const ANIME_DATA_JSON_PATH = path.resolve("anime-data.json");
 const OUTPUT_JSON_PATH = path.resolve("radar-cache.json");
 
 const ANILIST_SEARCH_QUERY = `
@@ -523,17 +524,31 @@ async function fetchReleaseCalendar2Weeks() {
 }
 
 async function main() {
-  if (!fs.existsSync(INDEX_HTML_PATH)) {
-    throw new Error("index.html wurde im Hauptverzeichnis nicht gefunden.");
+  let allItems = null;
+  if (fs.existsSync(ANIME_DATA_JSON_PATH)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(ANIME_DATA_JSON_PATH, "utf-8"));
+      if (parsed && Array.isArray(parsed.animeList) && parsed.animeList.length > 0) {
+        allItems = parsed.animeList;
+        console.log(`Lese Anime-Liste aus anime-data.json (${allItems.length} Einträge).`);
+      }
+    } catch (e) {
+      console.warn("Konnte anime-data.json nicht lesen, nutze Fallback index.html:", e.message);
+    }
   }
 
-  const html = fs.readFileSync(INDEX_HTML_PATH, "utf-8");
-  const match = html.match(/const INITIAL_ANIME_DATA = (\[[\s\S]*?\]);/);
-  if (!match) {
-    throw new Error("INITIAL_ANIME_DATA konnte nicht aus index.html gelesen werden.");
+  if (!allItems) {
+    if (!fs.existsSync(INDEX_HTML_PATH)) {
+      throw new Error("Weder anime-data.json noch index.html wurde im Hauptverzeichnis gefunden.");
+    }
+    const html = fs.readFileSync(INDEX_HTML_PATH, "utf-8");
+    const match = html.match(/const INITIAL_ANIME_DATA = (\[[\s\S]*?\]);/);
+    if (!match) {
+      throw new Error("INITIAL_ANIME_DATA konnte nicht aus index.html gelesen werden.");
+    }
+    allItems = JSON.parse(match[1]);
+    console.log(`Lese Anime-Liste aus index.html (${allItems.length} Einträge).`);
   }
-
-  const allItems = JSON.parse(match[1]);
   const animes = allItems.filter((item) => (item.mediaType || "anime") === "anime");
   console.log(`Starte AniList-Scan (Fortsetzungen + Genres) für ${animes.length} Animes...`);
 
