@@ -125,29 +125,40 @@ function scoreAnimeCandidate(queryRaw, candidate) {
   if (!q) return -1;
   const qTokens = q.split(" ").filter(Boolean);
 
-  const titles = [
+  const primaryTitles = [
     candidate.title?.english,
-    candidate.title?.romaji,
-    ...(Array.isArray(candidate.synonyms) ? candidate.synonyms : [])
+    candidate.title?.romaji
   ].map(normalizeTitleForMatch).filter(Boolean);
 
-  let bestTitleScore = 0;
-  for (const t of titles) {
-    if (t === q) {
-      bestTitleScore = Math.max(bestTitleScore, 120);
-    } else if (t.startsWith(q) || q.startsWith(t)) {
-      bestTitleScore = Math.max(bestTitleScore, 80);
-    } else if (t.includes(q) || q.includes(t)) {
-      bestTitleScore = Math.max(bestTitleScore, 60);
-    } else {
-      const tTokens = new Set(t.split(" ").filter(Boolean));
-      const overlap = qTokens.filter((w) => tTokens.has(w)).length;
-      if (overlap > 0) {
-        const ratio = overlap / Math.max(qTokens.length, tTokens.size);
-        bestTitleScore = Math.max(bestTitleScore, Math.round(ratio * 55));
+  const synonymTitles = (Array.isArray(candidate.synonyms) ? candidate.synonyms : [])
+    .map(normalizeTitleForMatch).filter(Boolean);
+
+  const scoreList = (list, factor) => {
+    let best = 0;
+    for (const t of list) {
+      if (t === q) {
+        best = Math.max(best, Math.round(120 * factor));
+      } else if (t.startsWith(q + " ") || q.startsWith(t + " ")) {
+        best = Math.max(best, Math.round(80 * factor));
+      } else if (t.includes(q) || q.includes(t)) {
+        best = Math.max(best, Math.round(60 * factor));
+      } else {
+        const tTokens = new Set(t.split(" ").filter(Boolean));
+        const overlap = qTokens.filter((w) => tTokens.has(w)).length;
+        if (overlap > 0) {
+          const ratio = overlap / Math.max(qTokens.length, tTokens.size);
+          best = Math.max(best, Math.round(ratio * 55 * factor));
+        }
       }
     }
-  }
+    return best;
+  };
+
+  // Haupttitel zählen voll (1.0), Synonyme nur abgeschwächt (0.55)
+  const bestTitleScore = Math.max(
+    scoreList(primaryTitles, 1.0),
+    scoreList(synonymTitles, 0.55)
+  );
 
   if (bestTitleScore < 20) return -1;
 
@@ -339,11 +350,18 @@ async function fetchLatestAnnouncementForAnime(animeName) {
 
   if (scored.length === 0) return [];
 
+  // Wenn es einen exakten Haupttitel-Treffer gibt (z. B. "Monster"),
+  // keine schwach passenden Fremd-Serien (wie "Monster #8") mitnehmen
+  const hasExactMatch = scored[0].score >= 120;
+  const relevant = hasExactMatch
+    ? scored.filter((x) => x.score >= 85)
+    : scored;
+
   const visited = new Set();
   const announcedList = [];
   let nextFetchIds = [];
 
-  for (const item of scored) {
+  for (const item of relevant) {
     const c = item.node;
     if (item.score >= 50) {
       const obj = toSequelObject(c);
@@ -354,7 +372,7 @@ async function fetchLatestAnnouncementForAnime(animeName) {
     }
   }
 
-  const seeds = scored.slice(0, 3).map((x) => x.node);
+  const seeds = relevant.slice(0, hasExactMatch ? 1 : 3).map((x) => x.node);
   for (const seed of seeds) {
     visited.add(seed.id);
     collectFromRelations(seed.relations?.edges, visited, announcedList, nextFetchIds, animeName);
