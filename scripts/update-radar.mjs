@@ -423,6 +423,105 @@ async function fetchDataForAnime(rawName) {
   };
 }
 
+
+const ANILIST_CALENDAR_QUERY = `
+  query ($page: Int, $start: Int, $end: Int) {
+    Page(page: $page, perPage: 50) {
+      pageInfo { hasNextPage }
+      airingSchedules(airingAt_greater: $start, airingAt_lesser: $end, sort: TIME) {
+        id
+        airingAt
+        episode
+        media {
+          id
+          isAdult
+          format
+          episodes
+          season
+          seasonYear
+          siteUrl
+          popularity
+          title { romaji english }
+          coverImage { large medium }
+        }
+      }
+    }
+  }
+`;
+
+function getMondayOfCurrentWeekUtc() {
+  const now = new Date();
+  const day = now.getUTCDay(); // 0=So, 1=Mo, ..., 6=Sa
+  const diffToMon = day === 0 ? -6 : 1 - day;
+  return new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + diffToMon, 0, 0, 0, 0));
+}
+
+async function fetchReleaseCalendar2Weeks() {
+  const mon = getMondayOfCurrentWeekUtc();
+  // Lädt aktuelle Woche (Mo-So) + nächste Woche (Mo-So) = 14 Tage
+  const startSec = Math.floor(mon.getTime() / 1000);
+  const endSec = Math.floor((mon.getTime() + 14 * 86400000) / 1000) - 1;
+  const all = [];
+
+  for (let page = 1; page <= 6; page++) {
+    let json = null;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const res = await fetch(ANILIST_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({
+            query: ANILIST_CALENDAR_QUERY,
+            variables: { page, start: startSec, end: endSec }
+          })
+        });
+        if (res.status === 429) {
+          await sleep(4000 * (attempt + 1));
+          continue;
+        }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        json = await res.json();
+        break;
+      } catch (err) {
+        if (attempt === 2) throw err;
+        await sleep(2000);
+      }
+    }
+
+    const pageData = json?.data?.Page;
+    const schedules = pageData?.airingSchedules || [];
+    for (const s of schedules) {
+      const m = s.media;
+      if (!m || m.isAdult) continue;
+      if (!["TV", "ONA", "TV_SHORT"].includes(m.format)) continue;
+      all.push({
+        scheduleId: s.id,
+        airingAt: s.airingAt,
+        episode: s.episode,
+        anilistId: m.id,
+        title: m.title?.english || m.title?.romaji || "Unbekannt",
+        titleRomaji: m.title?.romaji || "",
+        format: m.format,
+        episodes: m.episodes || null,
+        season: m.season || null,
+        seasonYear: m.seasonYear || null,
+        siteUrl: m.siteUrl || `https://anilist.co/anime/${m.id}`,
+        cover: m.coverImage?.large || m.coverImage?.medium || "",
+        popularity: m.popularity || 0
+      });
+    }
+    if (!pageData?.pageInfo?.hasNextPage) break;
+    await sleep(1200);
+  }
+
+  return {
+    updatedAt: Date.now(),
+    startSec,
+    endSec,
+    items: all
+  };
+}
+
 async function main() {
   if (!fs.existsSync(INDEX_HTML_PATH)) {
     throw new Error("index.html wurde im Hauptverzeichnis nicht gefunden.");
@@ -477,16 +576,32 @@ async function main() {
     await sleep(1600);
   }
 
+  console.log("\nLade wöchentlichen Release-Kalender (aktuelle & nächste Woche) von AniList...");
+  let releaseCalendar = null;
+  try {
+    releaseCalendar = await fetchReleaseCalendar2Weeks();
+    console.log(`Release-Kalender geladen: ${releaseCalendar.items.length} Folgen.`);
+  } catch (err) {
+    console.error("Release-Kalender Fehler (behalte ggf. alten Stand):", err.message);
+    if (fs.existsSync(OUTPUT_JSON_PATH)) {
+      try {
+        const prev = JSON.parse(fs.readFileSync(OUTPUT_JSON_PATH, "utf-8"));
+        if (prev && prev.releaseCalendar) releaseCalendar = prev.releaseCalendar;
+      } catch {}
+    }
+  }
+
   const output = {
     updatedAt: now,
     source: "github-actions",
     totalAnimes: animes.length,
     foundCount,
-    items: nextItems
+    items: nextItems,
+    releaseCalendar
   };
 
   fs.writeFileSync(OUTPUT_JSON_PATH, JSON.stringify(output, null, 2) + "\n", "utf-8");
-  console.log(`\nFertig! ${foundCount} Ankündigungen & Genres in radar-cache.json gespeichert.`);
+  console.log(`\nFertig! ${foundCount} Ankündigungen, Genres & Release-Kalender in radar-cache.json gespeichert.`);
 }
 
 main().catch((err) => {
