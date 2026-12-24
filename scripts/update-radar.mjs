@@ -419,6 +419,7 @@ async function fetchDataForAnime(rawName) {
 
   const latest = pickBestLatestAnnouncement(announcedList);
   return {
+    anilistId: scored[0].node.id || null,
     sequels: latest ? [latest] : [],
     genres
   };
@@ -550,8 +551,15 @@ const ANILIST_RECS_QUERY = `
   }
 `;
 
-async function fetchRecommendationsForTopAnimes(animes) {
+async function fetchRecommendationsForTopAnimes(animes, nextItems = {}) {
   const minRating = 5;
+  const watchedIds = new Set();
+  for (const a of animes) {
+    if ((a.status || "geschaut") !== "offen") {
+      const cached = nextItems[String(a.id)];
+      if (cached && cached.anilistId) watchedIds.add(Number(cached.anilistId));
+    }
+  }
   const eligibleSources = animes
     .filter((a) => (a.status || "geschaut") !== "offen" && (parseFloat(a.rating) || 0) >= minRating)
     .slice()
@@ -572,6 +580,8 @@ async function fetchRecommendationsForTopAnimes(animes) {
     if (!res.ok) {
       console.log("FEHLER");
     } else {
+      const mediaId = res.data?.data?.Media?.id;
+      if (mediaId) watchedIds.add(mediaId);
       const nodes = res.data?.data?.Media?.recommendations?.nodes || [];
       let added = 0;
       for (const n of nodes) {
@@ -615,11 +625,13 @@ async function fetchRecommendationsForTopAnimes(animes) {
     return (b.averageScore || 0) - (a.averageScore || 0);
   });
 
+  const filteredItems = items.filter((it) => !watchedIds.has(Number(it.anilistId)));
   return {
     updatedAt: Date.now(),
     minRating,
     sourceCount: eligibleSources.length,
-    items
+    watchedAnilistIds: Array.from(watchedIds),
+    items: filteredItems
   };
 }
 
@@ -676,6 +688,7 @@ async function main() {
     } else {
       nextItems[idKey] = {
         animeName: anime.name,
+        anilistId: res.anilistId || null,
         checkedAt: now,
         genres: res.genres,
         sequels: res.sequels
@@ -709,7 +722,7 @@ async function main() {
   console.log("\nLade personalisierte Empfehlungen (alle Animes ab Rating 5.0) von AniList...");
   let recommendations = null;
   try {
-    recommendations = await fetchRecommendationsForTopAnimes(animes);
+    recommendations = await fetchRecommendationsForTopAnimes(animes, nextItems);
     console.log(`Empfehlungen geladen: ${recommendations.items.length} Titel.`);
   } catch (err) {
     console.error("Empfehlungen Fehler (behalte ggf. alten Stand):", err.message);
