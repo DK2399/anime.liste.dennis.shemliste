@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><script type='text/javascript' nonce='AwinijcEXyCzkJ07TKJ32w==' src='https://contribution.usercontent.google.com/m_T64eVRSuSbfsiOEwzjwWwjS_3lKLPL-3vIQnp5RiRQeZfwdRrXohxADcfOF1JUXnR2viwtIficawxy8xL_AAesUiBU3i5Sj0TvWGAnjcs2Vw9H7FWs6xzHGVYP0cWyhSrxcv2jadBogpJAiyZiYy8Wd5SCQmef5v3BgQstdAKAnYstYWR5GBmhiSlJiE5HfdsD40SRzHC2HzKBdKcrTm3hYSVwbrySd7E2o0SQlA-lStBrOF_Z0xcsj7EHIEFVPjoCpqy7oRL7LvfI1cAiycrf_J7lXtemiAMQbaJBywwbZVRAG7Oes0gxMwwBOoNlJKvgkMNwQ0FwN6-0yY2OCvK8scQkYtHUIHRp7-HDCidEkmk4KVBXrbESSev3M8j9JP6hxumQca3xuD-1BHp-c6t_HXk7H74Ya57zuXLGyrY3Vgb4KNPr3OZKfbNuAIfiDV2fRNC5azcG_GNPkLuC3IvrROu0Ii670Cru_6TKEbpAu9Ny0DtbZp3fttHFEq9VJUFErQZwV81HVkgoYwMZHB1Dz5qlN6ZwhI5qtgdk0ShHSBPlnA4-No1JycPwh9m7p606JIJsJwqeX5te3yyMv4snX7BFxtD8VAOSMGQsl3XBCRt6SHRYRtVjU89iHyuJg98WOaiyX8nATl5csUjZbyAHnkYG8JH2Y6S9G_r6np9tpvuoFwqQDESQtvEeGsDBm6Qs7LfZQB-kP6agbhIbsHSuEF0JOclLL5fj2Jj1dbtL'></script>
+<html lang="de"><head><script type='text/javascript' nonce='sHtz7PecRIpMV3HxVq/LKA==' src='https://contribution.usercontent.google.com/ZEFZUP4SyOu7xAJMoWV7bWy8e7c7xNXZUVGXWbBbw1hUJ792UXGIZsavcunWTiOYWrlp6_cclvcJk-W2veZi6YVRJTM9XOnwqs4ij4in3KRW3Sc_FTpLfddW32sOXwd9Dp5qbISfVTjidhWr_O6ylkU-mLOwBQpiBTWN0OZ9mks88KhwlFKzg3EATBag_en_4fiodq_QOF4IrLeEf4fXNzmcJUEDPhx1EWlHWf-JPJHSOojJvdQbfNFuaXplgBofEdrcWzRKFQQuuwdbcqRFINTbm3IKtTrhuTzdK6Ix66G1rRIUSz6GiYvFEltExMad3mF5GieSUc7UvOrTSlGjmfxXh_V7L51YWZ-TocK9Z78mbFp7tTXusgdHpsFcdnMmV0GWFjIdvLoHDlO167eWDVTAKEoZlcE7c1U6hfl3Cpn3Ku1z0p_WI2dw1b4h66pW5A4DV-XaUOn4NnFl52UXuPuK8rAS9dkqkhn7UQKAlXmjle6iuHkYJUCNF-t3nm0I5KjswzIuWYXhvqtsfNXV3U2Z2ngvOVkn-_FZWewpm8jlGB0k1MHToQR_zsVfjeMd-m07O_z5IMuXp4wo3Q3meulEM0_kdIO7j0kjDG4MtCeN37QHPsojP1CUORcrtoXeH_rIdwW7bAJ2x7s9d9JmtNMX9QUJZZ5aDqZ-WvRDeSuCU0657T7icu56oaUW8wLGXBA729aaey2-TugdyH4ifjWses_hKbZPbqVeJaGd_bv2'></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anime &amp; Manga Liste</title>
@@ -175,6 +175,9 @@
           </button>
           <button type="button" data-view="calendar" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer border text-zinc-400 hover:text-white border-transparent">
             Kalender
+          </button>
+          <button type="button" data-view="recommendations" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer border text-zinc-400 hover:text-white border-transparent">
+            Empfehlungen
           </button>
           <button type="button" data-view="started" class="view-tab px-3 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer border text-zinc-400 hover:text-white border-transparent">
             Statistik
@@ -700,6 +703,84 @@
 
       <div id="cal-content" class="space-y-5"></div>
     </section>
+
+    <!-- ==================== EMPFEHLUNGEN (ANILIST) ==================== -->
+    <section id="recommendations-view" class="hidden space-y-5">
+      <div class="p-5 rounded-2xl bg-[#0d0d0f] border border-[#222226] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg sm:text-xl font-black text-white flex items-center gap-2">
+              <span>Empfehlungen</span>
+              <span id="rec-count-badge" class="px-2.5 py-0.5 rounded-lg text-xs font-bold bg-violet-500/15 text-violet-300 border border-violet-500/30">0</span>
+            </h2>
+            <p class="text-xs text-zinc-400 mt-0.5">Ähnliche Animes für alle deine Einträge ab 5 Punkten (via AniList) – wird täglich automatisch aktualisiert, bereits geschaute Titel werden ausgeblendet.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="rec-updated-label" class="text-[11px] text-zinc-500"></span>
+            <button id="rec-refresh-btn" type="button" onclick="loadRecommendations(true)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-violet-500 hover:bg-violet-400 text-black transition cursor-pointer">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+              <span>Aktualisieren</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          <div class="lg:col-span-2">
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Anime aus deiner Liste</label>
+            <select id="rec-source-select" onchange="onRecommendationSourceChange()" class="w-full px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-violet-500 text-xs text-white outline-none cursor-pointer">
+              <option value="auto">Alle Animes (Rating ≥ 5)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Genre</label>
+            <select id="rec-genre-select" onchange="renderRecommendations()" class="w-full px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-violet-500 text-xs text-white outline-none cursor-pointer">
+              <option value="all">Alle Genres</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Sortierung</label>
+            <select id="rec-sort-select" onchange="renderRecommendations()" class="w-full px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-violet-500 text-xs text-white outline-none cursor-pointer">
+              <option value="match">Beste Übereinstimmung</option>
+              <option value="score">Höchster AniList-Score</option>
+              <option value="year">Neuestes Jahr</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-wider text-zinc-500 mb-1">Mindest-Score</label>
+            <select id="rec-minscore-select" onchange="renderRecommendations()" class="w-full px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-violet-500 text-xs text-white outline-none cursor-pointer">
+              <option value="0">Alle Scores</option>
+              <option value="70">Ab 70%</option>
+              <option value="75">Ab 75%</option>
+              <option value="80">Ab 80%</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="relative flex-1 min-w-[200px]">
+            <input id="rec-search-input" type="text" oninput="renderRecommendations()" placeholder="Suche nach Titel, Genre oder ähnlichem Anime..." class="w-full px-3 py-2 rounded-xl bg-black border border-[#222226] focus:border-violet-500 text-xs text-white placeholder-zinc-600 outline-none">
+          </div>
+          <button type="button" onclick="resetRecommendationFilters()" class="px-3 py-2 rounded-xl text-xs font-bold bg-black hover:bg-zinc-900 text-zinc-400 hover:text-white border border-[#222226] transition cursor-pointer">
+            Filter zurücksetzen
+          </button>
+        </div>
+
+        <!-- Progress Bar (nur während des Ladens sichtbar) -->
+        <div id="rec-progress-wrap" class="hidden space-y-1.5">
+          <div class="flex items-center justify-between text-[11px] font-semibold text-violet-300">
+            <span id="rec-progress-text">Suche Empfehlungen auf AniList...</span>
+            <span id="rec-progress-pct">0%</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-black overflow-hidden border border-[#222226]">
+            <div id="rec-progress-bar" class="h-full bg-violet-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recommendations Grid -->
+      <div id="rec-content" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+    </section>
     </main>
 
     <!-- ==================== ANGEHEFTETE NEUANKÜNDIGUNGEN-SIDEBAR (RECHTS) ==================== -->
@@ -1161,7 +1242,7 @@
     // 1. INITIALE DATEN (DEINE 60 ANIMES INKL. ALLER COVER)
     // =========================================================================
     /* __INITIAL_DATA_START__ */
-    const DATA_EXPORT_VERSION = 1798124186732;
+    const DATA_EXPORT_VERSION = 1798126450939;
     const INITIAL_WATCHLIST = [61,62,63,64];
     const INITIAL_SEQUEL_CACHE = {"1":{"checkedAt":1798075712607,"sequels":[{"anilistId":203651,"title":"Code Geass: Hoshi Oi no Aspal","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/203651","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203651-FhjuDfAm2Ziw.jpg"}],"genres":["Action","Drama","Mecha","Sci-Fi","Thriller"]},"2":{"checkedAt":1798075712607,"sequels":[{"anilistId":209827,"title":"[Oshi no Ko] Final Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/209827","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209827-uHqVlWylCpTT.jpg"}],"genres":["Drama","Mystery","Psychological","Supernatural"]},"3":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Supernatural"]},"4":{"checkedAt":1798075712607,"sequels":[],"genres":["Drama","Psychological","Sci-Fi","Thriller"]},"5":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Mystery","Supernatural"]},"6":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Drama","Horror","Supernatural"]},"7":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Comedy","Mystery","Supernatural"]},"8":{"checkedAt":1798075712607,"sequels":[{"anilistId":219904,"title":"Re:Zero kara Hajimeru Isekai Seikatsu 5th Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/219904","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219904-DQOTtKhwpB8S.jpg"}],"genres":["Action","Adventure","Drama","Fantasy","Psychological","Romance","Thriller"]},"9":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Fantasy","Supernatural"]},"10":{"checkedAt":1798075712607,"sequels":[],"genres":["Drama","Horror","Mystery","Psychological","Thriller"]},"11":{"checkedAt":1798075712607,"sequels":[{"anilistId":218099,"title":"Dr.STONE: TERRAFORMING","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/218099","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218099-D8t4YUt0Jonv.jpg"}],"genres":["Action","Adventure","Comedy","Sci-Fi"]},"12":{"checkedAt":1798075712607,"sequels":[{"anilistId":205081,"title":"Kaguya-sama wa Kokurasetai: Kanketsu-hen","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/205081","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205081-h34dlv9iprh6.png"}],"genres":["Comedy","Psychological","Romance","Slice of Life"]},"13":{"checkedAt":1798075712607,"sequels":[{"anilistId":213477,"title":"Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 5th Season 2-nensei-hen Ni Gakki - Zenhan","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213477","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213477-PtHVy5u7YFSk.jpg"}],"genres":["Drama","Psychological"]},"14":{"checkedAt":1798075712607,"sequels":[{"anilistId":217331,"title":"Tensei Shitara Slime Datta Ken 4th Season Part 3 & Part 4","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":7,"day":null},"siteUrl":"https://anilist.co/anime/217331","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217331-LZ8mcnvlfZKd.jpg"}],"genres":["Action","Adventure","Comedy","Fantasy"]},"15":{"checkedAt":1798075712607,"sequels":[],"genres":["Drama","Mystery","Psychological","Thriller"]},"16":{"checkedAt":1798075712607,"sequels":[{"anilistId":213702,"title":"Witch Hat Atelier Season 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213702","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213702-vCWQFcAfDF8c.jpg"}],"genres":["Adventure","Drama","Fantasy"]},"17":{"checkedAt":1798075712607,"sequels":[{"anilistId":215855,"title":"ONE PIECE FILM: GOD VALLEY","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":8,"day":6},"siteUrl":"https://anilist.co/anime/215855","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215855-7eNLZc0JZZZb.jpg"}],"genres":["Action","Adventure","Comedy","Drama","Fantasy"]},"18":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Ecchi","Romance","Slice of Life"]},"19":{"checkedAt":1798075712607,"sequels":[{"anilistId":174871,"title":"Haikyuu!!: VS Chiisana Kyojin","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":"SPRING","seasonYear":2027,"startDate":{"year":2027,"month":6,"day":4},"siteUrl":"https://anilist.co/anime/174871","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174871-P6gzt4IJ4sFd.jpg"}],"genres":["Comedy","Drama","Sports"]},"20":{"checkedAt":1798075712607,"sequels":[{"anilistId":199404,"title":"BLUE LOCK NEO EGOIST LEAGUE","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/199404","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199404-zpQfeRq7AftA.jpg"}],"genres":["Action","Drama","Sports"]},"21":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Fantasy","Mystery"]},"22":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Horror","Supernatural"]},"23":{"checkedAt":1798075712607,"sequels":[{"anilistId":204429,"title":"Chainsaw Man: Shikaku-hen","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/204429","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204429-9scYA2ab3Zz3.jpg"}],"genres":["Action","Drama","Horror","Supernatural"]},"24":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy"]},"25":{"checkedAt":1798075712607,"sequels":[{"anilistId":209895,"title":"Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"FALL","seasonYear":2027,"startDate":{"year":2027,"month":10,"day":null},"siteUrl":"https://anilist.co/anime/209895","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209895-vTRv4YqkdAbX.jpg"}],"genres":["Action","Drama","Supernatural"]},"26":{"checkedAt":1798075712607,"sequels":[{"anilistId":171952,"title":"The Eminence in Shadow: Lost Echoes","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":"SPRING","seasonYear":2027,"startDate":{"year":2027,"month":5,"day":null},"siteUrl":"https://anilist.co/anime/171952","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171952-BJFSnfUfmlc0.png"}],"genres":["Action","Comedy","Fantasy"]},"27":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Horror","Mystery","Psychological","Supernatural"]},"28":{"checkedAt":1798075712607,"sequels":[{"anilistId":217434,"title":"Mushoku Tensei III: Isekai Ittara Honki Dasu Part 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/217434","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217434-xqZNBp5U3hgY.jpg"}],"genres":["Adventure","Drama","Ecchi","Fantasy"]},"29":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"30":{"checkedAt":1798075712607,"sequels":[{"anilistId":209939,"title":"Sousou no Frieren 3rd Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"FALL","seasonYear":2027,"startDate":{"year":2027,"month":10,"day":null},"siteUrl":"https://anilist.co/anime/209939","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209939-g2Njkml1rheG.jpg"}],"genres":["Adventure","Drama","Fantasy"]},"31":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Mystery","Supernatural"]},"32":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy"]},"33":{"checkedAt":1798075712607,"sequels":[{"anilistId":219714,"title":"SPY x FAMILY Season 4","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"FALL","seasonYear":2027,"startDate":{"year":2027,"month":10,"day":null},"siteUrl":"https://anilist.co/anime/219714","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219714-1qmlRk0eU1tb.jpg"}],"genres":["Action","Comedy","Slice of Life","Supernatural"]},"34":{"checkedAt":1798075712607,"sequels":[{"anilistId":156631,"title":"Sword Art Online: Integral Domain","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2028,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/156631","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx156631-4Qsjbjpx8kE7.jpg"}],"genres":["Action","Adventure","Fantasy","Romance"]},"35":{"checkedAt":1798075712607,"sequels":[{"anilistId":213846,"title":"Solo Leveling: Beyond the System","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213846","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213846-M5s9a58Vng7Q.png"}],"genres":["Action","Adventure","Fantasy"]},"36":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Romance"]},"37":{"checkedAt":1798075712607,"sequels":[{"anilistId":198966,"title":"DAN DA DAN Season 3","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"SUMMER","seasonYear":2027,"startDate":{"year":2027,"month":7,"day":null},"siteUrl":"https://anilist.co/anime/198966","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198966-dcwU6MBGgbwH.png"}],"genres":["Action","Comedy","Drama","Romance","Sci-Fi","Supernatural"]},"38":{"checkedAt":1798075712607,"sequels":[{"anilistId":204747,"title":"One Punch Man Season 3 Part 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"WINTER","seasonYear":2027,"startDate":{"year":2027,"month":1,"day":9},"siteUrl":"https://anilist.co/anime/204747","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png"}],"genres":["Action","Comedy","Sci-Fi","Supernatural"]},"39":{"checkedAt":1798075712607,"sequels":[],"genres":["Romance","Slice of Life"]},"40":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Romance","Slice of Life"]},"41":{"checkedAt":1798075712607,"sequels":[{"anilistId":181641,"title":"Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/181641","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181641-4BnzXGnA7CJL.jpg"}],"genres":["Comedy","Romance","Slice of Life"]},"42":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Slice of Life","Supernatural"]},"43":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Slice of Life","Supernatural"]},"44":{"checkedAt":1798075712607,"sequels":[{"anilistId":204362,"title":"Kaijuu 8-gou: Kanketsu-hen","status":"NOT_YET_RELEASED","format":"MOVIE","episodes":1,"season":null,"seasonYear":null,"startDate":{"year":2027,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/204362","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204362-LapbhALZUGsR.jpg"}],"genres":["Action","Sci-Fi"]},"45":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Drama","Fantasy","Supernatural"]},"46":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Drama"]},"47":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"48":{"checkedAt":1798075712607,"sequels":[{"anilistId":177704,"title":"MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":"WINTER","seasonYear":2027,"startDate":{"year":2027,"month":1,"day":10},"siteUrl":"https://anilist.co/anime/177704","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png"}],"genres":["Action","Comedy","Fantasy"]},"49":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Drama","Music","Sci-Fi","Thriller"]},"50":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"51":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy","Music"]},"52":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Fantasy"]},"53":{"checkedAt":1798075712607,"sequels":[{"anilistId":218835,"title":"Kimi to Boku no Saigo no Senjou, Arui wa Sekai ga Hajimaru Seisen Season III","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/218835","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218835-V5kpcX5a8Qzi.jpg"}],"genres":["Action","Fantasy","Romance"]},"54":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Supernatural"]},"55":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Ecchi","Romance","Slice of Life"]},"56":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Comedy","Fantasy"]},"57":{"checkedAt":1798075712607,"sequels":[],"genres":["Action","Adventure","Comedy","Ecchi","Supernatural"]},"58":{"checkedAt":1798075712607,"sequels":[],"genres":[]},"59":{"checkedAt":1798075712607,"sequels":[{"anilistId":213581,"title":"Kanojo, Okarishimasu 6th Season","status":"NOT_YET_RELEASED","format":"TV","episodes":null,"season":null,"seasonYear":null,"startDate":{"year":null,"month":null,"day":null},"siteUrl":"https://anilist.co/anime/213581","cover":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213581-sywAYAYI7lVU.jpg"}],"genres":["Comedy","Drama","Romance"]},"60":{"checkedAt":1798075712607,"sequels":[],"genres":["Comedy","Ecchi","Sports"]}};
     const INITIAL_HIDDEN_SEQUELS = [];
@@ -1481,7 +1562,8 @@
       const isStartedView = activeMediaView === "started";
       const isWatchlistView = activeMediaView === "watchlist";
       const isCalendarView = activeMediaView === "calendar";
-      const isSpecialView = isStartedView || isWatchlistView || isCalendarView;
+      const isRecView = activeMediaView === "recommendations";
+      const isSpecialView = isStartedView || isWatchlistView || isCalendarView || isRecView;
       document.getElementById("stats-bar")?.classList.toggle("hidden", isSpecialView);
       document.getElementById("controls-bar")?.classList.toggle("hidden", isSpecialView);
       document.getElementById("anime-grid")?.classList.toggle("hidden", isSpecialView);
@@ -1489,6 +1571,7 @@
       document.getElementById("started-view")?.classList.toggle("hidden", !isStartedView);
       document.getElementById("watchlist-view")?.classList.toggle("hidden", !isWatchlistView);
       document.getElementById("calendar-view")?.classList.toggle("hidden", !isCalendarView);
+      document.getElementById("recommendations-view")?.classList.toggle("hidden", !isRecView);
 
       if (activeMediaView === "anime") {
         titleEl.textContent = "Anime Liste";
@@ -1505,6 +1588,9 @@
         addBtnLabel.textContent = "Hinzufügen";
       } else if (activeMediaView === "calendar") {
         titleEl.textContent = "Release-Kalender";
+        addBtnLabel.textContent = "Hinzufügen";
+      } else if (activeMediaView === "recommendations") {
+        titleEl.textContent = "Empfehlungen";
         addBtnLabel.textContent = "Hinzufügen";
       } else if (activeMediaView === "started") {
         titleEl.textContent = "Statistik";
@@ -1526,6 +1612,8 @@
             btn.classList.add("bg-fuchsia-500/20", "text-fuchsia-300", "border-fuchsia-500/50");
           } else if (v === "watchlist") {
             btn.classList.add("bg-cyan-500/20", "text-cyan-300", "border-cyan-500/50");
+          } else if (v === "recommendations") {
+            btn.classList.add("bg-violet-500/20", "text-violet-300", "border-violet-500/50");
           } else if (v === "started") {
             btn.classList.add("bg-emerald-500/20", "text-emerald-300", "border-emerald-500/50");
           } else {
@@ -1588,7 +1676,7 @@
     let isDragRankUserEnabled = localStorage.getItem("anime_drag_rank_enabled") === "true";
 
     function canDragRankContext() {
-      if (activeMediaView === "started" || activeMediaView === "watchlist" || activeMediaView === "calendar") return false;
+      if (activeMediaView === "started" || activeMediaView === "watchlist" || activeMediaView === "calendar" || activeMediaView === "recommendations") return false;
       const query = document.getElementById("search-input")?.value.trim() || "";
       const sortBy = document.getElementById("sort-by")?.value || "rank-asc";
       return sortBy === "rank-asc" && activeStatusFilter === "all" && activeGenreFilter === "all" && query === "";
@@ -1699,6 +1787,11 @@
       }
       if (activeMediaView === "calendar") {
         loadReleaseCalendar(false);
+        return;
+      }
+      if (activeMediaView === "recommendations") {
+        populateRecommendationSourceSelect();
+        loadRecommendations(false);
         return;
       }
       const grid = document.getElementById("anime-grid");
@@ -3868,6 +3961,12 @@
             loadReleaseCalendar(false);
           }
         }
+        if (payload.recommendations && Array.isArray(payload.recommendations.items)) {
+          serverRecommendations = payload.recommendations;
+          if (activeMediaView === "recommendations") {
+            loadRecommendations(false);
+          }
+        }
         const updatedAt = Number(payload.updatedAt || 0);
         if (updatedAt <= 0 || Object.keys(payload.items).length === 0) {
           return false;
@@ -5501,6 +5600,394 @@
       if (tokenEl) tokenEl.value = "";
       setGitHubSyncStatus("Status: Getrennt (lokaler Speicher aktiv)");
       showToast("GitHub Auto-Sync getrennt.", "info");
+    };
+
+  
+    // ==================== ANILIST EMPFEHLUNGEN TAB ====================
+    const REC_CACHE_KEY = "anime_recommendations_cache_v1";
+    const REC_DISMISSED_KEY = "anime_recommendations_dismissed_v1";
+    let serverRecommendations = null;
+    let recItems = [];
+    let recUpdatedAt = 0;
+    let recLoading = false;
+    let recCurrentSourceKey = "auto";
+
+    function getDismissedRecIds() {
+      try {
+        const arr = JSON.parse(localStorage.getItem(REC_DISMISSED_KEY) || "[]");
+        return new Set(Array.isArray(arr) ? arr : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function populateRecommendationSourceSelect() {
+      const sel = document.getElementById("rec-source-select");
+      if (!sel) return;
+      const prev = sel.value || "auto";
+      const animes = animeList
+        .filter(a => normalizeMediaType(a) === "anime")
+        .slice()
+        .sort((a, b) => (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0) || (a.id - b.id));
+
+      const countEligible = animes.filter(a => a.status !== "offen" && (parseFloat(a.rating) || 0) >= 5).length;
+      sel.innerHTML = `<option value="auto">Alle Animes ab Rating 5 (${countEligible})</option>` +
+        animes.map(a => {
+          const r = a.rating ? ` (${a.rating}/10)` : "";
+          return `<option value="${a.id}">${escapeHtml(a.name)}${r}</option>`;
+        }).join("");
+
+      if ([...sel.options].some(o => o.value === prev)) {
+        sel.value = prev;
+      } else {
+        sel.value = "auto";
+      }
+    }
+
+    window.onRecommendationSourceChange = function() {
+      const sel = document.getElementById("rec-source-select");
+      recCurrentSourceKey = sel ? sel.value : "auto";
+      loadRecommendations(false);
+    };
+
+    function setRecProgress(visible, text = "", pct = 0) {
+      const wrap = document.getElementById("rec-progress-wrap");
+      const txt = document.getElementById("rec-progress-text");
+      const pctEl = document.getElementById("rec-progress-pct");
+      const bar = document.getElementById("rec-progress-bar");
+      if (wrap) wrap.classList.toggle("hidden", !visible);
+      if (txt && text) txt.textContent = text;
+      if (pctEl) pctEl.textContent = `${Math.round(pct)}%`;
+      if (bar) bar.style.width = `${Math.round(pct)}%`;
+    }
+
+    async function fetchAniListRecsForTitle(searchTitle, perPage = 10) {
+      const cleanSearch = String(searchTitle || "").includes(",")
+        ? String(searchTitle).split(",")[0].trim()
+        : String(searchTitle || "").trim();
+      if (!cleanSearch) return [];
+
+      const query = `
+        query ($search: String, $perPage: Int) {
+          Media(search: $search, type: ANIME, sort: [SEARCH_MATCH, POPULARITY_DESC]) {
+            id
+            title { english romaji }
+            recommendations(sort: RATING_DESC, perPage: $perPage) {
+              nodes {
+                rating
+                mediaRecommendation {
+                  id
+                  isAdult
+                  format
+                  episodes
+                  seasonYear
+                  averageScore
+                  genres
+                  siteUrl
+                  title { english romaji }
+                  coverImage { large medium }
+                }
+              }
+            }
+          }
+        }
+      `;
+
+      const res = await fetch("https://graphql.anilist.co", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ query, variables: { search: cleanSearch, perPage } })
+      });
+      if (!res.ok) return [];
+      const json = await res.json();
+      const nodes = json?.data?.Media?.recommendations?.nodes || [];
+      return nodes
+        .filter(n => n && n.mediaRecommendation && !n.mediaRecommendation.isAdult)
+        .map(n => ({
+          recRating: Number(n.rating || 0),
+          media: n.mediaRecommendation
+        }));
+    }
+
+    window.loadRecommendations = async function(forceRefresh = false) {
+      const sel = document.getElementById("rec-source-select");
+      const sourceKey = sel ? sel.value : "auto";
+      recCurrentSourceKey = sourceKey;
+
+      // 1. Zuerst täglichen GitHub-Actions-Cache nutzen (sofort für "Alle" und für jeden gecachten Einzel-Anime)
+      if (!forceRefresh && serverRecommendations && Array.isArray(serverRecommendations.items) && serverRecommendations.items.length > 0) {
+        if (sourceKey === "auto") {
+          recItems = serverRecommendations.items;
+          recUpdatedAt = Number(serverRecommendations.updatedAt || Date.now());
+          updateRecGenreOptions();
+          renderRecommendations();
+          return;
+        } else {
+          const srcObj = animeList.find(a => String(a.id) === String(sourceKey));
+          const matchedFromServer = serverRecommendations.items.filter(item => {
+            if (Array.isArray(item.basedOnIds) && item.basedOnIds.map(String).includes(String(sourceKey))) return true;
+            if (srcObj && Array.isArray(item.basedOn) && item.basedOn.includes(srcObj.name)) return true;
+            return false;
+          });
+          if (matchedFromServer.length > 0) {
+            recItems = matchedFromServer;
+            recUpdatedAt = Number(serverRecommendations.updatedAt || Date.now());
+            updateRecGenreOptions();
+            renderRecommendations();
+            return;
+          }
+        }
+      }
+
+      // 2. Lokalen Browser-Cache prüfen (24 Stunden gültig)
+      if (!forceRefresh) {
+        try {
+          const allCache = JSON.parse(localStorage.getItem(REC_CACHE_KEY) || "{}");
+          const entry = allCache[sourceKey];
+          if (entry && Array.isArray(entry.items) && (Date.now() - Number(entry.updatedAt || 0)) < 24 * 3600 * 1000) {
+            recItems = entry.items;
+            recUpdatedAt = entry.updatedAt;
+            updateRecGenreOptions();
+            renderRecommendations();
+            return;
+          }
+        } catch {}
+      }
+
+      if (recLoading) return;
+      recLoading = true;
+      const btn = document.getElementById("rec-refresh-btn");
+      if (btn) btn.disabled = true;
+
+      let sources = [];
+      if (sourceKey === "auto") {
+        sources = animeList
+          .filter(a => normalizeMediaType(a) === "anime" && a.status !== "offen" && (parseFloat(a.rating) || 0) >= 5)
+          .slice()
+          .sort((a, b) => (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0) || (a.id - b.id));
+      } else {
+        const found = animeList.find(a => String(a.id) === String(sourceKey));
+        if (found) sources = [found];
+      }
+
+      if (sources.length === 0) {
+        recItems = [];
+        recLoading = false;
+        if (btn) btn.disabled = false;
+        setRecProgress(false);
+        renderRecommendations();
+        return;
+      }
+
+      setRecProgress(true, `Lade Empfehlungen für ${sources.length} ${sources.length === 1 ? "Anime" : "Animes"}...`, 5);
+      const map = new Map();
+
+      try {
+        for (let i = 0; i < sources.length; i++) {
+          const src = sources[i];
+          setRecProgress(true, `Prüfe Empfehlungen zu "${src.name}" (${i + 1}/${sources.length})...`, ((i + 0.5) / sources.length) * 100);
+          const perPage = sources.length === 1 ? 18 : 10;
+          const recs = await fetchAniListRecsForTitle(src.name, perPage).catch(() => []);
+
+          for (const r of recs) {
+            const m = r.media;
+            if (!m || !m.id) continue;
+            const titleEn = m.title?.english || m.title?.romaji || "Unbekannt";
+            const titleRo = m.title?.romaji || "";
+            if (!map.has(m.id)) {
+              map.set(m.id, {
+                anilistId: m.id,
+                title: titleEn,
+                titleRomaji: titleRo,
+                cover: m.coverImage?.large || m.coverImage?.medium || "",
+                format: m.format || "TV",
+                episodes: m.episodes || null,
+                seasonYear: m.seasonYear || null,
+                averageScore: m.averageScore || null,
+                genres: Array.isArray(m.genres) ? m.genres : [],
+                siteUrl: m.siteUrl || `https://anilist.co/anime/${m.id}`,
+                basedOn: [src.name],
+                recVotes: Math.max(1, r.recRating)
+              });
+            } else {
+              const existing = map.get(m.id);
+              if (!existing.basedOn.includes(src.name)) {
+                existing.basedOn.push(src.name);
+              }
+              existing.recVotes += Math.max(1, r.recRating);
+            }
+          }
+
+          if (i < sources.length - 1) {
+            await new Promise(resolve => setTimeout(resolve, 650));
+          }
+        }
+
+        const aggregated = Array.from(map.values()).sort((a, b) => {
+          if (b.basedOn.length !== a.basedOn.length) return b.basedOn.length - a.basedOn.length;
+          if (b.recVotes !== a.recVotes) return b.recVotes - a.recVotes;
+          return (b.averageScore || 0) - (a.averageScore || 0);
+        });
+
+        recItems = aggregated;
+        recUpdatedAt = Date.now();
+        try {
+          const allCache = JSON.parse(localStorage.getItem(REC_CACHE_KEY) || "{}");
+          allCache[sourceKey] = { updatedAt: recUpdatedAt, items: recItems };
+          localStorage.setItem(REC_CACHE_KEY, JSON.stringify(allCache));
+        } catch {}
+      } finally {
+        recLoading = false;
+        if (btn) btn.disabled = false;
+        setRecProgress(false);
+        updateRecGenreOptions();
+        renderRecommendations();
+      }
+    };
+
+    function updateRecGenreOptions() {
+      const sel = document.getElementById("rec-genre-select");
+      if (!sel) return;
+      const prev = sel.value || "all";
+      const genreSet = new Set();
+      recItems.forEach(item => (item.genres || []).forEach(g => genreSet.add(g)));
+      const genres = Array.from(genreSet).sort();
+      sel.innerHTML = `<option value="all">Alle Genres (${genres.length})</option>` +
+        genres.map(g => `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`).join("");
+      sel.value = genres.includes(prev) ? prev : "all";
+    }
+
+    window.dismissRecommendation = function(anilistId) {
+      const set = getDismissedRecIds();
+      set.add(anilistId);
+      try { localStorage.setItem(REC_DISMISSED_KEY, JSON.stringify(Array.from(set))); } catch {}
+      renderRecommendations();
+    };
+
+    window.addRecommendationToWatchlist = function(title, cover) {
+      addCalendarAnimeToWatchlist(title, cover);
+      renderRecommendations();
+    };
+
+    window.resetRecommendationFilters = function() {
+      const src = document.getElementById("rec-source-select");
+      const gen = document.getElementById("rec-genre-select");
+      const srt = document.getElementById("rec-sort-select");
+      const msc = document.getElementById("rec-minscore-select");
+      const q = document.getElementById("rec-search-input");
+      const sourceChanged = src && src.value !== "auto";
+      if (src) src.value = "auto";
+      if (gen) gen.value = "all";
+      if (srt) srt.value = "match";
+      if (msc) msc.value = "0";
+      if (q) q.value = "";
+      if (sourceChanged) {
+        onRecommendationSourceChange();
+      } else {
+        renderRecommendations();
+      }
+    };
+
+    window.renderRecommendations = function() {
+      const container = document.getElementById("rec-content");
+      const countBadge = document.getElementById("rec-count-badge");
+      const updatedEl = document.getElementById("rec-updated-label");
+      if (!container) return;
+
+      if (updatedEl && recUpdatedAt) {
+        const d = new Date(recUpdatedAt);
+        updatedEl.textContent = `Stand: ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")} Uhr`;
+      }
+
+      const genreFilter = document.getElementById("rec-genre-select")?.value || "all";
+      const sortBy = document.getElementById("rec-sort-select")?.value || "match";
+      const minScore = parseInt(document.getElementById("rec-minscore-select")?.value || "0", 10) || 0;
+      const q = (document.getElementById("rec-search-input")?.value || "").trim().toLowerCase();
+      const dismissed = getDismissedRecIds();
+
+      const filtered = recItems.filter(item => {
+        if (dismissed.has(item.anilistId)) return false;
+        // Bereits geschaute / in der Liste vorhandene Animes ausblenden (außer sie sind nur auf der Watchlist)
+        const local = matchLocalAnime(item.title, item.titleRomaji);
+        if (local && !watchlist.includes(local.id)) return false;
+        if (genreFilter !== "all" && !(item.genres || []).includes(genreFilter)) return false;
+        if (minScore > 0 && (item.averageScore || 0) < minScore) return false;
+        if (q) {
+          const hay = `${item.title} ${item.titleRomaji} ${(item.basedOn || []).join(" ")} ${(item.genres || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sortBy === "score") {
+        filtered.sort((a, b) => (b.averageScore || 0) - (a.averageScore || 0) || (b.recVotes || 0) - (a.recVotes || 0));
+      } else if (sortBy === "year") {
+        filtered.sort((a, b) => (b.seasonYear || 0) - (a.seasonYear || 0) || (b.averageScore || 0) - (a.averageScore || 0));
+      } else {
+        filtered.sort((a, b) => ((b.basedOn || []).length - (a.basedOn || []).length) || ((b.recVotes || 0) - (a.recVotes || 0)) || ((b.averageScore || 0) - (a.averageScore || 0)));
+      }
+
+      if (countBadge) countBadge.textContent = String(filtered.length);
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="col-span-full p-10 rounded-2xl bg-[#0d0d0f] border border-[#222226] text-center text-xs text-zinc-400">
+          ${recLoading ? "Lade Empfehlungen von AniList..." : "Keine passenden Empfehlungen gefunden. Klicke oben auf <b>Aktualisieren</b> oder ändere den Filter."}
+        </div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const local = matchLocalAnime(item.title, item.titleRomaji);
+        const onWatchlist = local && watchlist.includes(local.id);
+        const safeTitleAttr = escapeHtml(item.title).replace(/'/g, "\'");
+        const safeCoverAttr = escapeHtml(item.cover || "").replace(/'/g, "\'");
+        const metaParts = [
+          item.format || "TV",
+          item.episodes ? `${item.episodes} Ep.` : null,
+          item.seasonYear || null
+        ].filter(Boolean).join(" • ");
+
+        const basedOnText = (item.basedOn || []).slice(0, 2).join(", ") + ((item.basedOn || []).length > 2 ? ` +${item.basedOn.length - 2}` : "");
+        const genresHtml = (item.genres || []).slice(0, 3).map(g =>
+          `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-semibold bg-black text-zinc-400 border border-[#222226]">${escapeHtml(g)}</span>`
+        ).join("");
+
+        return `
+          <div class="group rounded-2xl bg-[#0d0d0f] border border-[#222226] hover:border-violet-500/50 overflow-hidden flex flex-col transition">
+            <div class="flex gap-3 p-3.5">
+              <div class="w-20 h-28 rounded-xl overflow-hidden bg-black border border-[#222226] shrink-0 relative">
+                ${item.cover ? `<img src="${escapeHtml(item.cover)}" alt="${escapeHtml(item.title)}" class="w-full h-full object-cover object-top" loading="lazy">` : ""}
+                ${item.averageScore ? `<span class="absolute top-1 left-1 px-1.5 py-0.5 rounded-md text-[10px] font-black bg-black/85 text-amber-300 border border-amber-500/40">★ ${item.averageScore}%</span>` : ""}
+              </div>
+              <div class="min-w-0 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-start justify-between gap-1">
+                    <h3 class="text-xs sm:text-sm font-extrabold text-white line-clamp-2 leading-snug">${escapeHtml(item.title)}</h3>
+                    <button type="button" onclick="dismissRecommendation(${item.anilistId})" title="Ausblenden" class="p-1 rounded-lg text-zinc-600 hover:text-zinc-300 hover:bg-black transition cursor-pointer shrink-0">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                  </div>
+                  <div class="text-[11px] text-zinc-500 mt-1">${escapeHtml(metaParts)}</div>
+                  <div class="flex flex-wrap gap-1 mt-2">${genresHtml}</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-3.5 pb-3.5 mt-auto space-y-2.5">
+              <div class="px-2.5 py-1.5 rounded-xl bg-violet-500/10 border border-violet-500/25 text-[11px] text-violet-200 truncate" title="Ähnlich wie: ${escapeHtml((item.basedOn || []).join(', '))}">
+                <span class="text-violet-400 font-bold">Ähnlich wie:</span> ${escapeHtml(basedOnText)}
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                ${onWatchlist
+                  ? `<button type="button" onclick="openDetailModal(${local.id})" class="flex-1 py-1.5 px-2.5 rounded-xl text-[11px] font-bold bg-sky-500/15 text-sky-300 border border-sky-500/35 hover:bg-sky-500/25 transition cursor-pointer">★ Auf Watchlist</button>`
+                  : `<button type="button" onclick="addRecommendationToWatchlist('${safeTitleAttr}', '${safeCoverAttr}')" class="flex-1 py-1.5 px-2.5 rounded-xl text-[11px] font-bold bg-white hover:bg-zinc-200 text-black transition cursor-pointer">+ Auf Watchlist</button>`
+                }
+                <a href="${escapeHtml(item.siteUrl)}" target="_blank" rel="noopener noreferrer" class="py-1.5 px-2.5 rounded-xl text-[11px] font-bold bg-black hover:bg-zinc-900 text-zinc-300 border border-[#222226] transition">AniList ↗</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
     };
 
   </script>
