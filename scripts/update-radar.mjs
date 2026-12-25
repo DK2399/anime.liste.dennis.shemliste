@@ -635,6 +635,109 @@ async function fetchRecommendationsForTopAnimes(animes, nextItems = {}) {
   };
 }
 
+
+const ANILIST_MANGA_QUERY = `
+  query ($search: String) {
+    Media(search: $search, type: MANGA, sort: [SEARCH_MATCH, POPULARITY_DESC]) {
+      id
+      volumes
+      chapters
+      status
+      genres
+      coverImage { large medium }
+      title { english romaji native }
+    }
+  }
+`;
+
+async function fetchMangaDexVolumeCount(title) {
+  try {
+    const searchUrl = `https://api.mangadex.org/manga?title=${encodeURIComponent(title)}&limit=5&order[relevance]=desc`;
+    const res = await fetch(searchUrl, {
+      headers: { "Accept": "application/json", "User-Agent": "AnimeMangaListeBot/1.0" }
+    });
+    if (!res.ok) return 0;
+    const json = await res.json();
+    const list = Array.isArray(json?.data) ? json.data : [];
+    if (list.length === 0) return 0;
+
+    const target = title.toLowerCase().replace(/[^a-z0-9]/g, "");
+    let best = list[0];
+    for (const m of list) {
+      const titles = Object.values(m?.attributes?.title || {});
+      if (titles.some(t => String(t).toLowerCase().replace(/[^a-z0-9]/g, "") === target)) {
+        best = m;
+        break;
+      }
+    }
+
+    let maxVol = parseInt(best?.attributes?.lastVolume, 10) || 0;
+    const aggUrl = `https://api.mangadex.org/manga/${best.id}/aggregate`;
+    const aggRes = await fetch(aggUrl, {
+      headers: { "Accept": "application/json", "User-Agent": "AnimeMangaListeBot/1.0" }
+    });
+    if (aggRes.ok) {
+      const aggJson = await aggRes.json();
+      const volsObj = aggJson?.volumes || {};
+      for (const k of Object.keys(volsObj)) {
+        const n = Math.floor(Number(k));
+        if (Number.isFinite(n) && n > maxVol && n <= 300) {
+          maxVol = n;
+        }
+      }
+    }
+    return maxVol;
+  } catch (err) {
+    console.warn(`MangaDex Fallback Fehler für "${title}":`, err.message);
+    return 0;
+  }
+}
+
+async function fetchDataForManga(mangaName) {
+  const cleanTitle = String(mangaName || "").split(",")[0].trim();
+  let anilistId = null;
+  let totalVolumes = 0;
+  let chapters = 0;
+  let status = "";
+  let genres = [];
+  let cover = "";
+  let source = "anilist";
+
+  try {
+    const res = await fetch(ANILIST_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({ query: ANILIST_MANGA_QUERY, variables: { search: cleanTitle } })
+    });
+    if (res.ok) {
+      const json = await res.json();
+      const media = json?.data?.Media;
+      if (media) {
+        anilistId = media.id || null;
+        totalVolumes = parseInt(media.volumes, 10) || 0;
+        chapters = parseInt(media.chapters, 10) || 0;
+        status = media.status || "";
+        genres = Array.isArray(media.genres) ? media.genres : [];
+        cover = media.coverImage?.large || media.coverImage?.medium || "";
+      }
+    }
+  } catch (err) {
+    console.warn(`AniList Manga Fehler für "${cleanTitle}":`, err.message);
+  }
+
+  // Bei laufenden Mangas (z. B. One Piece) liefert AniList volumes=null -> MangaDex Fallback
+  if (totalVolumes === 0) {
+    const mdVols = await fetchMangaDexVolumeCount(cleanTitle);
+    if (mdVols > 0) {
+      totalVolumes = mdVols;
+      source = "anilist+mangadex";
+    }
+  }
+
+  if (!anilistId && totalVolumes === 0) return null;
+  return { anilistId, totalVolumes, chapters, status, genres, cover, source };
+}
+
 async function main() {
   let allItems = null;
   if (fs.existsSync(ANIME_DATA_JSON_PATH)) {
@@ -664,11 +767,15 @@ async function main() {
   const animes = allItems.filter((item) => (item.mediaType || "anime") === "anime");
   console.log(`Starte AniList-Scan (Fortsetzungen + Genres) für ${animes.length} Animes...`);
 
+  const mangas = allItems.filter((item) => (item.mediaType || "anime") === "manga");
+
   let prevItems = {};
+  let prevMangaVolumes = {};
   if (fs.existsSync(OUTPUT_JSON_PATH)) {
     try {
       const prev = JSON.parse(fs.readFileSync(OUTPUT_JSON_PATH, "utf-8"));
       if (prev && prev.items) prevItems = prev.items;
+      if (prev && prev.mangaVolumes) prevMangaVolumes = prev.mangaVolumes;
     } catch {}
   }
 
@@ -734,12 +841,45 @@ async function main() {
     }
   }
 
+  const nextMangaVolumes = {};
+  if (mangas.length > 0) {
+    console.log(`\nStarte Manga-Bände-Scan (AniList + MangaDex) für ${mangas.length} Mangas...`);
+    for (let i = 0; i < mangas.length; i++) {
+      const manga = mangas[i];
+      const idKey = String(manga.id);
+      process.stdout.write(`[Manga ${i + 1}/${mangas.length}] ${manga.name.slice(0, 45)} ... `);
+      const res = await fetchDataForManga(manga.name);
+      if (res === null) {
+        console.log("FEHLER (behalte alten Stand)");
+        if (prevMangaVolumes[idKey]) nextMangaVolumes[idKey] = prevMangaVolumes[idKey];
+      } else {
+        const prevVols = parseInt(prevMangaVolumes[idKey]?.totalVolumes, 10) || 0;
+        const finalVols = Math.max(res.totalVolumes, prevVols);
+        nextMangaVolumes[idKey] = {
+          mangaName: manga.name,
+          anilistId: res.anilistId,
+          totalVolumes: finalVols,
+          chapters: res.chapters,
+          status: res.status,
+          genres: res.genres,
+          cover: res.cover,
+          source: res.source,
+          checkedAt: now
+        };
+        console.log(`${finalVols} Bände (${res.source})`);
+      }
+      await sleep(1200);
+    }
+  }
+
   const output = {
     updatedAt: now,
     source: "github-actions",
     totalAnimes: animes.length,
+    totalMangas: mangas.length,
     foundCount,
     items: nextItems,
+    mangaVolumes: nextMangaVolumes,
     releaseCalendar,
     recommendations
   };
