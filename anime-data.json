@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798213149387,
+  "updatedAt": 1798213161761,
   "animeList": [
     {
       "id": 1,
@@ -1488,7 +1488,8 @@
       "mangaVolumes": {
         "1": "both",
         "2": "both",
-        "3": "both"
+        "3": "both",
+        "108": "both"
       }
     }
   ],
