@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798211666791,
+  "updatedAt": 1798211679892,
   "animeList": [
     {
       "id": 1,
@@ -1453,7 +1453,17 @@
       "anilistMangaId": 87170,
       "mangaAniStatus": "FINISHED",
       "mangaVolChecked": true,
-      "totalVolumes": 8
+      "totalVolumes": 8,
+      "mangaVolumes": {
+        "1": "owned",
+        "2": "owned",
+        "3": "owned",
+        "4": "owned",
+        "5": "owned",
+        "6": "owned",
+        "7": "owned",
+        "8": "owned"
+      }
     }
   ],
   "watchlist": [
