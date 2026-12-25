@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798212140983,
+  "updatedAt": 1798212694165,
   "source": "github-actions",
   "totalAnimes": 64,
   "totalMangas": 2,
@@ -8,7 +8,7 @@
     "1": {
       "animeName": "Code Geass",
       "anilistId": 1575,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -38,7 +38,7 @@
     "2": {
       "animeName": "Oshi no ko",
       "anilistId": 150672,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Drama",
         "Mystery",
@@ -67,7 +67,7 @@
     "3": {
       "animeName": "Bleach",
       "anilistId": 269,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -78,7 +78,7 @@
     "4": {
       "animeName": "Steins;Gate",
       "anilistId": 9253,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Drama",
         "Psychological",
@@ -90,7 +90,7 @@
     "5": {
       "animeName": "To Be Hero X",
       "anilistId": 156092,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -102,7 +102,7 @@
     "6": {
       "animeName": "JoJo's Bizarre Adventure",
       "anilistId": 666,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -115,7 +115,7 @@
     "7": {
       "animeName": "Bungo Stray Dogs",
       "anilistId": 21311,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -127,7 +127,7 @@
     "8": {
       "animeName": "Re:ZERO -Starting Life in Another World-",
       "anilistId": 21355,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -159,7 +159,7 @@
     "9": {
       "animeName": "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake",
       "anilistId": 10087,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -171,7 +171,7 @@
     "10": {
       "animeName": "Monster",
       "anilistId": 19,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Drama",
         "Horror",
@@ -184,7 +184,7 @@
     "11": {
       "animeName": "Dr. Stone",
       "anilistId": 105333,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -213,7 +213,7 @@
     "12": {
       "animeName": "Kaguya-sama: Love Is War",
       "anilistId": 101921,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Psychological",
@@ -242,7 +242,7 @@
     "13": {
       "animeName": "Classroom of the elite",
       "anilistId": 98659,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Drama",
         "Psychological"
@@ -269,7 +269,7 @@
     "14": {
       "animeName": "Meine Wiedergeburt als Schleim in einer anderen Welt",
       "anilistId": 101280,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -298,7 +298,7 @@
     "15": {
       "animeName": "Odd Taxi",
       "anilistId": 128547,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Drama",
         "Mystery",
@@ -310,7 +310,7 @@
     "16": {
       "animeName": "Atelier of Witch Hat",
       "anilistId": 147105,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Adventure",
         "Drama",
@@ -338,7 +338,7 @@
     "17": {
       "animeName": "One Piece",
       "anilistId": 21,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -368,7 +368,7 @@
     "18": {
       "animeName": "My Dress up Darling",
       "anilistId": 132405,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -380,7 +380,7 @@
     "19": {
       "animeName": "Haikyu!!",
       "anilistId": 20464,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Drama",
@@ -408,7 +408,7 @@
     "20": {
       "animeName": "Blue Lock",
       "anilistId": 137822,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -436,7 +436,7 @@
     "21": {
       "animeName": "Attack on Titan",
       "anilistId": 16498,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -448,7 +448,7 @@
     "22": {
       "animeName": "ZOM100",
       "anilistId": 159831,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -461,7 +461,7 @@
     "23": {
       "animeName": "Chainsaw Man",
       "anilistId": 127230,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -490,7 +490,7 @@
     "24": {
       "animeName": "Devil May Cry",
       "anilistId": 1726,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Fantasy"
@@ -500,7 +500,7 @@
     "25": {
       "animeName": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -528,7 +528,7 @@
     "26": {
       "animeName": "The Eminence in Shadow",
       "anilistId": 130298,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -556,7 +556,7 @@
     "27": {
       "animeName": "Tokyo Ghoul",
       "anilistId": 20605,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -570,7 +570,7 @@
     "28": {
       "animeName": "Mushoku Tensei: Jobless Reincarnation",
       "anilistId": 108465,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Adventure",
         "Drama",
@@ -599,14 +599,14 @@
     "29": {
       "animeName": "Demonslayer",
       "anilistId": null,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [],
       "sequels": []
     },
     "30": {
       "animeName": "Frieren",
       "anilistId": 154587,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Adventure",
         "Drama",
@@ -634,7 +634,7 @@
     "31": {
       "animeName": "Hell's Paradise",
       "anilistId": 128893,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -646,7 +646,7 @@
     "32": {
       "animeName": "Misfit of Demon Academy",
       "anilistId": 130590,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Fantasy"
@@ -656,7 +656,7 @@
     "33": {
       "animeName": "Spy x Family",
       "anilistId": 140960,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -685,7 +685,7 @@
     "34": {
       "animeName": "Sword Art Online",
       "anilistId": 11757,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -714,7 +714,7 @@
     "35": {
       "animeName": "Solo Leveling",
       "anilistId": 151807,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -742,7 +742,7 @@
     "36": {
       "animeName": "Dealing with Mikadono Sisters Is a Breeze",
       "anilistId": 178886,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Romance"
@@ -752,7 +752,7 @@
     "37": {
       "animeName": "Dandadan",
       "anilistId": 171018,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -783,7 +783,7 @@
     "38": {
       "animeName": "One-Punch Man",
       "anilistId": 21087,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -812,7 +812,7 @@
     "39": {
       "animeName": "The angel next door spoils me rotten",
       "anilistId": 143338,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Romance",
         "Slice of Life"
@@ -822,7 +822,7 @@
     "40": {
       "animeName": "Horimiya",
       "anilistId": 124080,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Romance",
@@ -833,7 +833,7 @@
     "41": {
       "animeName": "Alya Sometimes Hides Her Feelings in Russian",
       "anilistId": 162804,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Romance",
@@ -861,7 +861,7 @@
     "42": {
       "animeName": "The Disastrous Life of Saiki K.",
       "anilistId": 21804,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -872,7 +872,7 @@
     "43": {
       "animeName": "The Disastrous Life of Saiki K.: Reawakened",
       "anilistId": 112625,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -883,7 +883,7 @@
     "44": {
       "animeName": "Kaiju No. 8",
       "anilistId": 153288,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Sci-Fi"
@@ -910,7 +910,7 @@
     "45": {
       "animeName": "Naruto Shippuden",
       "anilistId": 1735,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -924,7 +924,7 @@
     "46": {
       "animeName": "Vinland Saga",
       "anilistId": 101348,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -935,14 +935,14 @@
     "47": {
       "animeName": "Naruto Classic",
       "anilistId": null,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [],
       "sequels": []
     },
     "48": {
       "animeName": "Mashle",
       "anilistId": 151801,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -970,7 +970,7 @@
     "49": {
       "animeName": "Vivy: Fluorite Eye's Song",
       "anilistId": 128546,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -983,14 +983,14 @@
     "50": {
       "animeName": "Our Dating Story: Meine erfahrene Freundin und ich",
       "anilistId": null,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [],
       "sequels": []
     },
     "51": {
       "animeName": "Takt Op.Destiny",
       "anilistId": 131565,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Fantasy",
@@ -1001,7 +1001,7 @@
     "52": {
       "animeName": "Reign of the Seven Spellblades",
       "anilistId": 142598,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Fantasy"
@@ -1011,7 +1011,7 @@
     "53": {
       "animeName": "Our Last Crusade or the Rise of a new world",
       "anilistId": 112667,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Fantasy",
@@ -1039,7 +1039,7 @@
     "54": {
       "animeName": "Noragami",
       "anilistId": 20447,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -1051,7 +1051,7 @@
     "55": {
       "animeName": "My First Girlfriend is a Gal",
       "anilistId": 97863,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1063,7 +1063,7 @@
     "56": {
       "animeName": "Akashic Records of Bastard Magic Instructor",
       "anilistId": 21700,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -1074,7 +1074,7 @@
     "57": {
       "animeName": "Blood Lad",
       "anilistId": 11633,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Adventure",
@@ -1087,14 +1087,14 @@
     "58": {
       "animeName": "The Aristocrat's Otherworldy Adventure",
       "anilistId": null,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [],
       "sequels": []
     },
     "59": {
       "animeName": "Rent-a-Girlfriend",
       "anilistId": 113813,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Drama",
@@ -1122,7 +1122,7 @@
     "60": {
       "animeName": "Keijo!!!!!",
       "anilistId": 21639,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1133,7 +1133,7 @@
     "61": {
       "animeName": "Darling in the FRANXX",
       "anilistId": 99423,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -1147,7 +1147,7 @@
     "62": {
       "animeName": "Marriage Toxin",
       "anilistId": 199547,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Comedy",
@@ -1176,7 +1176,7 @@
     "63": {
       "animeName": "86 Eighty Six",
       "anilistId": 116589,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Action",
         "Drama",
@@ -1188,7 +1188,7 @@
     "64": {
       "animeName": "My Teen Romantic Comedy SNAFU",
       "anilistId": 14813,
-      "checkedAt": 1798212140983,
+      "checkedAt": 1798212694165,
       "genres": [
         "Comedy",
         "Drama",
@@ -1215,7 +1215,7 @@
       ],
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87170-nyuwcN7rU4pc.jpg",
       "source": "anilist",
-      "checkedAt": 1798212140983
+      "checkedAt": 1798212694165
     },
     "66": {
       "mangaName": "One Piece",
@@ -1231,11 +1231,11 @@
       ],
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30013-BeslEMqiPhlk.jpg",
       "source": "anilist+mangadex",
-      "checkedAt": 1798212140983
+      "checkedAt": 1798212694165
     }
   },
   "releaseCalendar": {
-    "updatedAt": 1798212342864,
+    "updatedAt": 1798212893222,
     "startSec": 1797811200,
     "endSec": 1799020799,
     "items": [
@@ -3327,7 +3327,7 @@
     ]
   },
   "recommendations": {
-    "updatedAt": 1798212495241,
+    "updatedAt": 1798213045618,
     "minRating": 5,
     "sourceCount": 47,
     "watchedAnilistIds": [
