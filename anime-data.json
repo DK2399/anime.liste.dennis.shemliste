@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798213136193,
+  "updatedAt": 1798213149387,
   "animeList": [
     {
       "id": 1,
@@ -1484,7 +1484,12 @@
       "anilistMangaId": 30013,
       "mangaAniStatus": "RELEASING",
       "mangaVolChecked": true,
-      "totalVolumes": 116
+      "totalVolumes": 116,
+      "mangaVolumes": {
+        "1": "both",
+        "2": "both",
+        "3": "both"
+      }
     }
   ],
   "watchlist": [
