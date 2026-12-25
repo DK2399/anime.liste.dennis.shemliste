@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798211679892,
+  "updatedAt": 1798211690592,
   "animeList": [
     {
       "id": 1,
@@ -1455,8 +1455,8 @@
       "mangaVolChecked": true,
       "totalVolumes": 8,
       "mangaVolumes": {
-        "1": "owned",
-        "2": "owned",
+        "1": "both",
+        "2": "both",
         "3": "owned",
         "4": "owned",
         "5": "owned",
