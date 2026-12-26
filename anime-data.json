@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798323445101,
+  "updatedAt": 1798324350501,
   "animeList": [
     {
       "id": 1,
@@ -118,7 +118,7 @@
     },
     {
       "id": 6,
-      "rank": 7,
+      "rank": 8,
       "name": "JoJo's Bizarre Adventure",
       "status": "geschaut",
       "rating": 9.6,
@@ -165,7 +165,7 @@
     },
     {
       "id": 8,
-      "rank": 8,
+      "rank": 9,
       "name": "Re:ZERO -Starting Life in Another World-",
       "status": "geschaut",
       "rating": 9.6,
@@ -191,7 +191,7 @@
     },
     {
       "id": 9,
-      "rank": 9,
+      "rank": 10,
       "name": "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake",
       "status": "geschaut",
       "rating": 9.3,
@@ -214,7 +214,7 @@
     },
     {
       "id": 10,
-      "rank": 10,
+      "rank": 11,
       "name": "Monster",
       "status": "geschaut",
       "rating": 9,
@@ -238,7 +238,7 @@
     },
     {
       "id": 11,
-      "rank": 13,
+      "rank": 14,
       "name": "Dr. Stone",
       "status": "geschaut",
       "rating": 8.8,
@@ -261,7 +261,7 @@
     },
     {
       "id": 12,
-      "rank": 11,
+      "rank": 12,
       "name": "Kaguya-sama: Love Is War",
       "status": "geschaut",
       "rating": 8.8,
@@ -284,7 +284,7 @@
     },
     {
       "id": 13,
-      "rank": 12,
+      "rank": 13,
       "name": "Classroom of the elite",
       "status": "fortsetzung",
       "rating": 8.8,
@@ -305,7 +305,7 @@
     },
     {
       "id": 14,
-      "rank": 14,
+      "rank": 15,
       "name": "Meine Wiedergeburt als Schleim in einer anderen Welt",
       "status": "geschaut",
       "rating": 8.8,
@@ -328,7 +328,7 @@
     },
     {
       "id": 15,
-      "rank": 24,
+      "rank": 25,
       "name": "Odd Taxi",
       "status": "geschaut",
       "rating": 8,
@@ -351,7 +351,7 @@
     },
     {
       "id": 16,
-      "rank": 15,
+      "rank": 16,
       "name": "Atelier of Witch Hat",
       "status": "geschaut",
       "rating": 8.7,
@@ -373,7 +373,7 @@
     },
     {
       "id": 17,
-      "rank": 28,
+      "rank": 29,
       "name": "One Piece",
       "status": "geschaut",
       "rating": 7.4,
@@ -397,7 +397,7 @@
     },
     {
       "id": 18,
-      "rank": 16,
+      "rank": 17,
       "name": "My Dress up Darling",
       "status": "geschaut",
       "rating": 8.7,
@@ -420,7 +420,7 @@
     },
     {
       "id": 19,
-      "rank": 17,
+      "rank": 18,
       "name": "Haikyu!!",
       "status": "geschaut",
       "rating": 8.6,
@@ -442,7 +442,7 @@
     },
     {
       "id": 20,
-      "rank": 18,
+      "rank": 19,
       "name": "Blue Lock",
       "status": "geschaut",
       "rating": 8.6,
@@ -464,7 +464,7 @@
     },
     {
       "id": 21,
-      "rank": 25,
+      "rank": 26,
       "name": "Attack on Titan",
       "status": "geschaut",
       "rating": 8,
@@ -487,7 +487,7 @@
     },
     {
       "id": 22,
-      "rank": 20,
+      "rank": 21,
       "name": "ZOM100",
       "status": "geschaut",
       "rating": 8.5,
@@ -511,7 +511,7 @@
     },
     {
       "id": 23,
-      "rank": 19,
+      "rank": 20,
       "name": "Chainsaw Man",
       "status": "geschaut",
       "rating": 8.6,
@@ -534,7 +534,7 @@
     },
     {
       "id": 24,
-      "rank": 26,
+      "rank": 27,
       "name": "Devil May Cry",
       "status": "geschaut",
       "rating": 8,
@@ -555,7 +555,7 @@
     },
     {
       "id": 25,
-      "rank": 21,
+      "rank": 22,
       "name": "Jujutsu Kaisen",
       "status": "geschaut",
       "rating": 8.5,
@@ -577,7 +577,7 @@
     },
     {
       "id": 26,
-      "rank": 22,
+      "rank": 23,
       "name": "The Eminence in Shadow",
       "status": "geschaut",
       "rating": 8.4,
@@ -599,7 +599,7 @@
     },
     {
       "id": 27,
-      "rank": 23,
+      "rank": 24,
       "name": "Tokyo Ghoul",
       "status": "geschaut",
       "rating": 8.2,
@@ -624,7 +624,7 @@
     },
     {
       "id": 28,
-      "rank": 27,
+      "rank": 28,
       "name": "Mushoku Tensei: Jobless Reincarnation",
       "status": "geschaut",
       "rating": 7.8,
@@ -647,7 +647,7 @@
     },
     {
       "id": 29,
-      "rank": 31,
+      "rank": 32,
       "name": "Demonslayer",
       "status": "geschaut",
       "rating": 7,
@@ -664,7 +664,7 @@
     },
     {
       "id": 30,
-      "rank": 32,
+      "rank": 33,
       "name": "Frieren",
       "status": "geschaut",
       "rating": 7,
@@ -686,7 +686,7 @@
     },
     {
       "id": 31,
-      "rank": 29,
+      "rank": 30,
       "name": "Hell's Paradise",
       "status": "geschaut",
       "rating": 7.1,
@@ -709,7 +709,7 @@
     },
     {
       "id": 32,
-      "rank": 33,
+      "rank": 34,
       "name": "Misfit of Demon Academy",
       "status": "geschaut",
       "rating": 6.9,
@@ -730,7 +730,7 @@
     },
     {
       "id": 33,
-      "rank": 30,
+      "rank": 31,
       "name": "Spy x Family",
       "status": "geschaut",
       "rating": 7,
@@ -753,7 +753,7 @@
     },
     {
       "id": 34,
-      "rank": 34,
+      "rank": 35,
       "name": "Sword Art Online",
       "status": "geschaut",
       "rating": 6.7,
@@ -776,7 +776,7 @@
     },
     {
       "id": 35,
-      "rank": 35,
+      "rank": 36,
       "name": "Solo Leveling",
       "status": "geschaut",
       "rating": 6.7,
@@ -798,7 +798,7 @@
     },
     {
       "id": 36,
-      "rank": 36,
+      "rank": 37,
       "name": "Dealing with Mikadono Sisters Is a Breeze",
       "status": "geschaut",
       "rating": 6.5,
@@ -819,7 +819,7 @@
     },
     {
       "id": 37,
-      "rank": 37,
+      "rank": 38,
       "name": "Dandadan",
       "status": "geschaut",
       "rating": 6.3,
@@ -844,7 +844,7 @@
     },
     {
       "id": 38,
-      "rank": 38,
+      "rank": 39,
       "name": "One-Punch Man",
       "status": "geschaut",
       "rating": 6.2,
@@ -867,7 +867,7 @@
     },
     {
       "id": 39,
-      "rank": 39,
+      "rank": 40,
       "name": "The angel next door spoils me rotten",
       "status": "fortsetzung",
       "rating": 6,
@@ -888,7 +888,7 @@
     },
     {
       "id": 40,
-      "rank": 40,
+      "rank": 41,
       "name": "Horimiya",
       "status": "geschaut",
       "rating": 5.7,
@@ -910,7 +910,7 @@
     },
     {
       "id": 41,
-      "rank": 41,
+      "rank": 42,
       "name": "Alya Sometimes Hides Her Feelings in Russian",
       "status": "geschaut",
       "rating": 5.6,
@@ -932,7 +932,7 @@
     },
     {
       "id": 42,
-      "rank": 42,
+      "rank": 43,
       "name": "The Disastrous Life of Saiki K.",
       "status": "geschaut",
       "rating": 5.6,
@@ -954,7 +954,7 @@
     },
     {
       "id": 43,
-      "rank": 43,
+      "rank": 44,
       "name": "The Disastrous Life of Saiki K.: Reawakened",
       "status": "geschaut",
       "rating": 5.6,
@@ -976,7 +976,7 @@
     },
     {
       "id": 44,
-      "rank": 44,
+      "rank": 45,
       "name": "Kaiju No. 8",
       "status": "geschaut",
       "rating": 5.5,
@@ -997,7 +997,7 @@
     },
     {
       "id": 45,
-      "rank": 45,
+      "rank": 46,
       "name": "Naruto Shippuden",
       "status": "geschaut",
       "rating": 5.4,
@@ -1022,7 +1022,7 @@
     },
     {
       "id": 46,
-      "rank": 46,
+      "rank": 47,
       "name": "Vinland Saga",
       "status": "geschaut",
       "rating": 5.3,
@@ -1044,7 +1044,7 @@
     },
     {
       "id": 47,
-      "rank": 47,
+      "rank": 48,
       "name": "Naruto Classic",
       "status": "geschaut",
       "rating": 5,
@@ -1061,7 +1061,7 @@
     },
     {
       "id": 48,
-      "rank": 48,
+      "rank": 49,
       "name": "Mashle",
       "status": "geschaut",
       "rating": 4.6,
@@ -1083,7 +1083,7 @@
     },
     {
       "id": 49,
-      "rank": 49,
+      "rank": 50,
       "name": "Vivy: Fluorite Eye's Song",
       "status": "geschaut",
       "rating": 4.3,
@@ -1107,7 +1107,7 @@
     },
     {
       "id": 50,
-      "rank": 50,
+      "rank": 51,
       "name": "Our Dating Story: Meine erfahrene Freundin und ich",
       "status": "geschaut",
       "rating": 4.3,
@@ -1124,7 +1124,7 @@
     },
     {
       "id": 51,
-      "rank": 51,
+      "rank": 52,
       "name": "Takt Op.Destiny",
       "status": "geschaut",
       "rating": 4.3,
@@ -1146,7 +1146,7 @@
     },
     {
       "id": 52,
-      "rank": 52,
+      "rank": 53,
       "name": "Reign of the Seven Spellblades",
       "status": "geschaut",
       "rating": 4,
@@ -1167,7 +1167,7 @@
     },
     {
       "id": 53,
-      "rank": 53,
+      "rank": 54,
       "name": "Our Last Crusade or the Rise of a new world",
       "status": "geschaut",
       "rating": 3.1,
@@ -1189,7 +1189,7 @@
     },
     {
       "id": 54,
-      "rank": 54,
+      "rank": 55,
       "name": "Noragami",
       "status": "geschaut",
       "rating": 3,
@@ -1212,7 +1212,7 @@
     },
     {
       "id": 55,
-      "rank": 55,
+      "rank": 56,
       "name": "My First Girlfriend is a Gal",
       "status": "geschaut",
       "rating": 2.5,
@@ -1235,7 +1235,7 @@
     },
     {
       "id": 56,
-      "rank": 56,
+      "rank": 57,
       "name": "Akashic Records of Bastard Magic Instructor",
       "status": "geschaut",
       "rating": 2.3,
@@ -1257,7 +1257,7 @@
     },
     {
       "id": 57,
-      "rank": 57,
+      "rank": 58,
       "name": "Blood Lad",
       "status": "geschaut",
       "rating": 2.3,
@@ -1281,7 +1281,7 @@
     },
     {
       "id": 58,
-      "rank": 58,
+      "rank": 59,
       "name": "The Aristocrat's Otherworldy Adventure",
       "status": "geschaut",
       "rating": 1,
@@ -1298,7 +1298,7 @@
     },
     {
       "id": 59,
-      "rank": 59,
+      "rank": 60,
       "name": "Rent-a-Girlfriend",
       "status": "fortsetzung",
       "rating": 1,
@@ -1320,7 +1320,7 @@
     },
     {
       "id": 60,
-      "rank": 60,
+      "rank": 61,
       "name": "Keijo!!!!!",
       "status": "geschaut",
       "rating": 0,
@@ -1391,7 +1391,7 @@
     {
       "id": 63,
       "mediaType": "anime",
-      "rank": 6,
+      "rank": 7,
       "name": "86 Eighty Six",
       "status": "offen",
       "rating": null,
