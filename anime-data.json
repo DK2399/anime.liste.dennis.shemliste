@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798300476048,
+  "updatedAt": 1798300524171,
   "animeList": [
     {
       "id": 1,
@@ -1399,7 +1399,7 @@
       "char1": "",
       "char2": "",
       "char3": "",
-      "start": "",
+      "start": "26.12.2026",
       "end": "",
       "lang": "",
       "note": "",
@@ -1496,7 +1496,6 @@
   "watchlist": [
     61,
     62,
-    63,
     64
   ],
   "hiddenSequels": []
