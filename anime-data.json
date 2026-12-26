@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798324350501,
+  "updatedAt": 1798324356471,
   "animeList": [
     {
       "id": 1,
@@ -142,7 +142,7 @@
     },
     {
       "id": 7,
-      "rank": 6,
+      "rank": 7,
       "name": "Bungo Stray Dogs",
       "status": "geschaut",
       "rating": 9.6,
@@ -1391,7 +1391,7 @@
     {
       "id": 63,
       "mediaType": "anime",
-      "rank": 7,
+      "rank": 6,
       "name": "86 Eighty Six",
       "status": "offen",
       "rating": null,
