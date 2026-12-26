@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798323438399,
+  "updatedAt": 1798323445101,
   "animeList": [
     {
       "id": 1,
@@ -1391,7 +1391,7 @@
     {
       "id": 63,
       "mediaType": "anime",
-      "rank": null,
+      "rank": 6,
       "name": "86 Eighty Six",
       "status": "offen",
       "rating": null,
