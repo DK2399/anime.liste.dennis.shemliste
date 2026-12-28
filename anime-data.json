@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798486204317,
+  "updatedAt": 1798486226824,
   "animeList": [
     {
       "id": 1,
@@ -1496,8 +1496,7 @@
   "watchlist": [
     61,
     62,
-    64,
-    6
+    64
   ],
   "hiddenSequels": []
 }
