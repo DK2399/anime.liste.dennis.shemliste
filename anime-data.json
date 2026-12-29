@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798506077360,
+  "updatedAt": 1798506085486,
   "animeList": [
     {
       "id": 1,
@@ -1394,7 +1394,7 @@
       "rank": 6,
       "name": "86 Eighty Six",
       "status": "offen",
-      "rating": null,
+      "rating": 9.8,
       "opEnd": "9/10",
       "char1": "Theoto Rikka",
       "char2": "Kurena Kukumila",
