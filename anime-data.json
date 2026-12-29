@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798506085486,
+  "updatedAt": 1798506109901,
   "animeList": [
     {
       "id": 1,
@@ -95,7 +95,7 @@
     },
     {
       "id": 5,
-      "rank": 5,
+      "rank": 6,
       "name": "To Be Hero X",
       "status": "geschaut",
       "rating": 9.6,
@@ -1391,9 +1391,9 @@
     {
       "id": 63,
       "mediaType": "anime",
-      "rank": 6,
+      "rank": 5,
       "name": "86 Eighty Six",
-      "status": "offen",
+      "status": "geschaut",
       "rating": 9.8,
       "opEnd": "9/10",
       "char1": "Theoto Rikka",
