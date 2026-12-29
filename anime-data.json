@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798506109901,
+  "updatedAt": 1798506204442,
   "animeList": [
     {
       "id": 1,
@@ -1491,12 +1491,48 @@
         "3": "both",
         "108": "both"
       }
+    },
+    {
+      "id": 67,
+      "rank": null,
+      "name": "Parasyte -the maxim-",
+      "status": "offen",
+      "rating": null,
+      "opEnd": "",
+      "char1": "",
+      "char2": "",
+      "char3": "",
+      "lang": "",
+      "start": "",
+      "end": "",
+      "note": "",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20623-dUARfggnNDOe.jpg",
+      "mediaType": "anime"
+    },
+    {
+      "id": 68,
+      "rank": null,
+      "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "status": "offen",
+      "rating": null,
+      "opEnd": "",
+      "char1": "",
+      "char2": "",
+      "char3": "",
+      "lang": "",
+      "start": "",
+      "end": "",
+      "note": "",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101291-wfEdgPqtfU0l.jpg",
+      "mediaType": "anime"
     }
   ],
   "watchlist": [
     61,
     62,
-    64
+    64,
+    67,
+    68
   ],
   "hiddenSequels": []
 }
