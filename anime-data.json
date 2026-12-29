@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798506227310,
+  "updatedAt": 1798576548010,
   "animeList": [
     {
       "id": 1,
@@ -1507,7 +1507,14 @@
       "end": "",
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20623-dUARfggnNDOe.jpg",
-      "mediaType": "anime"
+      "mediaType": "anime",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Psychological",
+        "Sci-Fi"
+      ]
     },
     {
       "id": 68,
@@ -1524,7 +1531,15 @@
       "end": "",
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101291-wfEdgPqtfU0l.jpg",
-      "mediaType": "anime"
+      "mediaType": "anime",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ]
     },
     {
       "id": 69,
@@ -1541,7 +1556,14 @@
       "end": "",
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21234-XmqW39aQ9o7O.jpg",
-      "mediaType": "anime"
+      "mediaType": "anime",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ]
     },
     {
       "id": 70,
@@ -1558,7 +1580,13 @@
       "end": "",
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx437-69NMlXKFeuse.jpg",
-      "mediaType": "anime"
+      "mediaType": "anime",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Psychological",
+        "Thriller"
+      ]
     },
     {
       "id": 71,
@@ -1575,7 +1603,13 @@
       "end": "",
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101347-TGaDwEYqLfm1.jpg",
-      "mediaType": "anime"
+      "mediaType": "anime",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Supernatural"
+      ]
     }
   ],
   "watchlist": [
