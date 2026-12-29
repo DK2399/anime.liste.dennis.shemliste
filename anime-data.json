@@ -1,9 +1,9 @@
 {
-  "updatedAt": 1798576548010,
+  "updatedAt": 1798576555280,
   "animeList": [
     {
       "id": 1,
-      "rank": 1,
+      "rank": 2,
       "name": "Code Geass",
       "status": "geschaut",
       "rating": 10,
@@ -27,7 +27,7 @@
     },
     {
       "id": 2,
-      "rank": 2,
+      "rank": 1,
       "name": "Oshi no ko",
       "status": "geschaut",
       "rating": 10,
