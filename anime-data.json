@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798506204442,
+  "updatedAt": 1798506216310,
   "animeList": [
     {
       "id": 1,
@@ -1525,6 +1525,57 @@
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101291-wfEdgPqtfU0l.jpg",
       "mediaType": "anime"
+    },
+    {
+      "id": 69,
+      "rank": null,
+      "name": "ERASED",
+      "status": "offen",
+      "rating": null,
+      "opEnd": "",
+      "char1": "",
+      "char2": "",
+      "char3": "",
+      "lang": "",
+      "start": "",
+      "end": "",
+      "note": "",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21234-XmqW39aQ9o7O.jpg",
+      "mediaType": "anime"
+    },
+    {
+      "id": 70,
+      "rank": null,
+      "name": "Perfect Blue",
+      "status": "offen",
+      "rating": null,
+      "opEnd": "",
+      "char1": "",
+      "char2": "",
+      "char3": "",
+      "lang": "",
+      "start": "",
+      "end": "",
+      "note": "",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx437-69NMlXKFeuse.jpg",
+      "mediaType": "anime"
+    },
+    {
+      "id": 71,
+      "rank": null,
+      "name": "Dororo",
+      "status": "offen",
+      "rating": null,
+      "opEnd": "",
+      "char1": "",
+      "char2": "",
+      "char3": "",
+      "lang": "",
+      "start": "",
+      "end": "",
+      "note": "",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101347-TGaDwEYqLfm1.jpg",
+      "mediaType": "anime"
     }
   ],
   "watchlist": [
@@ -1532,7 +1583,10 @@
     62,
     64,
     67,
-    68
+    68,
+    69,
+    70,
+    71
   ],
   "hiddenSequels": []
 }
