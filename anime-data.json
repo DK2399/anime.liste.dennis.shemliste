@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798666837411,
+  "updatedAt": 1798667133250,
   "animeList": [
     {
       "id": 1,
@@ -1622,7 +1622,7 @@
       "char2": "",
       "char3": "",
       "lang": "",
-      "start": "",
+      "start": "30.12.2026",
       "end": "",
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155963-kOnLUDAEamUe.jpg",
@@ -1637,8 +1637,7 @@
     68,
     69,
     70,
-    71,
-    72
+    71
   ],
   "hiddenSequels": []
 }
