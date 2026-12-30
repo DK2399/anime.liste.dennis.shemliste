@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798666724050,
+  "updatedAt": 1798666837411,
   "animeList": [
     {
       "id": 1,
@@ -1610,6 +1610,23 @@
         "Drama",
         "Supernatural"
       ]
+    },
+    {
+      "id": 72,
+      "rank": null,
+      "name": "Hokkaido Gals Are Super Adorable!",
+      "status": "offen",
+      "rating": null,
+      "opEnd": "",
+      "char1": "",
+      "char2": "",
+      "char3": "",
+      "lang": "",
+      "start": "",
+      "end": "",
+      "note": "",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155963-kOnLUDAEamUe.jpg",
+      "mediaType": "anime"
     }
   ],
   "watchlist": [
@@ -1620,7 +1637,8 @@
     68,
     69,
     70,
-    71
+    71,
+    72
   ],
   "hiddenSequels": []
 }
