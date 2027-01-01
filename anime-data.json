@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798837724024,
+  "updatedAt": 1798837743481,
   "animeList": [
     {
       "id": 1,
@@ -1615,9 +1615,9 @@
       "id": 72,
       "rank": null,
       "name": "Hokkaido Gals Are Super Adorable!",
-      "status": "offen",
+      "status": "geschaut",
       "rating": null,
-      "opEnd": "",
+      "opEnd": "10/10",
       "char1": "",
       "char2": "",
       "char3": "",
