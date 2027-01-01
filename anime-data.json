@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798667133250,
+  "updatedAt": 1798827945240,
   "animeList": [
     {
       "id": 1,
@@ -1626,7 +1626,12 @@
       "end": "",
       "note": "",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155963-kOnLUDAEamUe.jpg",
-      "mediaType": "anime"
+      "mediaType": "anime",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ]
     }
   ],
   "watchlist": [
