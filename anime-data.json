@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798866089269,
+  "updatedAt": 1798866246081,
   "animeList": [
     {
       "id": 1,
@@ -1616,7 +1616,7 @@
       "rank": null,
       "name": "Hokkaido Gals Are Super Adorable!",
       "status": "geschaut",
-      "rating": null,
+      "rating": 6,
       "opEnd": "10/10",
       "char1": "Rena Natsukawa",
       "char2": "Hirotaka Shiki",
