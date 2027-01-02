@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798806285180,
+  "updatedAt": 1798888455917,
   "source": "github-actions",
   "totalAnimes": 70,
   "totalMangas": 2,
@@ -8,7 +8,7 @@
     "1": {
       "animeName": "Code Geass",
       "anilistId": 1575,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -38,7 +38,7 @@
     "2": {
       "animeName": "Oshi no ko",
       "anilistId": 150672,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Drama",
         "Mystery",
@@ -67,7 +67,7 @@
     "3": {
       "animeName": "Bleach",
       "anilistId": 269,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -78,7 +78,7 @@
     "4": {
       "animeName": "Steins;Gate",
       "anilistId": 9253,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Drama",
         "Psychological",
@@ -90,7 +90,7 @@
     "5": {
       "animeName": "To Be Hero X",
       "anilistId": 156092,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -102,7 +102,7 @@
     "6": {
       "animeName": "JoJo's Bizarre Adventure",
       "anilistId": 666,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -115,7 +115,7 @@
     "7": {
       "animeName": "Bungo Stray Dogs",
       "anilistId": 21311,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -127,7 +127,7 @@
     "8": {
       "animeName": "Re:ZERO -Starting Life in Another World-",
       "anilistId": 21355,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -159,7 +159,7 @@
     "9": {
       "animeName": "Fate/Zero, Fate/Stay Night, Fate/Stay Night Unlimitted Blade Works, Fate/Stay Night Heavens Feel, Fate/Apocrypha, Fate/Grand Order: First Order, Fate/Grand Order Divine Realm of the Round Table, Fate/Grand Order Absolute Demonic Front: Babylonia, Fate/Grand Order The Grand Temple of Time: Solomon, Fate/Strange fake",
       "anilistId": 10087,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -171,7 +171,7 @@
     "10": {
       "animeName": "Monster",
       "anilistId": 19,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Drama",
         "Horror",
@@ -184,7 +184,7 @@
     "11": {
       "animeName": "Dr. Stone",
       "anilistId": 105333,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -213,7 +213,7 @@
     "12": {
       "animeName": "Kaguya-sama: Love Is War",
       "anilistId": 101921,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Psychological",
@@ -242,7 +242,7 @@
     "13": {
       "animeName": "Classroom of the elite",
       "anilistId": 98659,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Drama",
         "Psychological"
@@ -269,7 +269,7 @@
     "14": {
       "animeName": "Meine Wiedergeburt als Schleim in einer anderen Welt",
       "anilistId": 101280,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -298,7 +298,7 @@
     "15": {
       "animeName": "Odd Taxi",
       "anilistId": 128547,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Drama",
         "Mystery",
@@ -310,7 +310,7 @@
     "16": {
       "animeName": "Atelier of Witch Hat",
       "anilistId": 147105,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Adventure",
         "Drama",
@@ -338,7 +338,7 @@
     "17": {
       "animeName": "One Piece",
       "anilistId": 21,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -368,7 +368,7 @@
     "18": {
       "animeName": "My Dress up Darling",
       "anilistId": 132405,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -380,7 +380,7 @@
     "19": {
       "animeName": "Haikyu!!",
       "anilistId": 20464,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Drama",
@@ -408,7 +408,7 @@
     "20": {
       "animeName": "Blue Lock",
       "anilistId": 137822,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -436,7 +436,7 @@
     "21": {
       "animeName": "Attack on Titan",
       "anilistId": 16498,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -448,7 +448,7 @@
     "22": {
       "animeName": "ZOM100",
       "anilistId": 159831,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -461,7 +461,7 @@
     "23": {
       "animeName": "Chainsaw Man",
       "anilistId": 127230,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -490,7 +490,7 @@
     "24": {
       "animeName": "Devil May Cry",
       "anilistId": 1726,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Fantasy"
@@ -500,7 +500,7 @@
     "25": {
       "animeName": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -528,7 +528,7 @@
     "26": {
       "animeName": "The Eminence in Shadow",
       "anilistId": 130298,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -556,7 +556,7 @@
     "27": {
       "animeName": "Tokyo Ghoul",
       "anilistId": 20605,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -570,7 +570,7 @@
     "28": {
       "animeName": "Mushoku Tensei: Jobless Reincarnation",
       "anilistId": 108465,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Adventure",
         "Drama",
@@ -584,29 +584,29 @@
           "status": "NOT_YET_RELEASED",
           "format": "TV",
           "episodes": null,
-          "season": null,
-          "seasonYear": null,
+          "season": "SUMMER",
+          "seasonYear": 2027,
           "startDate": {
             "year": 2027,
-            "month": null,
+            "month": 7,
             "day": null
           },
           "siteUrl": "https://anilist.co/anime/217434",
-          "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217434-xqZNBp5U3hgY.jpg"
+          "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217434-aWtnl8QyPo3N.png"
         }
       ]
     },
     "29": {
       "animeName": "Demonslayer",
       "anilistId": null,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [],
       "sequels": []
     },
     "30": {
       "animeName": "Frieren",
       "anilistId": 154587,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Adventure",
         "Drama",
@@ -634,7 +634,7 @@
     "31": {
       "animeName": "Hell's Paradise",
       "anilistId": 128893,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -646,7 +646,7 @@
     "32": {
       "animeName": "Misfit of Demon Academy",
       "anilistId": 130590,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Fantasy"
@@ -656,7 +656,7 @@
     "33": {
       "animeName": "Spy x Family",
       "anilistId": 140960,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -685,7 +685,7 @@
     "34": {
       "animeName": "Sword Art Online",
       "anilistId": 11757,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -714,7 +714,7 @@
     "35": {
       "animeName": "Solo Leveling",
       "anilistId": 151807,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -742,7 +742,7 @@
     "36": {
       "animeName": "Dealing with Mikadono Sisters Is a Breeze",
       "anilistId": 178886,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Romance"
@@ -752,7 +752,7 @@
     "37": {
       "animeName": "Dandadan",
       "anilistId": 171018,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -783,7 +783,7 @@
     "38": {
       "animeName": "One-Punch Man",
       "anilistId": 21087,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -812,7 +812,7 @@
     "39": {
       "animeName": "The angel next door spoils me rotten",
       "anilistId": 143338,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Romance",
         "Slice of Life"
@@ -822,7 +822,7 @@
     "40": {
       "animeName": "Horimiya",
       "anilistId": 124080,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Romance",
@@ -833,7 +833,7 @@
     "41": {
       "animeName": "Alya Sometimes Hides Her Feelings in Russian",
       "anilistId": 162804,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Romance",
@@ -861,7 +861,7 @@
     "42": {
       "animeName": "The Disastrous Life of Saiki K.",
       "anilistId": 21804,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -872,7 +872,7 @@
     "43": {
       "animeName": "The Disastrous Life of Saiki K.: Reawakened",
       "anilistId": 112625,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Slice of Life",
@@ -883,7 +883,7 @@
     "44": {
       "animeName": "Kaiju No. 8",
       "anilistId": 153288,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Sci-Fi"
@@ -910,7 +910,7 @@
     "45": {
       "animeName": "Naruto Shippuden",
       "anilistId": 1735,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -924,7 +924,7 @@
     "46": {
       "animeName": "Vinland Saga",
       "anilistId": 101348,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -935,14 +935,14 @@
     "47": {
       "animeName": "Naruto Classic",
       "anilistId": null,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [],
       "sequels": []
     },
     "48": {
       "animeName": "Mashle",
       "anilistId": 151801,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -970,7 +970,7 @@
     "49": {
       "animeName": "Vivy: Fluorite Eye's Song",
       "anilistId": 128546,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -983,14 +983,14 @@
     "50": {
       "animeName": "Our Dating Story: Meine erfahrene Freundin und ich",
       "anilistId": null,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [],
       "sequels": []
     },
     "51": {
       "animeName": "Takt Op.Destiny",
       "anilistId": 131565,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Fantasy",
@@ -1001,7 +1001,7 @@
     "52": {
       "animeName": "Reign of the Seven Spellblades",
       "anilistId": 142598,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Fantasy"
@@ -1011,7 +1011,7 @@
     "53": {
       "animeName": "Our Last Crusade or the Rise of a new world",
       "anilistId": 112667,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Fantasy",
@@ -1039,7 +1039,7 @@
     "54": {
       "animeName": "Noragami",
       "anilistId": 20447,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -1051,7 +1051,7 @@
     "55": {
       "animeName": "My First Girlfriend is a Gal",
       "anilistId": 97863,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1063,7 +1063,7 @@
     "56": {
       "animeName": "Akashic Records of Bastard Magic Instructor",
       "anilistId": 21700,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -1074,7 +1074,7 @@
     "57": {
       "animeName": "Blood Lad",
       "anilistId": 11633,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -1087,14 +1087,14 @@
     "58": {
       "animeName": "The Aristocrat's Otherworldy Adventure",
       "anilistId": null,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [],
       "sequels": []
     },
     "59": {
       "animeName": "Rent-a-Girlfriend",
       "anilistId": 113813,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Drama",
@@ -1122,7 +1122,7 @@
     "60": {
       "animeName": "Keijo!!!!!",
       "anilistId": 21639,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Ecchi",
@@ -1133,7 +1133,7 @@
     "61": {
       "animeName": "Darling in the FRANXX",
       "anilistId": 99423,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -1147,7 +1147,7 @@
     "62": {
       "animeName": "Marriage Toxin",
       "anilistId": 199547,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Comedy",
@@ -1176,7 +1176,7 @@
     "63": {
       "animeName": "86 Eighty Six",
       "anilistId": 116589,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -1188,7 +1188,7 @@
     "64": {
       "animeName": "My Teen Romantic Comedy SNAFU",
       "anilistId": 14813,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Drama",
@@ -1200,7 +1200,7 @@
     "67": {
       "animeName": "Parasyte -the maxim-",
       "anilistId": 20623,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Drama",
@@ -1213,7 +1213,7 @@
     "68": {
       "animeName": "Rascal Does Not Dream of Bunny Girl Senpai",
       "anilistId": 101291,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Drama",
@@ -1227,7 +1227,7 @@
     "69": {
       "animeName": "ERASED",
       "anilistId": 21234,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Drama",
         "Mystery",
@@ -1240,7 +1240,7 @@
     "70": {
       "animeName": "Perfect Blue",
       "anilistId": 437,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Drama",
         "Horror",
@@ -1252,7 +1252,7 @@
     "71": {
       "animeName": "Dororo",
       "anilistId": 101347,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Action",
         "Adventure",
@@ -1264,7 +1264,7 @@
     "72": {
       "animeName": "Hokkaido Gals Are Super Adorable!",
       "anilistId": 155963,
-      "checkedAt": 1798806285180,
+      "checkedAt": 1798888455917,
       "genres": [
         "Comedy",
         "Romance",
@@ -1290,7 +1290,7 @@
       ],
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87170-nyuwcN7rU4pc.jpg",
       "source": "anilist",
-      "checkedAt": 1798806285180
+      "checkedAt": 1798888455917
     },
     "66": {
       "mangaName": "One Piece",
@@ -1306,11 +1306,11 @@
       ],
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30013-BeslEMqiPhlk.jpg",
       "source": "anilist+mangadex",
-      "checkedAt": 1798806285180
+      "checkedAt": 1798888455917
     }
   },
   "releaseCalendar": {
-    "updatedAt": 1798806498510,
+    "updatedAt": 1798888667382,
     "startSec": 1798416000,
     "endSec": 1799625599,
     "items": [
@@ -1327,7 +1327,7 @@
         "seasonYear": 2023,
         "siteUrl": "https://anilist.co/anime/137653",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png",
-        "popularity": 7221
+        "popularity": 7234
       },
       {
         "scheduleId": 423138,
@@ -1342,7 +1342,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/218938",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
-        "popularity": 624
+        "popularity": 633
       },
       {
         "scheduleId": 425855,
@@ -1357,7 +1357,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/204011",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
-        "popularity": 28980
+        "popularity": 29082
       },
       {
         "scheduleId": 425046,
@@ -1372,7 +1372,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/187990",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
-        "popularity": 2346
+        "popularity": 2364
       },
       {
         "scheduleId": 426006,
@@ -1387,7 +1387,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/202282",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg",
-        "popularity": 5436
+        "popularity": 5618
       },
       {
         "scheduleId": 426150,
@@ -1402,7 +1402,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/204656",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
-        "popularity": 1014
+        "popularity": 1015
       },
       {
         "scheduleId": 417925,
@@ -1417,7 +1417,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/199409",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png",
-        "popularity": 893
+        "popularity": 897
       },
       {
         "scheduleId": 423571,
@@ -1432,7 +1432,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/214974",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
-        "popularity": 425
+        "popularity": 430
       },
       {
         "scheduleId": 422067,
@@ -1447,7 +1447,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/152677",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
-        "popularity": 29702
+        "popularity": 29813
       },
       {
         "scheduleId": 423913,
@@ -1462,7 +1462,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/202503",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
-        "popularity": 13931
+        "popularity": 16348
       },
       {
         "scheduleId": 423572,
@@ -1477,7 +1477,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/214974",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
-        "popularity": 425
+        "popularity": 430
       },
       {
         "scheduleId": 425509,
@@ -1492,7 +1492,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/122510",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg",
-        "popularity": 288
+        "popularity": 300
       },
       {
         "scheduleId": 426843,
@@ -1507,7 +1507,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/168102",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
-        "popularity": 560
+        "popularity": 699
       },
       {
         "scheduleId": 426844,
@@ -1522,7 +1522,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/168102",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
-        "popularity": 560
+        "popularity": 699
       },
       {
         "scheduleId": 426845,
@@ -1537,7 +1537,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/168102",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
-        "popularity": 560
+        "popularity": 699
       },
       {
         "scheduleId": 415078,
@@ -1552,7 +1552,7 @@
         "seasonYear": null,
         "siteUrl": "https://anilist.co/anime/188753",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188753-Rkuiizca4QFD.png",
-        "popularity": 165
+        "popularity": 166
       },
       {
         "scheduleId": 421396,
@@ -1567,7 +1567,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/206283",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg",
-        "popularity": 268
+        "popularity": 279
       },
       {
         "scheduleId": 421775,
@@ -1582,7 +1582,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/217624",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg",
-        "popularity": 168
+        "popularity": 170
       },
       {
         "scheduleId": 425907,
@@ -1597,7 +1597,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/213497",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
-        "popularity": 9778
+        "popularity": 13118
       },
       {
         "scheduleId": 421423,
@@ -1612,7 +1612,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/202846",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
-        "popularity": 448
+        "popularity": 462
       },
       {
         "scheduleId": 423521,
@@ -1627,7 +1627,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/219924",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219924-QcWVi4SqWsXm.jpg",
-        "popularity": 53
+        "popularity": 61
       },
       {
         "scheduleId": 423206,
@@ -1642,7 +1642,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/203275",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-        "popularity": 16844
+        "popularity": 17229
       },
       {
         "scheduleId": 424460,
@@ -1657,14 +1657,14 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/207782",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
-        "popularity": 6497
+        "popularity": 9693
       },
       {
         "scheduleId": 423861,
         "airingAt": 1798819200,
         "episode": 1,
         "anilistId": 174427,
-        "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+        "title": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
         "titleRomaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
         "format": "TV",
         "episodes": null,
@@ -1672,7 +1672,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/174427",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
-        "popularity": 5609
+        "popularity": 7676
       },
       {
         "scheduleId": 426037,
@@ -1687,7 +1687,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/217008",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217008-F5nigq5dj2hI.png",
-        "popularity": 692
+        "popularity": 736
       },
       {
         "scheduleId": 425362,
@@ -1702,7 +1702,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/183231",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
-        "popularity": 1922
+        "popularity": 1926
       },
       {
         "scheduleId": 417676,
@@ -1717,7 +1717,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/214260",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg",
-        "popularity": 643
+        "popularity": 649
       },
       {
         "scheduleId": 425097,
@@ -1732,7 +1732,7 @@
         "seasonYear": 2023,
         "siteUrl": "https://anilist.co/anime/137683",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png",
-        "popularity": 3245
+        "popularity": 3253
       },
       {
         "scheduleId": 423372,
@@ -1747,7 +1747,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/202851",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg",
-        "popularity": 690
+        "popularity": 697
       },
       {
         "scheduleId": 409453,
@@ -1807,7 +1807,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/205907",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg",
-        "popularity": 1179
+        "popularity": 1206
       },
       {
         "scheduleId": 426858,
@@ -1822,7 +1822,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/217011",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
-        "popularity": 4237
+        "popularity": 4379
       },
       {
         "scheduleId": 410616,
@@ -1837,7 +1837,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/204269",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204269-fTR4iyVjTHiC.png",
-        "popularity": 723
+        "popularity": 725
       },
       {
         "scheduleId": 422018,
@@ -1852,7 +1852,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/213298",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213298-ymB1Sw0yDZ0Y.jpg",
-        "popularity": 210
+        "popularity": 211
       },
       {
         "scheduleId": 423327,
@@ -1867,7 +1867,7 @@
         "seasonYear": 2025,
         "siteUrl": "https://anilist.co/anime/185646",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg",
-        "popularity": 3492
+        "popularity": 3497
       },
       {
         "scheduleId": 420103,
@@ -1912,7 +1912,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/213356",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213356-nYFTX2yeMBd5.jpg",
-        "popularity": 746
+        "popularity": 751
       },
       {
         "scheduleId": 424534,
@@ -1927,7 +1927,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/206215",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206215-bmriRWFtSSo0.jpg",
-        "popularity": 400
+        "popularity": 406
       },
       {
         "scheduleId": 426767,
@@ -1942,7 +1942,7 @@
         "seasonYear": 2019,
         "siteUrl": "https://anilist.co/anime/118123",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
-        "popularity": 15074
+        "popularity": 15082
       },
       {
         "scheduleId": 395005,
@@ -1960,6 +1960,21 @@
         "popularity": 2608
       },
       {
+        "scheduleId": 426922,
+        "airingAt": 1798981200,
+        "episode": 1,
+        "anilistId": 207328,
+        "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+        "titleRomaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+        "format": "ONA",
+        "episodes": null,
+        "season": "WINTER",
+        "seasonYear": 2027,
+        "siteUrl": "https://anilist.co/anime/207328",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg",
+        "popularity": 3505
+      },
+      {
         "scheduleId": 426025,
         "airingAt": 1798984800,
         "episode": 1,
@@ -1972,7 +1987,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/214969",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214969-ODQE9OC4V2G6.jpg",
-        "popularity": 2998
+        "popularity": 3141
       },
       {
         "scheduleId": 424384,
@@ -1987,7 +2002,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/186741",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg",
-        "popularity": 13729
+        "popularity": 14226
       },
       {
         "scheduleId": 425800,
@@ -2002,7 +2017,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/209463",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
-        "popularity": 7344
+        "popularity": 7380
       },
       {
         "scheduleId": 424892,
@@ -2017,7 +2032,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/219621",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219621-1Knelst55abX.jpg",
-        "popularity": 3201
+        "popularity": 3380
       },
       {
         "scheduleId": 424904,
@@ -2032,7 +2047,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/206798",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206798-l3AEHqEbKlUi.png",
-        "popularity": 5935
+        "popularity": 6222
       },
       {
         "scheduleId": 414232,
@@ -2047,7 +2062,7 @@
         "seasonYear": 2023,
         "siteUrl": "https://anilist.co/anime/137653",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png",
-        "popularity": 7221
+        "popularity": 7234
       },
       {
         "scheduleId": 424987,
@@ -2062,7 +2077,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/211258",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211258-fVTbozNEWTJ1.jpg",
-        "popularity": 4295
+        "popularity": 4552
       },
       {
         "scheduleId": 422775,
@@ -2077,7 +2092,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/216858",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216858-NzPvwHTaYzID.png",
-        "popularity": 180
+        "popularity": 191
       },
       {
         "scheduleId": 423062,
@@ -2092,7 +2107,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/207251",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207251-1opGPW7xVHQ8.jpg",
-        "popularity": 8476
+        "popularity": 8676
       },
       {
         "scheduleId": 426221,
@@ -2107,7 +2122,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/205430",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205430-IHRAUif90fki.png",
-        "popularity": 4321
+        "popularity": 4513
       },
       {
         "scheduleId": 425946,
@@ -2122,7 +2137,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/206949",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
-        "popularity": 40170
+        "popularity": 40343
       },
       {
         "scheduleId": 424940,
@@ -2137,7 +2152,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/217433",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217433-VXjZRnGfZLE6.jpg",
-        "popularity": 3227
+        "popularity": 3639
       },
       {
         "scheduleId": 424627,
@@ -2152,7 +2167,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/213752",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213752-YfDpYySkg9ZM.jpg",
-        "popularity": 20558
+        "popularity": 20947
       },
       {
         "scheduleId": 425546,
@@ -2167,7 +2182,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/199590",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199590-bqlV0VQajBkN.jpg",
-        "popularity": 4951
+        "popularity": 5142
       },
       {
         "scheduleId": 425970,
@@ -2182,7 +2197,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/187316",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg",
-        "popularity": 8909
+        "popularity": 8925
       },
       {
         "scheduleId": 424515,
@@ -2197,7 +2212,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/188892",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188892-Ri32v0CZDL3z.png",
-        "popularity": 12740
+        "popularity": 12967
       },
       {
         "scheduleId": 426007,
@@ -2212,7 +2227,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/202282",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg",
-        "popularity": 5436
+        "popularity": 5618
       },
       {
         "scheduleId": 422347,
@@ -2227,7 +2242,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/218008",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218008-pDrQDUyfAnm6.jpg",
-        "popularity": 97
+        "popularity": 98
       },
       {
         "scheduleId": 426151,
@@ -2242,7 +2257,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/204656",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
-        "popularity": 1014
+        "popularity": 1015
       },
       {
         "scheduleId": 423547,
@@ -2257,7 +2272,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/173334",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-7kxhUOxwuu3U.jpg",
-        "popularity": 347
+        "popularity": 349
       },
       {
         "scheduleId": 417926,
@@ -2272,7 +2287,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/199409",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png",
-        "popularity": 893
+        "popularity": 897
       },
       {
         "scheduleId": 423573,
@@ -2287,7 +2302,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/214974",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
-        "popularity": 425
+        "popularity": 430
       },
       {
         "scheduleId": 424412,
@@ -2302,7 +2317,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/209221",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209221-QBpwh553rVNr.png",
-        "popularity": 4453
+        "popularity": 4631
       },
       {
         "scheduleId": 426064,
@@ -2317,7 +2332,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/197620",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197620-COEsbB1otIdR.png",
-        "popularity": 30288
+        "popularity": 30976
       },
       {
         "scheduleId": 424723,
@@ -2332,7 +2347,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/197619",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-MS9mvIPyFC0j.png",
-        "popularity": 10308
+        "popularity": 10667
       },
       {
         "scheduleId": 425219,
@@ -2347,7 +2362,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/178868",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg",
-        "popularity": 13849
+        "popularity": 13868
       },
       {
         "scheduleId": 423914,
@@ -2362,7 +2377,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/202503",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
-        "popularity": 13931
+        "popularity": 16348
       },
       {
         "scheduleId": 425373,
@@ -2376,8 +2391,8 @@
         "season": "WINTER",
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/216624",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-ZgSowlLTtu3G.png",
-        "popularity": 15909
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-SufAZNFYThbd.jpg",
+        "popularity": 16476
       },
       {
         "scheduleId": 423574,
@@ -2392,7 +2407,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/214974",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
-        "popularity": 425
+        "popularity": 430
       },
       {
         "scheduleId": 425510,
@@ -2407,7 +2422,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/122510",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg",
-        "popularity": 288
+        "popularity": 300
       },
       {
         "scheduleId": 426846,
@@ -2422,7 +2437,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/168102",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
-        "popularity": 560
+        "popularity": 699
       },
       {
         "scheduleId": 426847,
@@ -2437,7 +2452,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/168102",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
-        "popularity": 560
+        "popularity": 699
       },
       {
         "scheduleId": 421397,
@@ -2452,7 +2467,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/206283",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206283-pvaO7h1CYzpr.jpg",
-        "popularity": 268
+        "popularity": 279
       },
       {
         "scheduleId": 421776,
@@ -2467,7 +2482,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/217624",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg",
-        "popularity": 168
+        "popularity": 170
       },
       {
         "scheduleId": 424952,
@@ -2482,7 +2497,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/194030",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg",
-        "popularity": 5418
+        "popularity": 5588
       },
       {
         "scheduleId": 425458,
@@ -2497,7 +2512,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/200578",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200578-F1U6GNXA0p3l.png",
-        "popularity": 9154
+        "popularity": 9419
       },
       {
         "scheduleId": 424587,
@@ -2512,22 +2527,22 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/220422",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220422-82UpI3c4CIPS.jpg",
-        "popularity": 592
+        "popularity": 638
       },
       {
         "scheduleId": 424858,
         "airingAt": 1799332200,
         "episode": 1,
         "anilistId": 214055,
-        "title": "Toratsugumi: Tsugumi Project",
-        "titleRomaji": "Toratsugumi: Tsugumi Project",
+        "title": "Toratsugumi: TSUGUMI PROJECT",
+        "titleRomaji": "Toratsugumi: TSUGUMI PROJECT",
         "format": "TV",
         "episodes": null,
         "season": "WINTER",
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/214055",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214055-TiRmRTuElSJb.jpg",
-        "popularity": 3712
+        "popularity": 3914
       },
       {
         "scheduleId": 425908,
@@ -2542,7 +2557,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/213497",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
-        "popularity": 9778
+        "popularity": 13118
       },
       {
         "scheduleId": 424820,
@@ -2557,7 +2572,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/203116",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203116-d21HYBfgobvp.png",
-        "popularity": 1637
+        "popularity": 1674
       },
       {
         "scheduleId": 424832,
@@ -2572,7 +2587,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/219866",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219866-c3SfrQJC1B4c.png",
-        "popularity": 2362
+        "popularity": 2533
       },
       {
         "scheduleId": 422553,
@@ -2587,7 +2602,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/204579",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204579-2MZs9F70Fp2M.png",
-        "popularity": 19542
+        "popularity": 20105
       },
       {
         "scheduleId": 423668,
@@ -2602,7 +2617,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/183960",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183960-XTQoLFgmd8KL.png",
-        "popularity": 10551
+        "popularity": 10908
       },
       {
         "scheduleId": 425812,
@@ -2617,7 +2632,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/216404",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216404-FnJwb9h3Bn0Y.jpg",
-        "popularity": 1103
+        "popularity": 1151
       },
       {
         "scheduleId": 421424,
@@ -2632,7 +2647,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/202846",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
-        "popularity": 448
+        "popularity": 462
       },
       {
         "scheduleId": 423207,
@@ -2647,7 +2662,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/203275",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-        "popularity": 16844
+        "popularity": 17229
       },
       {
         "scheduleId": 424461,
@@ -2662,7 +2677,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/207782",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
-        "popularity": 6497
+        "popularity": 9693
       },
       {
         "scheduleId": 424699,
@@ -2677,7 +2692,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/208766",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208766-FIvJRb63ztBJ.jpg",
-        "popularity": 11861
+        "popularity": 12271
       },
       {
         "scheduleId": 425184,
@@ -2692,7 +2707,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/219548",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
-        "popularity": 13778
+        "popularity": 14590
       },
       {
         "scheduleId": 425023,
@@ -2707,7 +2722,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/186822",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png",
-        "popularity": 51098
+        "popularity": 51993
       },
       {
         "scheduleId": 425195,
@@ -2722,7 +2737,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/189121",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
-        "popularity": 6074
+        "popularity": 6142
       },
       {
         "scheduleId": 424400,
@@ -2737,14 +2752,14 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/202564",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202564-gueNtbyEJWfm.jpg",
-        "popularity": 21738
+        "popularity": 22228
       },
       {
         "scheduleId": 423862,
         "airingAt": 1799424000,
         "episode": 2,
         "anilistId": 174427,
-        "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+        "title": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
         "titleRomaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
         "format": "TV",
         "episodes": null,
@@ -2752,7 +2767,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/174427",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
-        "popularity": 5609
+        "popularity": 7676
       },
       {
         "scheduleId": 424448,
@@ -2767,7 +2782,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/205130",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205130-oasZ91IQMhMN.jpg",
-        "popularity": 10179
+        "popularity": 10428
       },
       {
         "scheduleId": 424449,
@@ -2782,7 +2797,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/205130",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205130-oasZ91IQMhMN.jpg",
-        "popularity": 10179
+        "popularity": 10428
       },
       {
         "scheduleId": 426038,
@@ -2797,7 +2812,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/217008",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217008-F5nigq5dj2hI.png",
-        "popularity": 692
+        "popularity": 736
       },
       {
         "scheduleId": 425139,
@@ -2812,7 +2827,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/214537",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214537-iwCVAJaviFw2.png",
-        "popularity": 453
+        "popularity": 471
       },
       {
         "scheduleId": 425363,
@@ -2827,7 +2842,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/183231",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
-        "popularity": 1922
+        "popularity": 1926
       },
       {
         "scheduleId": 425699,
@@ -2842,7 +2857,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/216557",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
-        "popularity": 2217
+        "popularity": 2221
       },
       {
         "scheduleId": 417677,
@@ -2857,7 +2872,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/214260",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg",
-        "popularity": 643
+        "popularity": 649
       },
       {
         "scheduleId": 425098,
@@ -2872,7 +2887,7 @@
         "seasonYear": 2023,
         "siteUrl": "https://anilist.co/anime/137683",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png",
-        "popularity": 3245
+        "popularity": 3253
       },
       {
         "scheduleId": 423373,
@@ -2887,7 +2902,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/202851",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg",
-        "popularity": 690
+        "popularity": 697
       },
       {
         "scheduleId": 409454,
@@ -2932,7 +2947,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/199337",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199337-ZGs9fsoxYT6N.jpg",
-        "popularity": 3228
+        "popularity": 3270
       },
       {
         "scheduleId": 424109,
@@ -2962,7 +2977,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/212799",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
-        "popularity": 9309
+        "popularity": 9350
       },
       {
         "scheduleId": 424604,
@@ -2977,7 +2992,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/205907",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg",
-        "popularity": 1179
+        "popularity": 1206
       },
       {
         "scheduleId": 426859,
@@ -2992,22 +3007,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/217011",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
-        "popularity": 4237
-      },
-      {
-        "scheduleId": 424784,
-        "airingAt": 1799499600,
-        "episode": 1,
-        "anilistId": 207328,
-        "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
-        "titleRomaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-        "format": "TV",
-        "episodes": null,
-        "season": "WINTER",
-        "seasonYear": 2027,
-        "siteUrl": "https://anilist.co/anime/207328",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg",
-        "popularity": 3302
+        "popularity": 4379
       },
       {
         "scheduleId": 424975,
@@ -3022,7 +3022,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/213877",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213877-Qw4fKRit5DP3.jpg",
-        "popularity": 7800
+        "popularity": 8041
       },
       {
         "scheduleId": 424687,
@@ -3037,7 +3037,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/204747",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png",
-        "popularity": 24480
+        "popularity": 24877
       },
       {
         "scheduleId": 424372,
@@ -3052,7 +3052,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/213360",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213360-xNEWCLeQkXkI.jpg",
-        "popularity": 10095
+        "popularity": 10264
       },
       {
         "scheduleId": 424563,
@@ -3067,7 +3067,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/213052",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213052-RzCXgG576ilW.jpg",
-        "popularity": 6433
+        "popularity": 6648
       },
       {
         "scheduleId": 425824,
@@ -3082,7 +3082,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/196333",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx196333-HRmwgn8j8tvi.jpg",
-        "popularity": 13800
+        "popularity": 14215
       },
       {
         "scheduleId": 424651,
@@ -3097,7 +3097,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/177704",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png",
-        "popularity": 54937
+        "popularity": 55606
       },
       {
         "scheduleId": 424747,
@@ -3112,7 +3112,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/210199",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210199-THddm86dG5PI.jpg",
-        "popularity": 6110
+        "popularity": 6199
       },
       {
         "scheduleId": 424424,
@@ -3127,7 +3127,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/211070",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211070-tyvpjqxP1ctx.png",
-        "popularity": 2916
+        "popularity": 3021
       },
       {
         "scheduleId": 425410,
@@ -3141,8 +3141,8 @@
         "season": "WINTER",
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/185697",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-hAEKGqiaUF2N.jpg",
-        "popularity": 3027
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-3Y67TXKC8g6f.jpg",
+        "popularity": 3132
       },
       {
         "scheduleId": 422575,
@@ -3157,7 +3157,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/214049",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214049-8lsk5vf0XIdu.jpg",
-        "popularity": 3554
+        "popularity": 3712
       },
       {
         "scheduleId": 424639,
@@ -3172,7 +3172,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/209224",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209224-yaEd8jRwXT7R.png",
-        "popularity": 3470
+        "popularity": 3710
       },
       {
         "scheduleId": 410617,
@@ -3187,7 +3187,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/204269",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204269-fTR4iyVjTHiC.png",
-        "popularity": 723
+        "popularity": 725
       },
       {
         "scheduleId": 422019,
@@ -3202,7 +3202,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/213298",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213298-ymB1Sw0yDZ0Y.jpg",
-        "popularity": 210
+        "popularity": 211
       },
       {
         "scheduleId": 423692,
@@ -3217,7 +3217,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/219505",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219505-HjkAJVkffxS9.jpg",
-        "popularity": 122
+        "popularity": 125
       },
       {
         "scheduleId": 425385,
@@ -3232,7 +3232,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/215695",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215695-yMA5eRI5lz9f.png",
-        "popularity": 294
+        "popularity": 302
       },
       {
         "scheduleId": 425869,
@@ -3247,7 +3247,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/218011",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
-        "popularity": 164
+        "popularity": 166
       },
       {
         "scheduleId": 423328,
@@ -3262,7 +3262,7 @@
         "seasonYear": 2025,
         "siteUrl": "https://anilist.co/anime/185646",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg",
-        "popularity": 3492
+        "popularity": 3497
       },
       {
         "scheduleId": 426359,
@@ -3277,7 +3277,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/202957",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
-        "popularity": 7343
+        "popularity": 7356
       },
       {
         "scheduleId": 420104,
@@ -3322,7 +3322,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/220004",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220004-UI3cBUzNxndy.jpg",
-        "popularity": 57
+        "popularity": 61
       },
       {
         "scheduleId": 408384,
@@ -3352,7 +3352,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/213356",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213356-nYFTX2yeMBd5.jpg",
-        "popularity": 746
+        "popularity": 751
       },
       {
         "scheduleId": 424535,
@@ -3367,7 +3367,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/206215",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206215-bmriRWFtSSo0.jpg",
-        "popularity": 400
+        "popularity": 406
       },
       {
         "scheduleId": 424759,
@@ -3382,7 +3382,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/197095",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197095-DkwWaBqiNTlY.jpg",
-        "popularity": 6172
+        "popularity": 6408
       },
       {
         "scheduleId": 424796,
@@ -3397,7 +3397,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/185699",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185699-LBNuYhvjYoHB.jpg",
-        "popularity": 1417
+        "popularity": 1426
       },
       {
         "scheduleId": 426768,
@@ -3412,7 +3412,7 @@
         "seasonYear": 2019,
         "siteUrl": "https://anilist.co/anime/118123",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
-        "popularity": 15074
+        "popularity": 15082
       },
       {
         "scheduleId": 395006,
@@ -3442,7 +3442,22 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/188546",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188546-D7i6uOvfGD9p.jpg",
-        "popularity": 3033
+        "popularity": 3128
+      },
+      {
+        "scheduleId": 426923,
+        "airingAt": 1799586000,
+        "episode": 2,
+        "anilistId": 207328,
+        "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+        "titleRomaji": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+        "format": "ONA",
+        "episodes": null,
+        "season": "WINTER",
+        "seasonYear": 2027,
+        "siteUrl": "https://anilist.co/anime/207328",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg",
+        "popularity": 3505
       },
       {
         "scheduleId": 422684,
@@ -3457,7 +3472,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/210157",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
-        "popularity": 1956
+        "popularity": 2008
       },
       {
         "scheduleId": 425158,
@@ -3472,7 +3487,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/214461",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214461-CDL87KmAgfe8.png",
-        "popularity": 3587
+        "popularity": 3793
       },
       {
         "scheduleId": 426805,
@@ -3487,7 +3502,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/206814",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-        "popularity": 36539
+        "popularity": 36644
       },
       {
         "scheduleId": 424385,
@@ -3502,7 +3517,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/186741",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg",
-        "popularity": 13729
+        "popularity": 14226
       },
       {
         "scheduleId": 424771,
@@ -3517,7 +3532,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/198728",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198728-vuqIf9HHt6s7.jpg",
-        "popularity": 5129
+        "popularity": 5267
       },
       {
         "scheduleId": 425230,
@@ -3532,7 +3547,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/217070",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217070-Muh7Kjw4RQsi.jpg",
-        "popularity": 15676
+        "popularity": 16045
       },
       {
         "scheduleId": 425801,
@@ -3547,7 +3562,7 @@
         "seasonYear": 2026,
         "siteUrl": "https://anilist.co/anime/209463",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
-        "popularity": 7344
+        "popularity": 7380
       },
       {
         "scheduleId": 424893,
@@ -3562,7 +3577,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/219621",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219621-1Knelst55abX.jpg",
-        "popularity": 3201
+        "popularity": 3380
       },
       {
         "scheduleId": 424905,
@@ -3577,7 +3592,7 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/206798",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206798-l3AEHqEbKlUi.png",
-        "popularity": 5935
+        "popularity": 6222
       },
       {
         "scheduleId": 425242,
@@ -3592,14 +3607,14 @@
         "seasonYear": 2027,
         "siteUrl": "https://anilist.co/anime/213498",
         "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-8cGkVASJBcAL.jpg",
-        "popularity": 1465
+        "popularity": 1563
       }
     ]
   },
   "recommendations": {
-    "updatedAt": 1798806698294,
+    "updatedAt": 1798888823879,
     "minRating": 5,
-    "sourceCount": 48,
+    "sourceCount": 49,
     "watchedAnilistIds": [
       1575,
       150672,
@@ -3658,6 +3673,7 @@
       113813,
       21639,
       116589,
+      155963,
       126169,
       124756,
       112301
@@ -3755,7 +3771,37 @@
           40,
           41
         ],
-        "recVotes": 1444
+        "recVotes": 1445
+      },
+      {
+        "anilistId": 141949,
+        "title": "More than a Married Couple, but Not Lovers.",
+        "titleRomaji": "Fuufu Ijou, Koibito Miman.",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx141949-tViCIRHPZAyG.jpg",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2022,
+        "averageScore": 76,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Ecchi",
+          "Romance"
+        ],
+        "siteUrl": "https://anilist.co/anime/141949",
+        "basedOn": [
+          "My Dress up Darling",
+          "The angel next door spoils me rotten",
+          "Hokkaido Gals Are Super Adorable!",
+          "Alya Sometimes Hides Her Feelings in Russian"
+        ],
+        "basedOnIds": [
+          18,
+          39,
+          72,
+          41
+        ],
+        "recVotes": 704
       },
       {
         "anilistId": 127911,
@@ -3873,7 +3919,7 @@
           38,
           42
         ],
-        "recVotes": 6676
+        "recVotes": 6679
       },
       {
         "anilistId": 101922,
@@ -3931,7 +3977,7 @@
           4,
           8
         ],
-        "recVotes": 2784
+        "recVotes": 2783
       },
       {
         "anilistId": 20,
@@ -4015,7 +4061,7 @@
           28,
           34
         ],
-        "recVotes": 1259
+        "recVotes": 1260
       },
       {
         "anilistId": 116267,
@@ -4100,7 +4146,7 @@
           17,
           45
         ],
-        "recVotes": 697
+        "recVotes": 695
       },
       {
         "anilistId": 145064,
@@ -4128,34 +4174,6 @@
           31
         ],
         "recVotes": 644
-      },
-      {
-        "anilistId": 141949,
-        "title": "More than a Married Couple, but Not Lovers.",
-        "titleRomaji": "Fuufu Ijou, Koibito Miman.",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx141949-tViCIRHPZAyG.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2022,
-        "averageScore": 76,
-        "genres": [
-          "Comedy",
-          "Drama",
-          "Ecchi",
-          "Romance"
-        ],
-        "siteUrl": "https://anilist.co/anime/141949",
-        "basedOn": [
-          "My Dress up Darling",
-          "The angel next door spoils me rotten",
-          "Alya Sometimes Hides Her Feelings in Russian"
-        ],
-        "basedOnIds": [
-          18,
-          39,
-          41
-        ],
-        "recVotes": 627
       },
       {
         "anilistId": 98460,
@@ -4236,7 +4254,7 @@
           63,
           30
         ],
-        "recVotes": 1321
+        "recVotes": 1323
       },
       {
         "anilistId": 153518,
@@ -4261,7 +4279,7 @@
           16,
           30
         ],
-        "recVotes": 1097
+        "recVotes": 1098
       },
       {
         "anilistId": 101347,
@@ -4393,7 +4411,7 @@
           42,
           43
         ],
-        "recVotes": 652
+        "recVotes": 653
       },
       {
         "anilistId": 134732,
@@ -4525,7 +4543,7 @@
           30,
           46
         ],
-        "recVotes": 571
+        "recVotes": 572
       },
       {
         "anilistId": 112609,
@@ -4550,7 +4568,7 @@
           16,
           30
         ],
-        "recVotes": 570
+        "recVotes": 571
       },
       {
         "anilistId": 120120,
@@ -4652,7 +4670,7 @@
           2,
           15
         ],
-        "recVotes": 491
+        "recVotes": 490
       },
       {
         "anilistId": 101338,
@@ -4706,7 +4724,7 @@
           4,
           8
         ],
-        "recVotes": 427
+        "recVotes": 429
       },
       {
         "anilistId": 108268,
@@ -4963,6 +4981,31 @@
         "recVotes": 302
       },
       {
+        "anilistId": 120697,
+        "title": "DON'T TOY WITH ME, MISS NAGATORO",
+        "titleRomaji": "Ijiranaide, Nagatoro-san",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx120697-BA2TqxB1I5bJ.jpg",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2021,
+        "averageScore": 68,
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "siteUrl": "https://anilist.co/anime/120697",
+        "basedOn": [
+          "My Dress up Darling",
+          "Hokkaido Gals Are Super Adorable!"
+        ],
+        "basedOnIds": [
+          18,
+          72
+        ],
+        "recVotes": 242
+      },
+      {
         "anilistId": 167152,
         "title": "Sentenced to Be a Hero",
         "titleRomaji": "Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
@@ -5166,6 +5209,30 @@
         "recVotes": 141
       },
       {
+        "anilistId": 166699,
+        "title": "OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying",
+        "titleRomaji": "Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsura Sugiru",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166699-k5hIccoA5XSW.jpg",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2025,
+        "averageScore": 69,
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "siteUrl": "https://anilist.co/anime/166699",
+        "basedOn": [
+          "Hokkaido Gals Are Super Adorable!",
+          "Alya Sometimes Hides Her Feelings in Russian"
+        ],
+        "basedOnIds": [
+          72,
+          41
+        ],
+        "recVotes": 88
+      },
+      {
         "anilistId": 103871,
         "title": "ZOMBIE LAND SAGA",
         "titleRomaji": "Zombie Land Saga",
@@ -5336,7 +5403,7 @@
         "basedOnIds": [
           14
         ],
-        "recVotes": 494
+        "recVotes": 495
       },
       {
         "anilistId": 108632,
@@ -5528,7 +5595,7 @@
         "basedOnIds": [
           14
         ],
-        "recVotes": 367
+        "recVotes": 366
       },
       {
         "anilistId": 21196,
@@ -6150,7 +6217,7 @@
         "basedOnIds": [
           30
         ],
-        "recVotes": 237
+        "recVotes": 238
       },
       {
         "anilistId": 20727,
@@ -6243,7 +6310,7 @@
         "basedOnIds": [
           37
         ],
-        "recVotes": 220
+        "recVotes": 221
       },
       {
         "anilistId": 133965,
@@ -6289,29 +6356,6 @@
           42
         ],
         "recVotes": 213
-      },
-      {
-        "anilistId": 120697,
-        "title": "DON'T TOY WITH ME, MISS NAGATORO",
-        "titleRomaji": "Ijiranaide, Nagatoro-san",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx120697-BA2TqxB1I5bJ.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2021,
-        "averageScore": 68,
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/120697",
-        "basedOn": [
-          "My Dress up Darling"
-        ],
-        "basedOnIds": [
-          18
-        ],
-        "recVotes": 211
       },
       {
         "anilistId": 104578,
@@ -6873,7 +6917,7 @@
         "format": "TV",
         "episodes": 23,
         "seasonYear": 2019,
-        "averageScore": 77,
+        "averageScore": 76,
         "genres": [
           "Comedy",
           "Fantasy"
@@ -7001,29 +7045,6 @@
         ],
         "basedOnIds": [
           13
-        ],
-        "recVotes": 133
-      },
-      {
-        "anilistId": 155963,
-        "title": "Hokkaido Gals Are Super Adorable!",
-        "titleRomaji": "Dosanko Gal wa Namara Menkoi",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155963-kOnLUDAEamUe.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2024,
-        "averageScore": 70,
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/155963",
-        "basedOn": [
-          "My Dress up Darling"
-        ],
-        "basedOnIds": [
-          18
         ],
         "recVotes": 133
       },
@@ -7508,6 +7529,30 @@
         "recVotes": 105
       },
       {
+        "anilistId": 103572,
+        "title": "The Quintessential Quintuplets",
+        "titleRomaji": "Go-toubun no Hanayome",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx103572-cchriAdH95cQ.png",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2019,
+        "averageScore": 75,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance",
+          "Slice of Life"
+        ],
+        "siteUrl": "https://anilist.co/anime/103572",
+        "basedOn": [
+          "Dealing with Mikadono Sisters Is a Breeze"
+        ],
+        "basedOnIds": [
+          36
+        ],
+        "recVotes": 103
+      },
+      {
         "anilistId": 21341,
         "title": "AJIN: Demi-Human",
         "titleRomaji": "Ajin",
@@ -7530,30 +7575,6 @@
           27
         ],
         "recVotes": 103
-      },
-      {
-        "anilistId": 103572,
-        "title": "The Quintessential Quintuplets",
-        "titleRomaji": "Go-toubun no Hanayome",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx103572-cchriAdH95cQ.png",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2019,
-        "averageScore": 75,
-        "genres": [
-          "Comedy",
-          "Drama",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/103572",
-        "basedOn": [
-          "Dealing with Mikadono Sisters Is a Breeze"
-        ],
-        "basedOnIds": [
-          36
-        ],
-        "recVotes": 102
       },
       {
         "anilistId": 116674,
@@ -7835,6 +7856,27 @@
           9
         ],
         "recVotes": 85
+      },
+      {
+        "anilistId": 154459,
+        "title": "Our Dating Story: The Experienced You and The Inexperienced Me",
+        "titleRomaji": "Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154459-foR6BMJayEbi.jpg",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2023,
+        "averageScore": 67,
+        "genres": [
+          "Romance"
+        ],
+        "siteUrl": "https://anilist.co/anime/154459",
+        "basedOn": [
+          "Hokkaido Gals Are Super Adorable!"
+        ],
+        "basedOnIds": [
+          72
+        ],
+        "recVotes": 83
       },
       {
         "anilistId": 101571,
@@ -8174,7 +8216,7 @@
         "format": "TV",
         "episodes": 27,
         "seasonYear": 2024,
-        "averageScore": 74,
+        "averageScore": 75,
         "genres": [
           "Action",
           "Comedy",
@@ -8258,6 +8300,28 @@
         ],
         "basedOnIds": [
           9
+        ],
+        "recVotes": 66
+      },
+      {
+        "anilistId": 199588,
+        "title": "Gals Can't Be Kind to Otaku!?",
+        "titleRomaji": "Otaku ni Yasashii Gal wa Inai!?",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199588-M2vtWicvqNbU.jpg",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2026,
+        "averageScore": 75,
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "siteUrl": "https://anilist.co/anime/199588",
+        "basedOn": [
+          "Hokkaido Gals Are Super Adorable!"
+        ],
+        "basedOnIds": [
+          72
         ],
         "recVotes": 66
       },
@@ -9176,28 +9240,6 @@
         "recVotes": 31
       },
       {
-        "anilistId": 166699,
-        "title": "OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying",
-        "titleRomaji": "Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsura Sugiru",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166699-k5hIccoA5XSW.jpg",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2025,
-        "averageScore": 69,
-        "genres": [
-          "Comedy",
-          "Romance"
-        ],
-        "siteUrl": "https://anilist.co/anime/166699",
-        "basedOn": [
-          "Alya Sometimes Hides Her Feelings in Russian"
-        ],
-        "basedOnIds": [
-          41
-        ],
-        "recVotes": 30
-      },
-      {
         "anilistId": 98861,
         "title": "The King's Avatar",
         "titleRomaji": "Quanzhi Gaoshou",
@@ -9358,6 +9400,30 @@
         "recVotes": 24
       },
       {
+        "anilistId": 117989,
+        "title": "Mother of the Goddess’ Dormitory",
+        "titleRomaji": "Megami-ryou no Ryoubo-kun.",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx117989-WG5tan8Gxwa6.jpg",
+        "format": "TV",
+        "episodes": 10,
+        "seasonYear": 2021,
+        "averageScore": 62,
+        "genres": [
+          "Comedy",
+          "Ecchi",
+          "Romance",
+          "Slice of Life"
+        ],
+        "siteUrl": "https://anilist.co/anime/117989",
+        "basedOn": [
+          "Dealing with Mikadono Sisters Is a Breeze"
+        ],
+        "basedOnIds": [
+          36
+        ],
+        "recVotes": 23
+      },
+      {
         "anilistId": 153406,
         "title": "Tower of God Season 2",
         "titleRomaji": "Kami no Tou: Tower of God 2nd Season",
@@ -9379,30 +9445,6 @@
         ],
         "basedOnIds": [
           35
-        ],
-        "recVotes": 22
-      },
-      {
-        "anilistId": 117989,
-        "title": "Mother of the Goddess’ Dormitory",
-        "titleRomaji": "Megami-ryou no Ryoubo-kun.",
-        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx117989-WG5tan8Gxwa6.jpg",
-        "format": "TV",
-        "episodes": 10,
-        "seasonYear": 2021,
-        "averageScore": 62,
-        "genres": [
-          "Comedy",
-          "Ecchi",
-          "Romance",
-          "Slice of Life"
-        ],
-        "siteUrl": "https://anilist.co/anime/117989",
-        "basedOn": [
-          "Dealing with Mikadono Sisters Is a Breeze"
-        ],
-        "basedOnIds": [
-          36
         ],
         "recVotes": 22
       },
@@ -9482,6 +9524,29 @@
         "recVotes": 20
       },
       {
+        "anilistId": 153152,
+        "title": "The Dangers in My Heart",
+        "titleRomaji": "Boku no Kokoro no Yabai Yatsu",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx153152-Xnwmx7wuoIWV.jpg",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2023,
+        "averageScore": 80,
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "siteUrl": "https://anilist.co/anime/153152",
+        "basedOn": [
+          "Hokkaido Gals Are Super Adorable!"
+        ],
+        "basedOnIds": [
+          72
+        ],
+        "recVotes": 20
+      },
+      {
         "anilistId": 2116,
         "title": "Captain Tsubasa",
         "titleRomaji": "Captain Tsubasa",
@@ -9500,6 +9565,28 @@
         ],
         "basedOnIds": [
           20
+        ],
+        "recVotes": 18
+      },
+      {
+        "anilistId": 21472,
+        "title": "Please tell me! Galko-chan",
+        "titleRomaji": "Oshiete! Galko-chan",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21472-D65q8PNXVgiw.jpg",
+        "format": "TV_SHORT",
+        "episodes": 12,
+        "seasonYear": 2016,
+        "averageScore": 67,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "siteUrl": "https://anilist.co/anime/21472",
+        "basedOn": [
+          "Hokkaido Gals Are Super Adorable!"
+        ],
+        "basedOnIds": [
+          72
         ],
         "recVotes": 18
       },
@@ -9753,6 +9840,30 @@
           36
         ],
         "recVotes": 11
+      },
+      {
+        "anilistId": 154768,
+        "title": "My Dress-Up Darling Season 2",
+        "titleRomaji": "Sono Bisque Doll wa Koi wo Suru Season 2",
+        "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154768-DHHvNd4MjV1p.jpg",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2025,
+        "averageScore": 82,
+        "genres": [
+          "Comedy",
+          "Ecchi",
+          "Romance",
+          "Slice of Life"
+        ],
+        "siteUrl": "https://anilist.co/anime/154768",
+        "basedOn": [
+          "Hokkaido Gals Are Super Adorable!"
+        ],
+        "basedOnIds": [
+          72
+        ],
+        "recVotes": 9
       },
       {
         "anilistId": 173172,
